@@ -53,6 +53,8 @@ export const spell3_4_0UpgradeAtom = atomWithReset<
   'none' | 'spell1' | 'spell2'
 >('none')
 export const spell4_2_0UpgradeAtom = atomWithReset<'none' | 'spell'>('none')
+export const spell4_3_0UpgradeAtom = atomWithReset<'none' | 'spell'>('none')
+export const spell4_3_0TradingDelayAtom = atomWithReset('')
 
 export const unregisterAssetsAtom = atomWithReset<string[]>([])
 

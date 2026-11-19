@@ -16,6 +16,11 @@ import RegisterProposal from './RegisterProposal'
 import RolesProposal from './RolesProposal'
 import SpellUpgrade3_4_0 from './SpellUpgrade3_4_0'
 import SpellUpgrade4_2_0 from './SpellUpgrade4_2_0'
+import SpellUpgrade4_3_0 from './spell-upgrade-4-3-0'
+import {
+  spell4_3_0AddressAtom,
+  supportsSpell4_3_0,
+} from '../utils/spell-4-3-0'
 import TraderImplementationProposal from './TraderImplementationProposal'
 import PauseIssuanceProposal from './PauseIssuanceProposal'
 import UnregisterProposal from './UnregisterProposal'
@@ -33,6 +38,7 @@ const ProposalForm = () => {
   const revenueRouterEnabled = useAtomValue(revenueRouterEnabledAtom)
   const version = contracts?.main?.version ?? VERSION
   const canUpdateMandate = supportsMandateUpdates(contracts?.token?.version)
+  const spell4_3_0Address = useAtomValue(spell4_3_0AddressAtom)
 
   const sections = useMemo(
     () => [
@@ -53,9 +59,20 @@ const ProposalForm = () => {
       ALLOWED_RTOKENS.includes(contracts?.token?.address.toLowerCase() ?? '')
         ? [SpellUpgrade4_2_0]
         : []),
+      ...(spell4_3_0Address &&
+      supportsSpell4_3_0(version) &&
+      ALLOWED_RTOKENS.includes(contracts?.token?.address.toLowerCase() ?? '')
+        ? [SpellUpgrade4_3_0]
+        : []),
       ProposalGovernanceParams,
     ],
-    [version, canUpdateMandate, contracts?.token?.address, revenueRouterEnabled]
+    [
+      version,
+      canUpdateMandate,
+      contracts?.token?.address,
+      revenueRouterEnabled,
+      spell4_3_0Address,
+    ]
   )
 
   return (
