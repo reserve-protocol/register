@@ -21,7 +21,12 @@ import type { VoteLockMigration } from './use-vote-lock-migrations'
 type Layout = 'card' | 'banner'
 
 // Legacy vaults and RSR both use 18 decimals.
-const formatAmount = (value: bigint) => formatCurrency(Number(formatUnits(value, 18)))
+const formatAmount = (value: bigint) =>
+  formatCurrency(Number(formatUnits(value, 18)), 1, {
+    minimumFractionDigits: 0,
+    notation: 'compact',
+    compactDisplay: 'short',
+  })
 
 const Shell = forwardRef<
   HTMLElement,
@@ -288,15 +293,9 @@ export const MigrationCard = forwardRef<
       detail={
         flow.shares > 0n && (
           <p data-testid="vote-lock-migration-amount" className="mt-3 text-sm tabular-nums text-foreground">
-            {flow.estimate !== undefined ? (
-              <Trans>
-                {formatAmount(flow.shares)} {oldSymbol} · about {formatAmount(flow.estimate)} {symbol}
-              </Trans>
-            ) : (
-              <Trans>
-                {formatAmount(flow.shares)} {oldSymbol}
-              </Trans>
-            )}
+            <Trans>
+              {formatAmount(flow.shares)} {oldSymbol}
+            </Trans>
           </p>
         )
       }

@@ -550,8 +550,8 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
   await page.goto(`${dtfRoute}/governance`)
   await expect(card).toBeVisible({ timeout: 120_000 })
   await expect(page.getByTestId('vote-lock-open-btn')).toHaveCount(0)
-  await expect(page.getByTestId('vote-lock-migration-amount')).toContainText(
-    `about`,
+  await expect(page.getByTestId('vote-lock-migration-amount')).toHaveText(
+    new RegExp(`^\\d+(\\.\\d)?[KMB]? ${oldSymbol}$`),
     { timeout: 120_000 }
   )
   await capture('governance-card')

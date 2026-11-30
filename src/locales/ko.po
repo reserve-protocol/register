@@ -182,14 +182,8 @@ msgstr "{0} {noun}"
 msgid "{0} {oldSymbol}"
 msgstr "{0} {oldSymbol}"
 
-#. placeholder {0}: formatAmount(flow.shares)
-#. placeholder {1}: formatAmount(flow.estimate)
-#: src/components/vote-lock/migration/migration-card.tsx:292
-msgid "{0} {oldSymbol} · about {1} {symbol}"
-msgstr "{0} {oldSymbol} · 약 {1} {symbol}"
-
 #. placeholder {0}: formatAmount(flow.redeemed)
-#: src/components/vote-lock/migration/migration-card.tsx:237
+#: src/components/vote-lock/migration/migration-card.tsx:242
 msgid "{0} {symbol} returned to your wallet. Lock it in {vault} to vote and earn rewards."
 msgstr "{0} {symbol}이(가) Wallet으로 반환되었습니다. 투표하고 보상을 받으려면 {vault}에 잠그세요."
 
@@ -1007,7 +1001,7 @@ msgstr "Reserve 전체"
 msgid "Action"
 msgstr "작업"
 
-#: src/components/vote-lock/migration/migration-card.tsx:265
+#: src/components/vote-lock/migration/migration-card.tsx:270
 msgid "Action needed"
 msgstr "조치 필요"
 
@@ -2903,7 +2897,7 @@ msgstr "변경 사항 확인"
 msgid "Confirm delegate"
 msgstr "위임 확인"
 
-#: src/components/vote-lock/migration/migration-card.tsx:206
+#: src/components/vote-lock/migration/migration-card.tsx:211
 msgid "Confirm in wallet..."
 msgstr "Wallet에서 확인하세요..."
 
@@ -2945,7 +2939,7 @@ msgstr "승인 확인 중..."
 msgid "Confirming transaction"
 msgstr "트랜잭션 확인 중"
 
-#: src/components/vote-lock/migration/migration-card.tsx:210
+#: src/components/vote-lock/migration/migration-card.tsx:215
 #: src/views/index-dtf/issuance/manual/components/index-manual-issuance.tsx:202
 msgid "Confirming transaction..."
 msgstr "트랜잭션 확인 중..."
@@ -2986,7 +2980,7 @@ msgstr "연결"
 msgid "Connect a wallet to see your votes"
 msgstr "내 투표를 보려면 Wallet을 연결하세요"
 
-#: src/components/vote-lock/migration/migration-card.tsx:379
+#: src/components/vote-lock/migration/migration-card.tsx:378
 msgid "Connect to check"
 msgstr "연결하여 확인"
 
@@ -3137,7 +3131,7 @@ msgstr "이 DTF의 리밸런스 nonce 또는 거버넌스 일정을 읽을 수 �
 msgid "Couldn't read this DTF's trade allowlist. Try again later."
 msgstr "이 DTF의 거래 허용 목록을 읽을 수 없습니다. 나중에 다시 시도하세요."
 
-#: src/components/vote-lock/migration/migration-card.tsx:216
+#: src/components/vote-lock/migration/migration-card.tsx:221
 msgid "Couldn't send the transaction · Retry"
 msgstr "트랜잭션을 보낼 수 없음 · 재시도"
 
@@ -3803,7 +3797,7 @@ msgstr "생태계 아이디어 논의"
 #: src/components/rtoken-setup/basket/CustomCollateral.tsx:115
 #: src/components/rtoken-setup/components/RolesEdit.tsx:52
 #: src/components/transaction-modal/TransactionError.tsx:23
-#: src/components/vote-lock/migration/migration-card.tsx:59
+#: src/components/vote-lock/migration/migration-card.tsx:64
 msgid "Dismiss"
 msgstr "닫기"
 
@@ -6327,7 +6321,7 @@ msgstr "거버넌스 참여를 위해 ${0} 잠금"
 #~ msgid "Lock complete"
 #~ msgstr "잠금 완료"
 
-#: src/components/vote-lock/migration/migration-card.tsx:254
+#: src/components/vote-lock/migration/migration-card.tsx:259
 #: src/views/index-dtf/components/vote-lock-migration/upcoming-vote-lock.tsx:111
 msgid "Lock in {vault}"
 msgstr "{vault}에 잠금"
@@ -7559,7 +7553,7 @@ msgstr "이전 단위"
 #~ msgid "Old vote-lock shares"
 #~ msgstr "기존 vote-lock 지분"
 
-#: src/components/vote-lock/migration/migration-card.tsx:367
+#: src/components/vote-lock/migration/migration-card.tsx:366
 msgid "Old vote-locks for this DTF no longer vote or earn rewards. If you already moved yours or only locked in {vault}, you're all set. Connect to check this wallet."
 msgstr "이 DTF의 기존 vote-lock은 더 이상 투표하거나 보상을 받지 않습니다. 이미 이전했거나 {vault}에만 잠갔다면 추가 조치가 필요 없습니다. 이 Wallet을 확인하려면 연결하세요."
 
@@ -8987,11 +8981,11 @@ msgstr "Redeem 완료됨"
 msgid "Redeem Completed"
 msgstr "Redeem 완료됨"
 
-#: src/components/vote-lock/migration/migration-card.tsx:217
+#: src/components/vote-lock/migration/migration-card.tsx:222
 msgid "Redeem old vote-lock"
 msgstr "기존 vote-lock Redeem"
 
-#: src/components/vote-lock/migration/migration-card.tsx:365
+#: src/components/vote-lock/migration/migration-card.tsx:364
 msgid "Redeem retired vote-locks"
 msgstr "종료된 vote-lock Redeem"
 
@@ -8999,7 +8993,7 @@ msgstr "종료된 vote-lock Redeem"
 msgid "Redeem using"
 msgstr "Redeem에 사용할 토큰"
 
-#: src/components/vote-lock/migration/migration-card.tsx:272
+#: src/components/vote-lock/migration/migration-card.tsx:277
 msgid "Redeem your old vote-lock"
 msgstr "기존 vote-lock을 Redeem하세요"
 
@@ -9045,7 +9039,7 @@ msgstr "재담보화 중에는 Redeem을 사용할 수 없습니다"
 msgid "Redemption amount - allows the issuer to limit the amount of RTokens redeemed per hour. This matters in the event of an exploit where an attacker tries to redeem RTokens.This buys time for users with pause or freeze permissions to reduce the amount of RTokens that can be redeemed."
 msgstr "Redemption 금액 - 발행자가 시간당 Redeem되는 RToken 수량을 제한할 수 있습니다. 공격자가 RToken을 Redeem하려는 익스플로잇 상황에서 중요합니다. 이를 통해 일시중지 또는 동결 권한을 가진 사용자가 Redeem 가능한 RToken 수량을 줄일 시간을 확보할 수 있습니다."
 
-#: src/components/vote-lock/migration/migration-card.tsx:234
+#: src/components/vote-lock/migration/migration-card.tsx:239
 msgid "Redemption complete"
 msgstr "Redeem 완료됨"
 
@@ -9132,7 +9126,7 @@ msgstr "일반 Mint "
 msgid "Regulatory and Compliance Risk: Tokenized equities and related on-chain transfer mechanisms may be subject to evolving regulatory interpretations and enforcement actions. Ondo Tokenized Stocks may also be subject to contractual eligibility requirements, permissioning, whitelisting, jurisdictional limitations, sanctions screening, or other compliance gating that can be changed or applied with little notice. If regulations or compliance requirements change, the DTF may be forced to restrict access, halt mints/redemptions, rebalance away from affected components, or wind down positions under adverse market conditions, potentially causing tracking error, reduced liquidity, and losses."
 msgstr "규제 및 컴플라이언스 위험: 토큰화 주식 및 관련 온체인 이전 메커니즘은 변화하는 규제 해석과 집행 조치의 대상이 될 수 있습니다. Ondo Tokenized Stocks는 또한 계약상의 적격성 요건, 허가, 화이트리스트, 관할권 제한, 제재 심사 또는 기타 컴플라이언스 게이트의 적용을 받을 수 있으며, 이는 예고 없이 변경되거나 적용될 수 있습니다. 규제 또는 컴플라이언스 요건이 변경되면 DTF는 접근 제한, Mint/Redeem 중단, 영향을 받는 구성 요소에서의 리밸런싱 또는 불리한 시장 상황에서의 포지션 청산을 강요받을 수 있으며, 이는 추적 오차, 유동성 감소 및 손실을 초래할 수 있습니다."
 
-#: src/components/vote-lock/migration/migration-card.tsx:322
+#: src/components/vote-lock/migration/migration-card.tsx:321
 msgid "Rejected it in your Safe? Sign again"
 msgstr "Safe에서 거부했나요? 다시 서명하기"
 
@@ -9271,7 +9265,7 @@ msgstr "Canny에 요청하기"
 msgid "Request plugin"
 msgstr "플러그인 요청"
 
-#: src/components/vote-lock/migration/migration-card.tsx:214
+#: src/components/vote-lock/migration/migration-card.tsx:219
 msgid "Request rejected · Retry"
 msgstr "요청 거부됨 · 재시도"
 
@@ -11446,11 +11440,11 @@ msgstr "이 Wallet은 본 제품에 접근할 수 없습니다. 오류라고 생
 #~ msgid "This wallet still holds an old {0} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares, then lock the {symbol} you receive in {vault}."
 #~ msgstr "이 Wallet에는 아직 기존 {0} vote-lock이 있습니다. 더 이상 투표하거나 보상을 받을 수 없습니다. 지분을 Redeem한 뒤 받은 {symbol}을(를) {vault}에 잠그세요."
 
-#: src/components/vote-lock/migration/migration-card.tsx:277
+#: src/components/vote-lock/migration/migration-card.tsx:282
 msgid "This wallet still holds an old {oldSymbol} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares to return {symbol} to your wallet."
 msgstr "이 Wallet에는 아직 기존 {oldSymbol} vote-lock이 있습니다. 더 이상 투표하거나 보상을 받을 수 없습니다. 지분을 Redeem하면 {symbol}이(가) Wallet으로 반환됩니다."
 
-#: src/components/vote-lock/migration/migration-card.tsx:282
+#: src/components/vote-lock/migration/migration-card.tsx:287
 msgid "This wallet still holds an old vote-lock for this DTF. You can't vote or earn rewards with it anymore. Redeem its shares to return {symbol} to your wallet."
 msgstr "이 Wallet에는 아직 이 DTF의 기존 vote-lock이 있습니다. 더 이상 투표하거나 보상을 받을 수 없습니다. 지분을 Redeem하면 {symbol}이(가) Wallet으로 반환됩니다."
 
@@ -11896,7 +11890,7 @@ msgstr "트랜잭션 실패"
 msgid "Transaction Failed"
 msgstr "트랜잭션 실패"
 
-#: src/components/vote-lock/migration/migration-card.tsx:212
+#: src/components/vote-lock/migration/migration-card.tsx:217
 msgid "Transaction failed · Retry"
 msgstr "트랜잭션 실패 · 재시도"
 
@@ -12852,7 +12846,7 @@ msgstr "원래 Fast 제안 보기"
 msgid "View the standard proposal"
 msgstr "표준 제안 보기"
 
-#: src/components/vote-lock/migration/migration-card.tsx:199
+#: src/components/vote-lock/migration/migration-card.tsx:204
 msgid "View transaction"
 msgstr "트랜잭션 보기"
 
@@ -13001,7 +12995,7 @@ msgstr "Vote-lock 1.1.0 업그레이드 제안이 생성됨"
 msgid "Vote-Lock DAO Token"
 msgstr "투표 잠금 DAO 토큰"
 
-#: src/components/vote-lock/migration/migration-card.tsx:45
+#: src/components/vote-lock/migration/migration-card.tsx:50
 msgid "Vote-lock migration"
 msgstr "Vote-lock 마이그레이션"
 
@@ -13009,7 +13003,7 @@ msgstr "Vote-lock 마이그레이션"
 msgid "Vote-Lock on Index DTFs"
 msgstr "Index DTF의 투표 잠금"
 
-#: src/components/vote-lock/migration/migration-card.tsx:362
+#: src/components/vote-lock/migration/migration-card.tsx:361
 msgid "Vote-lock upgrade"
 msgstr "Vote-lock 업그레이드"
 
@@ -13263,7 +13257,7 @@ msgstr "확인 대기 중..."
 msgid "Waiting for orders"
 msgstr "주문 대기 중"
 
-#: src/components/vote-lock/migration/migration-card.tsx:208
+#: src/components/vote-lock/migration/migration-card.tsx:213
 msgid "Waiting for your Safe to execute..."
 msgstr "Safe 실행을 기다리는 중..."
 
@@ -13807,7 +13801,7 @@ msgstr "{0}이(가) Redeem되었습니다."
 #~ msgid "Your {symbol} is locked in the {vault} vault."
 #~ msgstr "{symbol}이(가) {vault} 볼트에 잠겼습니다."
 
-#: src/components/vote-lock/migration/migration-card.tsx:242
+#: src/components/vote-lock/migration/migration-card.tsx:247
 msgid "Your {symbol} returned to your wallet. Lock it in {vault} to vote and earn rewards."
 msgstr "{symbol}이(가) Wallet으로 반환되었습니다. 투표하고 보상을 받으려면 {vault}에 잠그세요."
 
@@ -13901,7 +13895,7 @@ msgstr "상환 가능 금액"
 #~ msgid "Your redeemed RSR is in your wallet."
 #~ msgstr "Redeem한 RSR이 Wallet에 있습니다."
 
-#: src/components/vote-lock/migration/migration-card.tsx:270
+#: src/components/vote-lock/migration/migration-card.tsx:275
 msgid "Your redemption is confirming"
 msgstr "Redeem이 확인 중입니다"
 
