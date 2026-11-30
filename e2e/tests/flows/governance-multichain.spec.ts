@@ -136,7 +136,7 @@ for (const chain of CHAINS) {
       )[0]
       const title = newest.description
         .split(/\r?\n/)[0]
-        .replaceAll('#', '')
+        .replace(/^#+\s*/, '')
         .trim()
       await expect(
         proposals.getByTestId('proposal-list-item').first()

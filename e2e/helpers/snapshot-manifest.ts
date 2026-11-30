@@ -38,6 +38,17 @@ export const PINNED_PROPOSALS = [
     proposalId:
       '111337429388977163548785296806473337490511918976677753366781905746718791330309',
   },
+  // OPEN's v4 governor proposals: the newest-ten list now holds only its optimistic-governor proposals.
+  {
+    snapshotDir: 'mainnet/open',
+    proposalId:
+      '24772461670023241142033256853129160570492938116134050825294045193599788460182',
+  },
+  {
+    snapshotDir: 'mainnet/open',
+    proposalId:
+      '102380104465757607779355122336829913377375941933675137263679009382933794255161',
+  },
 ] as const
 
 // The zap API cannot construct a sell quote for the deterministic unfunded E2E

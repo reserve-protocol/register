@@ -18,7 +18,8 @@ import type { BoundaryRequest } from './requests'
 import type { HoldIdentity } from '../harness/hold'
 import { REGISTRY, TEST_ADDRESS, YIELD_REGISTRY } from './registry'
 import { selectorName } from './selectors'
-import { loadSnapshot, snapshotExists } from './snapshots'
+import { existsSync, readdirSync } from 'node:fs'
+import { loadSnapshot, snapshotExists, snapshotPath } from './snapshots'
 
 // Rich detail for an unmocked eth_call: names the function when known and
 // points at the helper to model it in, so a red test reads as a fix recipe.
@@ -291,6 +292,15 @@ interface ChainState {
     symbol: string
     decimals: number
   }>
+  legacyVaults?: Array<{
+    address: string
+    name: string
+    symbol: string
+    decimals: number
+    owner: string
+    unstakingDelay: string
+    asset: { address: string; name: string; symbol: string; decimals: number }
+  }>
 }
 
 interface DtfMetadataSnapshot {
@@ -333,6 +343,7 @@ const SELECTOR = {
   name: '0x06fdde03',
   symbol: '0x95d89b41',
   owner: '0x8da5cb5b',
+  unstakingDelay: '0x07089246',
   asset: '0x38d52e0f',
   token: '0xfc0c546a',
   timelock: '0xd33219b4',
@@ -478,6 +489,31 @@ function seedChainState() {
     )
     for (const token of state.basketTokens) seedTokenMetadata(token)
 
+    // Vaults the DTF voted with before its governance migration, with their captured
+    // ownership and delay; the test wallet holds no shares in them.
+    for (const vault of state.legacyVaults ?? []) {
+      const address = vault.address.toLowerCase()
+      knownContractAddresses.add(address)
+      seedTokenMetadata(vault)
+      seedTokenMetadata(vault.asset)
+      for (const selector of KNOWN_ZERO_SELECTORS) {
+        callOverrides[`${address}:${selector}`] = ZERO_RETURN
+      }
+      callOverrides[`${address}:${SELECTOR.owner}`] = encodeAbiParameters(
+        [{ type: 'address' }],
+        [vault.owner as `0x${string}`]
+      )
+      callOverrides[`${address}:${SELECTOR.unstakingDelay}`] = encodeAbiParameters(
+        [{ type: 'uint256' }],
+        [BigInt(vault.unstakingDelay)]
+      )
+      callOverrides[`${address}:${SELECTOR.asset}`] = encodeAbiParameters(
+        [{ type: 'address' }],
+        [vault.asset.address as `0x${string}`]
+      )
+      callOverrides[`${address}:0x70a08231`] = ZERO_RETURN // balanceOf(account)
+    }
+
     // Rebalance snapshots preserve metadata for assets that are being added or
     // removed and therefore may not yet appear in totalAssets(). Seed only the
     // exact captured token objects so active-auction views remain strict.
@@ -511,6 +547,16 @@ function seedChainState() {
           )
       }
     }
+    // Captured proposals can belong to a governor the DTF has since migrated away from.
+    const proposalsDir = snapshotPath(`${dtf.snapshotDir}/proposals`)
+    const proposalGovernances = existsSync(proposalsDir)
+      ? readdirSync(proposalsDir).flatMap((file) => {
+          const governance = loadSnapshot<{
+            proposal?: { governance?: { id?: string; timelock?: { id?: string } } }
+          }>(`${dtf.snapshotDir}/proposals/${file}`).proposal?.governance
+          return [governance?.id, governance?.timelock?.id]
+        })
+      : []
     const knownContracts = [
       metadata.stToken?.id,
       metadata.stToken?.governance?.id,
@@ -519,6 +565,7 @@ function seedChainState() {
       metadata.ownerGovernance?.timelock?.id,
       metadata.tradingGovernance?.id,
       metadata.tradingGovernance?.timelock?.id,
+      ...proposalGovernances,
     ].filter(Boolean) as string[]
     for (const contract of knownContracts) {
       knownContractAddresses.add(contract.toLowerCase())
