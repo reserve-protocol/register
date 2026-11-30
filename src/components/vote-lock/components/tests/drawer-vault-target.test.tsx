@@ -2,7 +2,13 @@ import { act, fireEvent, render, screen, cleanup } from '@testing-library/react'
 import { Provider, createStore } from 'jotai'
 import type { ReactNode } from 'react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { getAddress, parseUnits, zeroAddress } from 'viem'
+import {
+  decodeFunctionData,
+  encodeFunctionData,
+  getAddress,
+  parseUnits,
+  zeroAddress,
+} from 'viem'
 import { walletAtom } from '@/state/atoms'
 import {
   lockCheckboxAtom,
@@ -14,6 +20,7 @@ import {
   type StTokenExtended,
   type VoteLockDrawerState,
 } from '../../atoms'
+import { VoteLockDrawer } from '../../drawer'
 import VoteLockDrawerFooter from '../drawer-footer'
 
 const { writeContract } = vi.hoisted(() => ({ writeContract: vi.fn() }))
@@ -46,11 +53,17 @@ vi.mock('@/components/ui/transaction-button', () => ({
     </button>
   ),
 }))
-vi.mock('@/components/ui/drawer', () => ({
-  DrawerFooter: ({ children }: { children: ReactNode }) => (
-    <div>{children}</div>
-  ),
-}))
+vi.mock('@/components/ui/drawer', () => {
+  const Pass = ({ children }: { children?: ReactNode }) => <div>{children}</div>
+  return {
+    Drawer: Pass,
+    DrawerContent: Pass,
+    DrawerTitle: Pass,
+    DrawerFooter: Pass,
+  }
+})
+vi.mock('../vote-lock', () => ({ default: () => null }))
+vi.mock('../vote-unlock', () => ({ default: () => null }))
 vi.mock('../../hooks/use-vote-lock-quotes', () => ({
   useLockQuote: () => ({}),
 }))
@@ -105,6 +118,216 @@ const state: VoteLockDrawerState = {
 describe('drawer-scoped vault target', () => {
   beforeEach(() => vi.clearAllMocks())
   afterEach(cleanup)
+
+  it('locks and applies the opt-in delegate to both unset seats', async () => {
+    const store = createStore()
+    store.set(walletAtom, SAFE)
+
+    render(
+      <Provider store={store}>
+        <VoteLockDrawer
+          stToken={currentVault}
+          voteLockState={{
+            ...state,
+            delegate: zeroAddress,
+            underlyingAllowance: amount('0'),
+          }}
+          open
+          isOptimisticGovernance
+          fallbackDelegate={DELEGATE}
+        />
+      </Provider>
+    )
+
+    expect(screen.getByTestId('vote-lock-fallback-delegate')).toHaveTextContent(
+      'Your votes stay delegated to 0xb209...5015'
+    )
+    expect(screen.getByRole('button', { name: 'Vote lock RSR' })).toBeDisabled()
+    await act(async () => {
+      store.set(stakingInputAtom, '1')
+    })
+    const approve = await screen.findByRole('button', { name: 'Approve use of RSR' })
+    expect(approve).toBeDisabled()
+    fireEvent.click(screen.getByRole('checkbox'))
+    expect(writeContract).not.toHaveBeenCalled()
+    fireEvent.click(approve)
+    expect(writeContract).toHaveBeenCalledTimes(1)
+    expect(writeContract).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        address: RSR,
+        functionName: 'approve',
+        args: [CURRENT_VAULT, parseUnits('1', 18)],
+      })
+    )
+    act(() => store.set(voteLockStateAtom, { ...state, delegate: zeroAddress }))
+    expect(writeContract).toHaveBeenCalledTimes(1)
+    fireEvent.click(screen.getByRole('button', { name: 'Vote lock RSR' }))
+    expect(writeContract).toHaveBeenCalledTimes(2)
+    const call = writeContract.mock.calls[1][0]
+    expect(call).toMatchObject({ address: CURRENT_VAULT, chainId: 1 })
+    expect(
+      decodeFunctionData({ abi: call.abi, data: encodeFunctionData(call) })
+    ).toEqual({
+      functionName: 'depositAndDelegate',
+      args: [parseUnits('1', 18), DELEGATE, DELEGATE],
+    })
+  })
+
+  it.each([
+    [
+      'keeps existing normal',
+      SAFE,
+      zeroAddress,
+      DELEGATE,
+      'depositAndDelegate',
+      [SAFE, DELEGATE],
+    ],
+    [
+      'keeps existing fast',
+      zeroAddress,
+      SAFE,
+      DELEGATE,
+      'depositAndDelegate',
+      [DELEGATE, SAFE],
+    ],
+    [
+      'preserves both delegates',
+      SAFE,
+      LEGACY_VAULT,
+      DELEGATE,
+      'deposit',
+      [SAFE],
+    ],
+    [
+      'defaults without opt-in',
+      zeroAddress,
+      zeroAddress,
+      undefined,
+      'depositAndDelegate',
+      [],
+    ],
+    [
+      'ignores a zero fallback',
+      zeroAddress,
+      zeroAddress,
+      zeroAddress,
+      'depositAndDelegate',
+      [],
+    ],
+    [
+      'ignores an invalid fallback',
+      zeroAddress,
+      zeroAddress,
+      '0xBAD',
+      'depositAndDelegate',
+      [],
+    ],
+    [
+      'blocks with unknown fast delegate',
+      zeroAddress,
+      null,
+      DELEGATE,
+      undefined,
+      [],
+    ],
+  ] as const)(
+    '%s',
+    (_, delegate, optimisticDelegate, fallbackDelegate, functionName, args) => {
+      const store = createStore()
+      store.set(walletAtom, SAFE)
+      store.set(stTokenAtom, currentVault)
+      store.set(voteLockStateAtom, { ...state, delegate, optimisticDelegate })
+      store.set(stakingInputAtom, '1')
+      store.set(lockCheckboxAtom, true)
+
+      render(
+        <Provider store={store}>
+          <VoteLockDrawerFooter
+            stToken={currentVault}
+            currentTab="lock"
+            isOptimisticGovernance
+            fallbackDelegate={fallbackDelegate}
+          />
+        </Provider>
+      )
+      const button = screen.getByRole('button')
+      if (!functionName) {
+        expect(button).toBeDisabled()
+        fireEvent.click(button)
+        expect(writeContract).not.toHaveBeenCalled()
+        return
+      }
+
+      fireEvent.click(button)
+      expect(writeContract).toHaveBeenCalledTimes(1)
+      const call = writeContract.mock.calls[0][0]
+      expect(call).toMatchObject({ address: CURRENT_VAULT, chainId: 1 })
+      expect(
+        decodeFunctionData({ abi: call.abi, data: encodeFunctionData(call) })
+      ).toEqual({
+        functionName,
+        args: [parseUnits('1', 18), ...args],
+      })
+    }
+  )
+
+  it.each([
+    ['both seats', zeroAddress, zeroAddress, 'Your votes stay delegated to 0xb209...5015'],
+    ['the normal seat', zeroAddress, SAFE, 'Your normal votes stay delegated to 0xb209...5015'],
+    ['the fast seat', SAFE, zeroAddress, 'Your fast votes stay delegated to 0xb209...5015'],
+  ] as const)('names the carried-over delegate for %s', (_, delegate, optimisticDelegate, text) => {
+    const store = createStore()
+    store.set(walletAtom, SAFE)
+    store.set(stTokenAtom, currentVault)
+    store.set(voteLockStateAtom, { ...state, delegate, optimisticDelegate })
+
+    render(
+      <Provider store={store}>
+        <VoteLockDrawerFooter
+          stToken={currentVault}
+          currentTab="lock"
+          isOptimisticGovernance
+          fallbackDelegate={DELEGATE}
+        />
+      </Provider>
+    )
+
+    expect(screen.getByTestId('vote-lock-fallback-delegate')).toHaveTextContent(text)
+  })
+
+  it.each([
+    ['account', { account: DELEGATE }],
+    ['vault', { stToken: LEGACY_VAULT }],
+  ] as const)(
+    'does not lock with fallback using another %s’s state',
+    (_, mismatch) => {
+      const store = createStore()
+      store.set(walletAtom, SAFE)
+      store.set(stTokenAtom, currentVault)
+      store.set(voteLockStateAtom, {
+        ...state,
+        delegate: zeroAddress,
+        ...mismatch,
+      })
+      store.set(stakingInputAtom, '1')
+      store.set(lockCheckboxAtom, true)
+
+      render(
+        <Provider store={store}>
+          <VoteLockDrawerFooter
+            stToken={currentVault}
+            currentTab="lock"
+            isOptimisticGovernance
+            fallbackDelegate={DELEGATE}
+          />
+        </Provider>
+      )
+      const button = screen.getByRole('button')
+      expect(button).toBeDisabled()
+      fireEvent.click(button)
+      expect(writeContract).not.toHaveBeenCalled()
+    }
+  )
 
   it('approves the drawer vault, never the stale shared vault', () => {
     const store = createStore()

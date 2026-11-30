@@ -280,11 +280,7 @@ const getColumns = (migrations?: RowMigrations): ColumnDef<PortfolioVoteLock, an
                 )
               }}
             >
-              {migration.record.redeem ? (
-                <Trans>Continue migration</Trans>
-              ) : (
-                <Trans>Migrate</Trans>
-              )}
+              <Trans>Redeem</Trans>
             </Button>
           ) : (
             <ModifyButton voteLock={row.original} />

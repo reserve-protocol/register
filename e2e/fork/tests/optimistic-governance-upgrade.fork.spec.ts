@@ -103,6 +103,7 @@ const readAbi = parseAbi([
   'function feeRecipients(uint256) view returns (address recipient, uint96 portion)',
   'function unstakingDelay() view returns (uint256)',
   'function balanceOf(address) view returns (uint256)',
+  'function allowance(address,address) view returns (uint256)',
   'function getVotes(address) view returns (uint256)',
   'function delegates(address) view returns (address)',
   'function optimisticDelegates(address) view returns (address)',
@@ -118,7 +119,7 @@ test.skip(
   'run prepare-optimistic-governance.mjs first'
 )
 
-test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance, retires its old vault and moves a holder to its new vault from the Register UI`, async ({
+test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance, retires its old vault and lets a holder redeem without re-locking`, async ({
   page,
 }) => {
   test.setTimeout(600_000)
@@ -502,12 +503,13 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
   const oldDelegate = await read<Address>(manifest.oldVault, 'delegates', [
     manifest.proposer,
   ])
-  const isSet = (address: Address) => address.toLowerCase() !== zeroAddress
   const [vaultDelegate, vaultOptimisticDelegate] = await Promise.all([
     read<Address>(manifest.newVault, 'delegates', [manifest.proposer]),
     read<Address>(manifest.newVault, 'optimisticDelegates', [manifest.proposer]),
   ])
-  // An existing new-vault delegation wins; otherwise the old vault's delegate (self when none) carries over.
+  if (delegateMode === 'other') expect(getAddress(oldDelegate)).toBe(THIRD_PARTY)
+  const isSet = (address: Address) => address.toLowerCase() !== zeroAddress
+  // An existing vlRSR delegation wins; otherwise the old vault's delegate (self when none) carries over.
   const expectedDelegate = isSet(vaultDelegate)
     ? vaultDelegate
     : isSet(oldDelegate)
@@ -516,20 +518,14 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
   const expectedOptimisticDelegate = isSet(vaultOptimisticDelegate)
     ? vaultOptimisticDelegate
     : expectedDelegate
-  if (delegateMode === 'other') expect(getAddress(oldDelegate)).toBe(THIRD_PARTY)
   if (delegateMode === 'other-fresh') expect(getAddress(expectedDelegate)).toBe(THIRD_PARTY)
   await syncBrowserClock(page)
   const card = page.getByTestId('vote-lock-migration-card')
   const cta = page.getByTestId('vote-lock-migration-cta')
-  const modal = page.getByTestId('vote-lock-migration-modal')
-  const next = page.getByTestId('vote-lock-migration-next')
+  const lockCta = page.getByTestId('vote-lock-migration-lock')
+  const drawer = page.getByRole('dialog')
   const designDir = `${evidenceDir}/design`
   mkdirSync(designDir, { recursive: true })
-  // Only the dialog's own enter animation: skeleton pulses elsewhere on the page never finish.
-  const settled = () =>
-    modal.evaluate((el) =>
-      Promise.all(el.getAnimations({ subtree: true }).map((a) => a.finished))
-    )
   // Every state is captured at a desktop and a phone width for the design review.
   const capture = async (name: string, target: Page = page, focus = card) => {
     for (const [label, size] of [
@@ -539,7 +535,6 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
       await target.setViewportSize(size)
       await expect(focus.first()).toBeVisible({ timeout: 120_000 })
       await focus.first().scrollIntoViewIfNeeded()
-      if (focus === modal) await settled()
       await target.screenshot({ path: `${designDir}/${name}-${label}.png` })
     }
     await target.setViewportSize({ width: 1440, height: 900 })
@@ -556,6 +551,10 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
   await page.goto(`${dtfRoute}/governance`)
   await expect(card).toBeVisible({ timeout: 120_000 })
   await expect(page.getByTestId('vote-lock-open-btn')).toHaveCount(0)
+  await expect(page.getByTestId('vote-lock-migration-amount')).toHaveText(
+    new RegExp(`^\\d+(\\.\\d)?[KMB]? ${oldSymbol}$`),
+    { timeout: 120_000 }
+  )
   await capture('governance-card')
 
   // Portfolio lists the old position from the Reserve API; the fork's reads mark it as needing migration.
@@ -563,52 +562,70 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
   await expect(card).toContainText('vote-lock', { timeout: 120_000 })
   await capture('portfolio-banner')
   await capture('portfolio-row', page, page.getByTestId('vote-lock-migration-row-action'))
+  await page.getByTestId('vote-lock-migration-row-action').click()
+  await expect(cta).toBeFocused()
 
   await page.goto(`${dtfRoute}/overview`)
   await expect(wallet).toBeVisible({ timeout: 60_000 })
   await capture('overview-card')
 
+  // The card's own button sends the redeem; no dialog opens.
   await page.goto(`${dtfRoute}/governance`)
+  await expect(cta).toBeEnabled({ timeout: 120_000 })
   await cta.click()
-  await expect(next).toHaveAttribute('data-step', 'redeem', { timeout: 120_000 })
-  await expect(next).toBeEnabled({ timeout: 120_000 })
-  await capture('modal-redeem', page, modal)
-  await next.click()
-  await expect(next).not.toHaveAttribute('data-step', 'redeem', { timeout: 120_000 })
+  await expect(card).toContainText('Redemption complete', { timeout: 120_000 })
+  await expect(card).toContainText('returned to your wallet')
+  await expect(page.getByTestId('vote-lock-open-btn')).toBeVisible({ timeout: 120_000 })
+  await capture('card-complete')
 
-  // A reload after the redeem resumes from the recorded receipt, not from the (now empty) old position.
+  // A saved redemption survives a reload and keeps the lock CTA, not the Governance gate.
   await page.reload()
-  await expect(card).toContainText('Finish re-locking', { timeout: 120_000 })
-  await capture('card-recovering')
-  await cta.click()
-  for (const expected of ['approve', 'deposit']) {
-    await expect(next).toHaveAttribute('data-step', expected, {
+  await expect(card).toContainText('Redemption complete', { timeout: 120_000 })
+  await expect(lockCta).toBeEnabled({ timeout: 120_000 })
+  const sharesBeforeMigrationLock = await read<bigint>(manifest.newVault, 'balanceOf', [
+    manifest.proposer,
+  ])
+
+  if (safeMode) {
+    await page.getByTestId('vote-lock-migration-dismiss').click()
+    await expect(card).toHaveCount(0)
+  } else {
+    await lockCta.click()
+    await expect(page.getByTestId('vote-lock-input')).toHaveValue('')
+    await page.getByTestId('vote-lock-input').fill('1000')
+    await expect(page.getByTestId('vote-lock-output')).not.toHaveValue('', {
       timeout: 120_000,
     })
-    await expect(next).toBeEnabled({ timeout: 120_000 })
-    await capture(`modal-${expected}`, page, modal)
-    if (expected === 'deposit') {
-      const shown = getAddress(expectedDelegate)
-      await expect(modal).toContainText(
-        shown === getAddress(manifest.proposer)
-          ? 'delegated to you'
-          : `${shown.slice(0, 6)}...${shown.slice(-4)}`
+    if (delegateMode === 'other-fresh') {
+      await expect(page.getByTestId('vote-lock-fallback-delegate')).toContainText(
+        `Your votes stay delegated to ${THIRD_PARTY.slice(0, 6)}...${THIRD_PARTY.slice(-4)}`
       )
     }
-    await next.click()
+    await drawer.getByRole('checkbox').click()
+    await capture('drawer-after-redeem', page, page.getByTestId('vote-lock-submit'))
+    const lockSubmit = page.getByTestId('vote-lock-submit')
+    const allowance = () =>
+      read<bigint>(underlying, 'allowance', [manifest.proposer, manifest.newVault])
+    // The earlier lock may have left enough allowance, so the drawer can skip its approval step.
+    if ((await allowance()) < LOCK_AMOUNT) {
+      await expect(lockSubmit).toBeEnabled({ timeout: 120_000 })
+      await lockSubmit.click()
+      await expect
+        .poll(allowance, { timeout: 120_000 })
+        .toBeGreaterThanOrEqual(LOCK_AMOUNT)
+    }
+    await expect(lockSubmit).toBeEnabled({ timeout: 120_000 })
+    await lockSubmit.click()
+    await expect
+      .poll(
+        () => read<bigint>(manifest.newVault, 'balanceOf', [manifest.proposer]),
+        { timeout: 120_000 }
+      )
+      .toBeGreaterThan(sharesBeforeMigrationLock)
+    // The drawer closes itself after the lock; a lock from the card ends the migration.
+    await expect(drawer).toBeHidden({ timeout: 120_000 })
+    await expect(card).toHaveCount(0, { timeout: 120_000 })
   }
-  await expect(page.getByTestId('vote-lock-migration-done')).toBeVisible({
-    timeout: 120_000,
-  })
-  await capture('modal-done', page, modal)
-
-  // Closing the finished flow keeps an acknowledgment until the holder dismisses it.
-  await page.keyboard.press('Escape')
-  await expect(modal).toBeHidden()
-  await expect(card).toContainText(`locked in ${newSymbol}`)
-  await capture('card-complete')
-  await page.getByTestId('vote-lock-migration-dismiss').click()
-  await expect(card).toHaveCount(0)
   await expect(page.getByTestId('vote-lock-open-btn')).toBeVisible({ timeout: 120_000 })
 
   expect(
@@ -618,22 +635,17 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
     (await read<bigint>(manifest.newVault, 'balanceOf', [
       manifest.proposer,
     ])) - newSharesBefore
-  expect(newShares).toBeGreaterThan(0n)
+  const lockedFromCard = !safeMode
+  if (lockedFromCard) expect(newShares).toBeGreaterThan(0n)
+  else expect(newShares).toBe(0n)
   expect(
-    (
-      await read<Address>(manifest.newVault, 'delegates', [
-        manifest.proposer,
-      ])
-    ).toLowerCase()
-  ).toBe(expectedDelegate.toLowerCase())
-  expect(
-    await read<bigint>(manifest.newVault, 'getVotes', [expectedDelegate])
-  ).toBeGreaterThanOrEqual(newShares)
+    getAddress(await read<Address>(manifest.newVault, 'delegates', [manifest.proposer]))
+  ).toBe(getAddress(lockedFromCard ? expectedDelegate : vaultDelegate))
   expect(
     getAddress(
       await read<Address>(manifest.newVault, 'optimisticDelegates', [manifest.proposer])
     )
-  ).toBe(getAddress(expectedOptimisticDelegate))
+  ).toBe(getAddress(lockedFromCard ? expectedOptimisticDelegate : vaultOptimisticDelegate))
 
   writeFileSync(
     `${evidenceDir}/optimistic-governance.json`,

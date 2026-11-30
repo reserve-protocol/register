@@ -17,6 +17,7 @@ export const ExternalVoteLockDrawer = ({
   onOpenChange,
   onClose,
   initialTab,
+  fallbackDelegate,
 }: VoteLockDrawerProps & { dtfAddress?: Address }) => {
   const account = useAtomValue(walletAtom)
   const dtfParams =
@@ -83,6 +84,7 @@ export const ExternalVoteLockDrawer = ({
       onOpenChange={onOpenChange}
       onClose={onClose}
       initialTab={initialTab}
+      fallbackDelegate={fallbackDelegate}
     />
   )
 }

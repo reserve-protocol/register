@@ -1,7 +1,7 @@
 import { render, cleanup } from '@testing-library/react'
 import { Provider, createStore } from 'jotai'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { getAddress } from 'viem'
+import { getAddress, type Address } from 'viem'
 import { walletAtom } from '@/state/atoms'
 import { ExternalVoteLockDrawer } from '../../external-vote-lock-drawer'
 import type { StTokenExtended } from '../../atoms'
@@ -57,12 +57,12 @@ const optimisticDtf = (vault: string) => ({
 })
 const refetch = vi.fn()
 
-function openDrawer() {
+function openDrawer(fallbackDelegate?: Address) {
   const store = createStore()
   store.set(walletAtom, SAFE)
   render(
     <Provider store={store}>
-      <ExternalVoteLockDrawer stToken={selectedVault} dtfAddress={DTF} open />
+      <ExternalVoteLockDrawer stToken={selectedVault} dtfAddress={DTF} fallbackDelegate={fallbackDelegate} open />
     </Provider>
   )
   return mocks.drawer.mock.calls.at(-1)![0]
@@ -124,6 +124,11 @@ describe('external vault state identity', () => {
     })
     expect(openDrawer().voteLockState).toBe(selectedState)
     expect(mocks.vaultState).toHaveBeenCalledWith(undefined)
+  })
+
+  it('passes the opt-in old delegate to the normal drawer', () => {
+    mocks.dtfState.mockReturnValue({ data: selectedState, refetch })
+    expect(openDrawer(SAFE).fallbackDelegate).toBe(SAFE)
   })
 
   it('rejects state cached for another account', () => {

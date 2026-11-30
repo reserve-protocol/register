@@ -1,8 +1,8 @@
-import { useMemo } from 'react'
+import { useCallback, useMemo } from 'react'
 import { erc20Abi, parseAbi, type Address } from 'viem'
 import { useReadContracts } from '@/hooks/use-read-contracts'
 import { readMigrationRecord, type MigrationRecord } from './migration-record'
-import { isRetired } from './migration-state'
+import { isMigrationClosed, isRetired } from './migration-state'
 import { useMigrationRecordsVersion } from './use-migration-record'
 
 export const legacyVaultAbi = parseAbi([
@@ -12,7 +12,6 @@ export const legacyVaultAbi = parseAbi([
   'function asset() view returns (address)',
   'function symbol() view returns (string)',
   'function delegates(address) view returns (address)',
-  'function previewRedeem(uint256) view returns (uint256)',
 ])
 
 export type MigrationCandidate = {
@@ -67,6 +66,7 @@ export const useVoteLockMigrations = (
     contracts,
     query: { enabled: candidates.length > 0 },
   })
+  const refresh = useCallback(() => void refetch(), [refetch])
   const per = OLD_READS.length + 3
 
   const vaults = candidates.map((candidate, index) => {
@@ -114,9 +114,9 @@ export const useVoteLockMigrations = (
     ? vaults.flatMap(({ candidate, retired, shares, underlying, symbol, newSymbol }) => {
         if (!retired || !underlying) return []
         const record = readMigrationRecord({ ...candidate, account })
-        // A redeemed position, or one whose redeem is still confirming, has no old shares left; its record carries it.
-        const inProgress = (!!record.redeem || !!record.pending) && !record.acknowledged
-        if (shares === 0n && !inProgress) return []
+        // Keep the receipt or in-flight redemption visible when the old shares are gone.
+        const hasRedemption = !!record.redeem || record.pending?.step === 'redeem'
+        if (isMigrationClosed(record) || (shares === 0n && !hasRedemption)) return []
         return [
           {
             ...candidate,
@@ -127,7 +127,7 @@ export const useVoteLockMigrations = (
             shares,
             underlying,
             record,
-            refetch: () => void refetch(),
+            refetch: refresh,
           },
         ]
       })
@@ -138,6 +138,6 @@ export const useVoteLockMigrations = (
     hasRetiredVoteLock: vaults.some((vault) => vault.retired),
     retiredNewSymbol: vaults.find((vault) => vault.retired)?.newSymbol ?? '',
     isLoading,
-    refetch: () => void refetch(),
+    refetch: refresh,
   }
 }

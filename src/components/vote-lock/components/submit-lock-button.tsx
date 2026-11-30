@@ -1,7 +1,9 @@
 import TransactionButton from '@/components/ui/transaction-button'
 import { walletAtom } from '@/state/atoms'
-import { useLingui } from '@lingui/react/macro'
+import { shortenAddress } from '@/utils'
+import { Trans, useLingui } from '@lingui/react/macro'
 import {
+  prepareContractCall,
   prepareVoteLockDepositPlan,
   type ContractCall,
 } from '@reserve-protocol/react-sdk'
@@ -9,7 +11,14 @@ import { useAtomValue, useSetAtom } from 'jotai'
 import { useResetAtom } from 'jotai/utils'
 import { useEffect, useRef, useState } from 'react'
 import { toast } from 'sonner'
-import { parseUnits, zeroAddress } from 'viem'
+import {
+  getAddress,
+  isAddress,
+  parseAbi,
+  parseUnits,
+  zeroAddress,
+  type Address,
+} from 'viem'
 import { useWaitForTransactionReceipt, useWriteContract } from 'wagmi'
 import {
   closeDrawerAtom,
@@ -21,17 +30,26 @@ import {
   voteLockStateAtom,
 } from '../atoms'
 import { useLockQuote } from '../hooks/use-vote-lock-quotes'
-import { getWriteContractParams, isSameAddress } from '../utils'
+import {
+  getWriteContractParams,
+  isSameAddress,
+  isVoteLockStateFor,
+} from '../utils'
 
 const PROCESSING_DELAY = 10_000
+const depositAndDelegateAbi = parseAbi([
+  'function depositAndDelegate(uint256 assets, address delegatee, address optimisticDelegatee) returns (uint256)',
+])
 
 const SubmitLockButton = ({
   stToken,
   isVaultReady,
+  fallbackDelegate,
   onSuccess,
 }: {
   stToken: StTokenExtended
   isVaultReady: boolean
+  fallbackDelegate?: Address
   onSuccess?: () => void
 }) => {
   const { t } = useLingui()
@@ -64,10 +82,27 @@ const SubmitLockButton = ({
   const needsApproval = allowance < amountToLock
   const hasBalance = balance !== undefined && balance >= amountToLock
   const currentDelegate = voteLockState?.delegate
+  const currentFastDelegate = voteLockState?.optimisticDelegate
+  const fallback =
+    fallbackDelegate &&
+    fallbackDelegate !== zeroAddress &&
+    isAddress(fallbackDelegate, { strict: false })
+      ? getAddress(fallbackDelegate)
+      : undefined
+  // An unknown read is not an unset delegate: the custom deposit sets both seats.
+  const canLock =
+    isVaultReady &&
+    (!fallback ||
+      (isVoteLockStateFor(voteLockState, stToken.id, account) &&
+        !!currentDelegate &&
+        !!currentFastDelegate))
+  const fallbackNormal = fallback && currentDelegate === zeroAddress
+  const fallbackFast = fallback && currentFastDelegate === zeroAddress
   const shouldDelegateToSelf =
-    !currentDelegate ||
-    currentDelegate === zeroAddress ||
-    isSameAddress(currentDelegate, account)
+    !fallback &&
+    (!currentDelegate ||
+      currentDelegate === zeroAddress ||
+      isSameAddress(currentDelegate, account))
   const plan =
     shouldDelegateToSelf || account
       ? prepareVoteLockDepositPlan({
@@ -89,7 +124,24 @@ const SubmitLockButton = ({
       : undefined
   const approvalCall =
     plan?.type === 'approval-required' ? plan.approvals[0] : undefined
-  const lockCall = plan?.call
+  const lockCall =
+    canLock &&
+    fallback &&
+    currentDelegate &&
+    currentFastDelegate &&
+    (fallbackNormal || fallbackFast)
+      ? prepareContractCall({
+          chainId: stToken.chainId,
+          address: stToken.id,
+          abi: depositAndDelegateAbi,
+          functionName: 'depositAndDelegate',
+          args: [
+            amountToLock,
+            fallbackNormal ? fallback : currentDelegate,
+            fallbackFast ? fallback : currentFastDelegate,
+          ],
+        })
+      : plan?.call
   const {
     data: sharesToMint,
     quotedAmount,
@@ -126,17 +178,19 @@ const SubmitLockButton = ({
   })
 
   const write = (call: ContractCall | undefined) => {
-    if (!isVaultReady || !account || !call) return
+    if (!canLock || !account || !call) return
 
     pendingSupplyDelta.current =
-      sharesToMint !== undefined && !quoteIsStale && quotedAmount === amountToLock
+      sharesToMint !== undefined &&
+      !quoteIsStale &&
+      quotedAmount === amountToLock
         ? sharesToMint
         : 0n
     writeContract(getWriteContractParams(call))
   }
 
   const approve = () => {
-    if (!isVaultReady || !account || !approvalCall) return
+    if (!canLock || !account || !approvalCall) return
 
     pendingApprovalAmount.current = amountToLock
     writeApprove(getWriteContractParams(approvalCall))
@@ -189,44 +243,60 @@ const SubmitLockButton = ({
   ])
 
   return (
-    <TransactionButton
-      chain={stToken.chainId}
-      disabled={
-        !isVaultReady ||
-        !checkbox ||
-        receipt?.status === 'success' ||
-        amountToLock === 0n ||
-        !hasBalance
-      }
-      loading={
-        isProcessing ||
-        (!receipt &&
-          (readyToSubmit
-            ? isLoading || (hash !== undefined && !receipt)
-            : approving ||
-              (approvalHash !== undefined && !approvalReceipt)))
-      }
-      loadingText={
-        isProcessing
-          ? t`Processing transaction...`
-          : hash !== undefined
-            ? t`Confirming tx...`
-            : t`Pending, sign in wallet`
-      }
-      onClick={readyToSubmit ? () => write(lockCall) : approve}
-      text={
-        receipt?.status === 'success'
-          ? t`Transaction confirmed`
-          : readyToSubmit
-            ? t`Vote lock ${stToken.underlying.symbol}`
-            : t`Approve use of ${stToken.underlying.symbol}`
-      }
-      className="w-full"
-      error={
-        readyToSubmit ? error || txError : approvalError || approvalTxError
-      }
-      data-testid="vote-lock-submit"
-    />
+    <>
+      {canLock && fallback && (fallbackNormal || fallbackFast) && (
+        <p
+          data-testid="vote-lock-fallback-delegate"
+          className="mx-4 mb-2 text-sm text-legend"
+          title={fallback}
+        >
+          {fallbackNormal && fallbackFast ? (
+            <Trans>Your votes stay delegated to {shortenAddress(fallback)}</Trans>
+          ) : fallbackNormal ? (
+            <Trans>Your normal votes stay delegated to {shortenAddress(fallback)}</Trans>
+          ) : (
+            <Trans>Your fast votes stay delegated to {shortenAddress(fallback)}</Trans>
+          )}
+        </p>
+      )}
+      <TransactionButton
+        chain={stToken.chainId}
+        disabled={
+          !canLock ||
+          !checkbox ||
+          receipt?.status === 'success' ||
+          amountToLock === 0n ||
+          !hasBalance
+        }
+        loading={
+          isProcessing ||
+          (!receipt &&
+            (readyToSubmit
+              ? isLoading || (hash !== undefined && !receipt)
+              : approving || (approvalHash !== undefined && !approvalReceipt)))
+        }
+        loadingText={
+          isProcessing
+            ? t`Processing transaction...`
+            : hash !== undefined
+              ? t`Confirming tx...`
+              : t`Pending, sign in wallet`
+        }
+        onClick={readyToSubmit ? () => write(lockCall) : approve}
+        text={
+          receipt?.status === 'success'
+            ? t`Transaction confirmed`
+            : readyToSubmit
+              ? t`Vote lock ${stToken.underlying.symbol}`
+              : t`Approve use of ${stToken.underlying.symbol}`
+        }
+        className="w-full"
+        error={
+          readyToSubmit ? error || txError : approvalError || approvalTxError
+        }
+        data-testid="vote-lock-submit"
+      />
+    </>
   )
 }
 

@@ -6,7 +6,8 @@ import { Trans } from '@lingui/react/macro'
 import { useSetAtom } from 'jotai'
 import { Binoculars, Eye, Landmark, X } from 'lucide-react'
 import { MigrationCard } from '@/components/vote-lock/migration/migration-card'
-import { useEffect, useMemo, useState } from 'react'
+import { migrationRecordKey } from '@/components/vote-lock/migration/migration-record'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { isAddress } from 'viem'
 import { useAccount } from 'wagmi'
@@ -31,7 +32,7 @@ import VotingPower from './components/voting-power'
 import { usePortfolio } from './hooks/use-portfolio'
 import { usePortfolioNow } from './hooks/use-portfolio-now'
 import { hasReserveActivity } from './utils'
-import { usePortfolioVoteLockMigrations } from './hooks/use-portfolio-vote-lock-migrations'
+import { migrationKey, usePortfolioVoteLockMigrations } from './hooks/use-portfolio-vote-lock-migrations'
 
 const ConnectPrompt = () => (
   <div data-testid="portfolio-connect-prompt" className="container mx-auto flex min-h-[calc(100vh-96px)] items-center justify-center px-4 py-10">
@@ -137,20 +138,30 @@ const PortfolioPage = () => {
 
   usePortfolioNow()
   const { migrations, byKey } = usePortfolioVoteLockMigrations()
-  const [migrationOpen, setMigrationOpen] = useState(false)
+  const migrationRef = useRef<HTMLElement>(null)
   const [selectedMigration, setSelectedMigration] = useState<string>()
+  const [migrationFocus, setMigrationFocus] = useState(0)
   const shownMigration =
-    (selectedMigration && byKey.get(selectedMigration)) || migrations[0]
+    migrations.find(
+      (migration) => migrationKey(migration.chainId, migration.oldVoteLock) === selectedMigration
+    ) ?? migrations[0]
   const rowMigrations = useMemo(
     () => ({
       byKey,
       onMigrate: (key: string) => {
         setSelectedMigration(key)
-        setMigrationOpen(true)
+        setMigrationFocus((count) => count + 1)
       },
     }),
     [byKey]
   )
+
+  useEffect(() => {
+    if (!migrationFocus) return
+    const banner = migrationRef.current
+    banner?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    banner?.querySelector<HTMLButtonElement>('[data-testid="vote-lock-migration-cta"]')?.focus({ preventScroll: true })
+  }, [migrationFocus])
 
   useEffect(() => {
     setPortfolioData(data ?? null)
@@ -181,7 +192,7 @@ const PortfolioPage = () => {
     )
   if (isLoading || !data)
     return <PortfolioSkeleton isImpersonating={!!impersonatedAddress} />
-  if (!hasReserveActivity(data)) {
+  if (!hasReserveActivity(data) && (!shownMigration || impersonatedAddress)) {
     if (!impersonatedAddress) return <EmptyPortfolioPrompt />
     // Keep the impersonation banner (and its exit control) even when the
     // impersonated wallet has no activity.
@@ -212,12 +223,12 @@ const PortfolioPage = () => {
       )}
       {!impersonatedAddress && shownMigration && (
         <MigrationCard
+          ref={migrationRef}
+          key={migrationRecordKey(shownMigration)}
           migration={shownMigration}
           page="portfolio"
           layout="banner"
           context="vault"
-          open={migrationOpen}
-          onOpenChange={setMigrationOpen}
         />
       )}
       {/* Top section: Chart + Sidebar */}
