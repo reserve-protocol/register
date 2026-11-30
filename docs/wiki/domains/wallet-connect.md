@@ -68,16 +68,24 @@ variables; do not style kit internals.
 
 Connect-time chain: the kit connects on wagmi's current chain (`useChainId()`:
 the last connected chain, mainnet on a fresh browser), not the wallet's, and
-asks the wallet to switch if it is elsewhere. Injected wallets keep this.
-WalletConnect does not: `patches/solariskit@1.12.1.patch` makes the kit's
-`useWalletConnectors` send no chain for `type === 'walletConnect'`, so neither
-the wagmi connector nor the kit asks for a switch, and the wallet connects on
-its own chain. The app's wrong-network UX handles a mismatch. Before the patch,
-a wallet that rejected or ignored the switch (a chain-bound Safe, or a mobile
-wallet without that chain) left the app disconnected while the wallet showed
-an approved session. Regression test:
-`src/state/chain/tests/walletconnect-connect-chain.test.tsx`. On a kit bump,
-re-apply the patch or drop it if upstream changed the target precedence.
+asks the wallet to switch if it is elsewhere. The switch happens in two
+places: inside the wagmi WalletConnect connector's `connect()`, before the
+connection reaches wagmi's store, and again in the kit's `connectWallet` after
+it. Injected wallets keep this behavior. For WalletConnect,
+`src/state/chain/utils/connect-on-wallet-chain.ts` wraps every connector with
+`type === 'walletConnect'` and removes `chainId` from all its connect calls.
+The kit is the only caller that passes one, and an explicit chain is removed
+too. The connector then connects on the wallet's chain, and wagmi records the
+connection. The kit still sends its follow-up switch after that. If the wallet
+rejects or ignores it, the app stays connected on the wallet's chain and shows
+the wrong-network UX. Before this wrapper, a wallet that rejected or ignored
+the first switch left the app disconnected while the wallet showed an
+approved session. Examples are a chain-bound Safe and a mobile wallet without
+that chain. Regression test:
+`src/state/chain/tests/walletconnect-connect-chain.test.tsx`. It reads the
+kit's internal hook by file path. Check it on every kit bump. The project does
+not patch dependencies (`project.md` § Safety Rules), so this fix stays in
+application code.
 
 Safe over WalletConnect is unverified on this kit with real wallets.
 `useConnectWithReset` (disconnect-before-open) stays.

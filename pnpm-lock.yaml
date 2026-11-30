@@ -9,9 +9,6 @@ overrides:
   react: ^18.3.1
   react-dom: ^18.3.1
 
-patchedDependencies:
-  solariskit@1.12.1: b6b1d72f5406c1ce87321e24928b72e58d50dce3e90d9b8e94b64f0e3007c5f4
-
 importers:
 
   .:
@@ -255,7 +252,7 @@ importers:
         version: 5.0.1
       solariskit:
         specifier: 1.12.1
-        version: 1.12.1(patch_hash=b6b1d72f5406c1ce87321e24928b72e58d50dce3e90d9b8e94b64f0e3007c5f4)(654d9ac1d5eebd9cc15626460cb9bb97)
+        version: 1.12.1(654d9ac1d5eebd9cc15626460cb9bb97)
       sonner:
         specifier: ^1.7.4
         version: 1.7.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -15067,7 +15064,7 @@ snapshots:
 
   slow-redact@0.3.2: {}
 
-  solariskit@1.12.1(patch_hash=b6b1d72f5406c1ce87321e24928b72e58d50dce3e90d9b8e94b64f0e3007c5f4)(654d9ac1d5eebd9cc15626460cb9bb97):
+  solariskit@1.12.1(654d9ac1d5eebd9cc15626460cb9bb97):
     dependencies:
       '@akshatmittal/polycons': 1.1.2
       '@stylexjs/stylex': 0.19.1

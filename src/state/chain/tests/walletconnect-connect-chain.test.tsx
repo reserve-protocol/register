@@ -1,13 +1,15 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { act, renderHook, waitFor } from '@testing-library/react'
 import { SolarisEthereumProvider } from 'solariskit'
-// The kit does not export the hook it connects with, and the patch lives in it.
+// The kit does not export the hook its connect modal uses, and the bug is in what that hook sends.
 import * as kitConnectors from '../../../../node_modules/solariskit/dist/wallets/useWalletConnectors.js'
 import type { WalletConnector } from '../../../../node_modules/solariskit/dist/wallets/useWalletConnectors.js'
 import type { ReactNode } from 'react'
+import { UserRejectedRequestError } from 'viem'
 import { describe, expect, it, vi } from 'vitest'
 import { WagmiProvider, createConfig, createConnector, http } from 'wagmi'
 import { base, mainnet } from 'wagmi/chains'
+import { connectOnWalletChain } from '../utils/connect-on-wallet-chain'
 
 const { useWalletConnectors } = kitConnectors as unknown as {
   useWalletConnectors: () => WalletConnector[]
@@ -15,16 +17,23 @@ const { useWalletConnectors } = kitConnectors as unknown as {
 
 const WALLET = '0x1111111111111111111111111111111111111111'
 
-const stubConnector = (type: string) => {
+// A wallet bound to Base that rejects every switch, like a Safe on Base.
+const chainBoundWallet = (type: string) => {
   const connect = vi.fn()
-  const switchChain = vi.fn()
+  const switchChain = vi.fn(async (_chainId: number) => {
+    throw new UserRejectedRequestError(new Error('Safe cannot switch'))
+  })
   const connector = createConnector(() => ({
     id: type,
     name: type,
     type,
     isSolarisConnector: true,
+    // Same as the wagmi connectors: a requested chain other than the wallet's is switched to before connect resolves.
     async connect(params?: { chainId?: number }) {
       connect(params)
+      if (params?.chainId && params.chainId !== base.id) {
+        await switchChain(params.chainId)
+      }
       return { accounts: [WALLET], chainId: base.id } as never
     },
     async disconnect() {},
@@ -41,21 +50,21 @@ const stubConnector = (type: string) => {
       return false
     },
     async switchChain({ chainId }: { chainId: number }) {
-      switchChain(chainId)
-      return chainId === base.id ? base : mainnet
+      await switchChain(chainId)
+      return base
     },
     onAccountsChanged() {},
     onChainChanged() {},
     onDisconnect() {},
   }))
-  return { connector, connect, switchChain }
+  return { connector, connect }
 }
 
-const connectWith = async (type: string) => {
-  const stub = stubConnector(type)
+const connectFromKit = async (type: string) => {
+  const wallet = chainBoundWallet(type)
   const config = createConfig({
     chains: [mainnet, base],
-    connectors: [stub.connector],
+    connectors: [connectOnWalletChain(wallet.connector)],
     transports: { [mainnet.id]: http(), [base.id]: http() },
   })
   const wrapper = ({ children }: { children: ReactNode }) => (
@@ -67,26 +76,26 @@ const connectWith = async (type: string) => {
   )
   const { result } = renderHook(() => useWalletConnectors(), { wrapper })
   await waitFor(() => expect(result.current).toHaveLength(1))
-  await act(() => result.current[0].connect())
-  return stub
+  await act(() => result.current[0].connect().catch(() => {}))
+  return { config, connect: wallet.connect }
 }
 
-describe('connect-time chain of the wallet kit', () => {
-  it('connects WalletConnect on the chain the wallet is on', async () => {
-    const { connect, switchChain } = await connectWith('walletConnect')
+describe('connect from the wallet kit while the app is on mainnet', () => {
+  it('registers a WalletConnect wallet on its own chain when it rejects the switch', async () => {
+    const { config, connect } = await connectFromKit('walletConnect')
 
     expect(connect).toHaveBeenCalledWith(
       expect.objectContaining({ chainId: undefined })
     )
-    expect(switchChain).not.toHaveBeenCalled()
+    expect(config.state.status).toBe('connected')
+    expect(config.state.chainId).toBe(base.id)
   })
 
-  it('still moves an injected wallet to the app chain', async () => {
-    const { connect, switchChain } = await connectWith('injected')
+  it('keeps the stock connect chain for injected wallets', async () => {
+    const { connect } = await connectFromKit('injected')
 
     expect(connect).toHaveBeenCalledWith(
       expect.objectContaining({ chainId: mainnet.id })
     )
-    expect(switchChain).toHaveBeenCalledWith(mainnet.id)
   })
 })
