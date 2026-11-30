@@ -177,6 +177,22 @@ msgstr "已 Redeem {0} {1}！"
 msgid "{0} {noun}"
 msgstr "{0} {noun}"
 
+#. placeholder {0}: formatAmount(flow.shares)
+#: src/components/vote-lock/migration/migration-card.tsx:296
+msgid "{0} {oldSymbol}"
+msgstr "{0} {oldSymbol}"
+
+#. placeholder {0}: formatAmount(flow.shares)
+#. placeholder {1}: formatAmount(flow.estimate)
+#: src/components/vote-lock/migration/migration-card.tsx:292
+msgid "{0} {oldSymbol} · about {1} {symbol}"
+msgstr "{0} {oldSymbol} · 约 {1} {symbol}"
+
+#. placeholder {0}: formatAmount(flow.redeemed)
+#: src/components/vote-lock/migration/migration-card.tsx:237
+msgid "{0} {symbol} returned to your wallet. Lock it in {vault} to vote and earn rewards."
+msgstr "{0} {symbol} 已返还到你的 Wallet。将其锁定到 {vault} 即可投票并赚取奖励。"
+
 #. placeholder {0}: formatPercentage(s.weight)
 #. placeholder {1}: formatPercentage(s.estApy)
 #: src/views/index-dtf/overview/components/yield-index/yield-index-composition-mobile.tsx:57
@@ -597,8 +613,8 @@ msgstr "{symbol} 市值"
 
 #: src/components/vote-lock/migration/migration-card.tsx:160
 #: src/components/vote-lock/migration/migration-modal.tsx:47
-msgid "{symbol} was returned to your wallet."
-msgstr "{symbol} 已返还到你的 Wallet。"
+#~ msgid "{symbol} was returned to your wallet."
+#~ msgstr "{symbol} 已返还到你的 Wallet。"
 
 #: src/views/index-dtf/issuance/async-mint/components/ondo-limits-banner.tsx:67
 msgid "{symbolList} are outside trading hours, so minting and redeeming is unavailable right now."
@@ -991,7 +1007,7 @@ msgstr "整个 Reserve"
 msgid "Action"
 msgstr "操作"
 
-#: src/components/vote-lock/migration/migration-card.tsx:181
+#: src/components/vote-lock/migration/migration-card.tsx:265
 msgid "Action needed"
 msgstr "需要操作"
 
@@ -1547,7 +1563,7 @@ msgstr "授权 RSR"
 #. placeholder {0}: stToken.underlying.symbol
 #. placeholder {0}: tokenIn.symbol
 #. placeholder {0}: usedToken.symbol || 'ERC20'
-#: src/components/vote-lock/components/submit-lock-button.tsx:289
+#: src/components/vote-lock/components/submit-lock-button.tsx:291
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:153
 #: src/views/yield-dtf/issuance/components/zapV2/submit/ZapApprovalButton.tsx:61
 msgid "Approve use of {0}"
@@ -2659,8 +2675,8 @@ msgid "Close DTF pages"
 msgstr "关闭 DTF 页面"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:53
-msgid "Close migration"
-msgstr "关闭迁移"
+#~ msgid "Close migration"
+#~ msgstr "关闭迁移"
 
 #: src/components/layout/header/components/mobile-navigation-drawer.tsx:227
 msgid "Close navigation menu"
@@ -2887,7 +2903,7 @@ msgstr "确认所做的更改"
 msgid "Confirm delegate"
 msgstr "确认委托"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:25
+#: src/components/vote-lock/migration/migration-card.tsx:206
 msgid "Confirm in wallet..."
 msgstr "请在 Wallet 中确认..."
 
@@ -2929,14 +2945,14 @@ msgstr "确认授权中..."
 msgid "Confirming transaction"
 msgstr "交易确认中"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:27
+#: src/components/vote-lock/migration/migration-card.tsx:210
 #: src/views/index-dtf/issuance/manual/components/index-manual-issuance.tsx:202
 msgid "Confirming transaction..."
 msgstr "确认交易中……"
 
 #: src/components/stake-drawer/components/submit-stake-button.tsx:217
 #: src/components/stake-drawer/components/submit-unstake-button.tsx:104
-#: src/components/vote-lock/components/submit-lock-button.tsx:280
+#: src/components/vote-lock/components/submit-lock-button.tsx:282
 #: src/components/vote-lock/components/submit-unlock-button.tsx:164
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/confirm-manual-deploy-button.tsx:182
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:141
@@ -2970,7 +2986,7 @@ msgstr "连接钱包"
 msgid "Connect a wallet to see your votes"
 msgstr "连接 Wallet 以查看你的投票"
 
-#: src/components/vote-lock/migration/migration-card.tsx:279
+#: src/components/vote-lock/migration/migration-card.tsx:379
 msgid "Connect to check"
 msgstr "连接以检查"
 
@@ -3016,8 +3032,8 @@ msgid "Continue"
 msgstr "继续"
 
 #: src/views/portfolio-page/components/vote-locked-positions.tsx:284
-msgid "Continue migration"
-msgstr "继续迁移"
+#~ msgid "Continue migration"
+#~ msgstr "继续迁移"
 
 #: src/components/layout/navigation/TokenNavigation.tsx:221
 #: src/views/yield-dtf/settings/components/navigation-sidebar.tsx:18
@@ -3121,7 +3137,7 @@ msgstr "无法读取此 DTF 的再平衡 nonce 或治理时间。请稍后再试
 msgid "Couldn't read this DTF's trade allowlist. Try again later."
 msgstr "无法读取此 DTF 的交易允许列表，请稍后再试。"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:30
+#: src/components/vote-lock/migration/migration-card.tsx:216
 msgid "Couldn't send the transaction · Retry"
 msgstr "无法发送交易 · 重试"
 
@@ -3787,6 +3803,7 @@ msgstr "讨论生态系统的想法"
 #: src/components/rtoken-setup/basket/CustomCollateral.tsx:115
 #: src/components/rtoken-setup/components/RolesEdit.tsx:52
 #: src/components/transaction-modal/TransactionError.tsx:23
+#: src/components/vote-lock/migration/migration-card.tsx:59
 msgid "Dismiss"
 msgstr "忽略"
 
@@ -3877,8 +3894,8 @@ msgstr "没看到你的代币？"
 
 #: src/components/vote-lock/migration/migration-card.tsx:170
 #: src/components/vote-lock/migration/migration-modal.tsx:84
-msgid "Done"
-msgstr "完成"
+#~ msgid "Done"
+#~ msgstr "完成"
 
 #: src/views/index-dtf/factsheet/components/net-performance-summary.tsx:119
 msgid "Download as CSV"
@@ -4779,7 +4796,7 @@ msgstr "连接 Wallet 失败"
 msgid "Failed to find a route"
 msgstr "未能找到路由"
 
-#: src/views/portfolio-page/index.tsx:175
+#: src/views/portfolio-page/index.tsx:183
 msgid "Failed to load portfolio data"
 msgstr "加载投资组合数据失败"
 
@@ -4817,8 +4834,8 @@ msgid "fast delegate"
 msgstr "快速委托人"
 
 #: src/components/vote-lock/components/submit-lock-button.tsx:255
-msgid "Fast delegate after locking: {fallback}"
-msgstr "锁定后的快速委托人：{fallback}"
+#~ msgid "Fast delegate after locking: {fallback}"
+#~ msgstr "锁定后的快速委托人：{fallback}"
 
 #: src/views/index-dtf/governance/views/propose/components/proposal-type-selector.tsx:123
 msgid "Fast Governance"
@@ -6310,7 +6327,7 @@ msgstr "锁定 ${0} 以参与治理"
 #~ msgid "Lock complete"
 #~ msgstr "锁定完成"
 
-#: src/components/vote-lock/migration/migration-card.tsx:142
+#: src/components/vote-lock/migration/migration-card.tsx:254
 #: src/views/index-dtf/components/vote-lock-migration/upcoming-vote-lock.tsx:111
 msgid "Lock in {vault}"
 msgstr "锁定到 {vault}"
@@ -6662,8 +6679,8 @@ msgid "Metadata"
 msgstr "元数据"
 
 #: src/views/portfolio-page/components/vote-locked-positions.tsx:286
-msgid "Migrate"
-msgstr "迁移"
+#~ msgid "Migrate"
+#~ msgstr "迁移"
 
 #: src/views/index-dtf/governance/views/propose/upgrade-banners/propose-optimistic-governance-upgrade.tsx:336
 msgid "Migrate this DTF to Reserve Optimistic Governor using the configured successor vote-lock vault. Update governance, roles and the governance fee recipient through the upgrade spell."
@@ -7454,8 +7471,8 @@ msgid "Normal Delegate"
 msgstr "普通委托人"
 
 #: src/components/vote-lock/components/submit-lock-button.tsx:250
-msgid "Normal delegate after locking: {fallback}"
-msgstr "锁定后的普通委托人：{fallback}"
+#~ msgid "Normal delegate after locking: {fallback}"
+#~ msgstr "锁定后的普通委托人：{fallback}"
 
 #: src/views/index-dtf/governance/components/proposal-preview/vote-lock-upgrade-preview.tsx:103
 msgid "Not a registered {VOTE_LOCK_UPGRADE_TO} implementation"
@@ -7542,7 +7559,7 @@ msgstr "旧单位"
 #~ msgid "Old vote-lock shares"
 #~ msgstr "旧 vote-lock 份额"
 
-#: src/components/vote-lock/migration/migration-card.tsx:267
+#: src/components/vote-lock/migration/migration-card.tsx:367
 msgid "Old vote-locks for this DTF no longer vote or earn rewards. If you already moved yours or only locked in {vault}, you're all set. Connect to check this wallet."
 msgstr "此 DTF 的旧 vote-lock 已不能投票或赚取奖励。如果你已迁移，或只在 {vault} 中锁定，则无需操作。请连接以检查此 Wallet。"
 
@@ -7843,7 +7860,7 @@ msgstr "赚取收益"
 msgid "Participate and earn"
 msgstr "参与并赚取收益"
 
-#: src/views/portfolio-page/components/vote-locked-positions.tsx:313
+#: src/views/portfolio-page/components/vote-locked-positions.tsx:309
 msgid "Participate in governance with any ERC-20 token and earn APY rewards. <0>Learn more</0>."
 msgstr "使用任意 ERC-20 代币参与治理并赚取 APY 奖励。<0>了解更多</0>。"
 
@@ -7931,7 +7948,7 @@ msgstr "待处理的提取"
 #: src/components/stake-drawer/components/submit-unstake-button.tsx:105
 #: src/components/transaction-modal/index.tsx:159
 #: src/components/vote-lock/components/submit-delegate-button.tsx:182
-#: src/components/vote-lock/components/submit-lock-button.tsx:281
+#: src/components/vote-lock/components/submit-lock-button.tsx:283
 #: src/components/vote-lock/components/submit-unlock-button.tsx:165
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/confirm-manual-deploy-button.tsx:182
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:142
@@ -8192,7 +8209,7 @@ msgstr "Pool"
 #: src/components/governance/address-hovercard/address-profile-card.tsx:346
 #: src/components/layout/header/components/app-navigation.tsx:84
 #: src/components/layout/header/components/mobile-navigation-drawer.tsx:132
-#: src/views/portfolio-page/index.tsx:172
+#: src/views/portfolio-page/index.tsx:180
 msgid "Portfolio"
 msgstr "我的资产"
 
@@ -8387,7 +8404,7 @@ msgstr "在 Wallet 中继续"
 
 #: src/components/stake-drawer/components/submit-stake-button.tsx:215
 #: src/components/stake-drawer/components/submit-unstake-button.tsx:102
-#: src/components/vote-lock/components/submit-lock-button.tsx:278
+#: src/components/vote-lock/components/submit-lock-button.tsx:280
 #: src/components/vote-lock/components/submit-unlock-button.tsx:162
 msgid "Processing transaction..."
 msgstr "正在处理交易..."
@@ -8905,6 +8922,7 @@ msgstr "记录上限"
 #: src/views/index-dtf/issuance/manual/components/index-manual-issuance.tsx:195
 #: src/views/index-dtf/overview/components/index-transaction-table-with-swaps/columns.tsx:24
 #: src/views/index-dtf/overview/components/index-transaction-table.tsx:25
+#: src/views/portfolio-page/components/vote-locked-positions.tsx:283
 #: src/views/yield-dtf/issuance/components/redeem/RedeemInput.tsx:16
 #: src/views/yield-dtf/issuance/components/zapV2/ZapTabs.tsx:24
 #: src/views/yield-dtf/overview/components/hero/overview-actions.tsx:139
@@ -8932,12 +8950,12 @@ msgstr "将 {0} Redeem 为 {1}。"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:31
 #: src/components/vote-lock/migration/migration-modal.tsx:42
-msgid "Redeem {oldSymbol}"
-msgstr "Redeem {oldSymbol}"
+#~ msgid "Redeem {oldSymbol}"
+#~ msgstr "Redeem {oldSymbol}"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:48
-msgid "Redeem all your old-vault shares. {symbol} arrives in your wallet in this transaction."
-msgstr "Redeem 你在旧金库中的全部份额。{symbol} 会在此交易中转入你的 Wallet。"
+#~ msgid "Redeem all your old-vault shares. {symbol} arrives in your wallet in this transaction."
+#~ msgstr "Redeem 你在旧金库中的全部份额。{symbol} 会在此交易中转入你的 Wallet。"
 
 #: src/views/index-dtf/issuance/async-mint/steps/configure-mint.tsx:170
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:739
@@ -8969,11 +8987,11 @@ msgstr "Redeem 已完成"
 msgid "Redeem Completed"
 msgstr "Redeem 已完成"
 
-#: src/components/vote-lock/migration/migration-card.tsx:216
+#: src/components/vote-lock/migration/migration-card.tsx:217
 msgid "Redeem old vote-lock"
 msgstr "Redeem 旧 vote-lock"
 
-#: src/components/vote-lock/migration/migration-card.tsx:265
+#: src/components/vote-lock/migration/migration-card.tsx:365
 msgid "Redeem retired vote-locks"
 msgstr "Redeem 已退役的 vote-lock"
 
@@ -8981,7 +8999,7 @@ msgstr "Redeem 已退役的 vote-lock"
 msgid "Redeem using"
 msgstr "使用以下方式 Redeem"
 
-#: src/components/vote-lock/migration/migration-card.tsx:188
+#: src/components/vote-lock/migration/migration-card.tsx:272
 msgid "Redeem your old vote-lock"
 msgstr "Redeem 你的旧 vote-lock"
 
@@ -9027,8 +9045,7 @@ msgstr "重新抵押期间无法 Redeem"
 msgid "Redemption amount - allows the issuer to limit the amount of RTokens redeemed per hour. This matters in the event of an exploit where an attacker tries to redeem RTokens.This buys time for users with pause or freeze permissions to reduce the amount of RTokens that can be redeemed."
 msgstr "Redemption 数量——允许发行方限制每小时可 Redeem 的 RTokens 数量。这在发生攻击、攻击者试图 Redeem RTokens 时尤为重要。它可以为拥有暂停或冻结权限的用户争取时间，以减少可 Redeem 的 RTokens 数量。"
 
-#: src/components/vote-lock/migration/migration-card.tsx:159
-#: src/components/vote-lock/migration/migration-modal.tsx:42
+#: src/components/vote-lock/migration/migration-card.tsx:234
 msgid "Redemption complete"
 msgstr "Redeem 已完成"
 
@@ -9115,7 +9132,7 @@ msgstr "常规 Minting "
 msgid "Regulatory and Compliance Risk: Tokenized equities and related on-chain transfer mechanisms may be subject to evolving regulatory interpretations and enforcement actions. Ondo Tokenized Stocks may also be subject to contractual eligibility requirements, permissioning, whitelisting, jurisdictional limitations, sanctions screening, or other compliance gating that can be changed or applied with little notice. If regulations or compliance requirements change, the DTF may be forced to restrict access, halt mints/redemptions, rebalance away from affected components, or wind down positions under adverse market conditions, potentially causing tracking error, reduced liquidity, and losses."
 msgstr "监管与合规风险：代币化股票及相关链上转移机制可能面临不断变化的监管解释和执法行动。Ondo Tokenized Stocks 还可能受到合约资格要求、许可、白名单、司法管辖区限制、制裁筛查或其他合规限制的约束，且这些限制可能在几乎没有通知的情况下被更改或实施。如果监管或合规要求发生变化，DTF 可能被迫限制访问、暂停 Mint/Redeem、调仓移出受影响的成分，或在不利的市场条件下平仓，这可能导致跟踪误差、流动性下降和损失。"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:109
+#: src/components/vote-lock/migration/migration-card.tsx:322
 msgid "Rejected it in your Safe? Sign again"
 msgstr "在 Safe 中拒绝了？重新签署"
 
@@ -9254,7 +9271,7 @@ msgstr "在 Canny 上提交请求"
 msgid "Request plugin"
 msgstr "申请插件"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:29
+#: src/components/vote-lock/migration/migration-card.tsx:214
 msgid "Request rejected · Retry"
 msgstr "请求被拒绝 · 重试"
 
@@ -11421,16 +11438,19 @@ msgstr "此钱包目前不持有任何 DTF、已 Stake 的 RSR、Vote-lock 头�
 msgid "This wallet is not eligible to access this product. If you think this is an error, try connecting a different wallet or contact support."
 msgstr "此 Wallet 无权访问本产品。如果你认为这是错误，请尝试连接其他 Wallet 或联系支持团队。"
 
-#. placeholder {0}: migration.oldSymbol
 #: src/components/vote-lock/migration/migration-card.tsx:195
-msgid "This wallet still holds an old {0} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares to return {symbol} to your wallet."
-msgstr "此 Wallet 仍持有旧的 {0} vote-lock，已无法用它投票或赚取奖励。Redeem 其份额后，{symbol} 将返还到你的 Wallet。"
+#~ msgid "This wallet still holds an old {0} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares to return {symbol} to your wallet."
+#~ msgstr "此 Wallet 仍持有旧的 {0} vote-lock，已无法用它投票或赚取奖励。Redeem 其份额后，{symbol} 将返还到你的 Wallet。"
 
 #: src/components/vote-lock/migration/migration-card.tsx:162
 #~ msgid "This wallet still holds an old {0} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares, then lock the {symbol} you receive in {vault}."
 #~ msgstr "此 Wallet 仍持有旧的 {0} vote-lock，已无法用它投票或赚取奖励。请 Redeem 其份额，然后将收到的 {symbol} 锁定到 {vault}。"
 
-#: src/components/vote-lock/migration/migration-card.tsx:200
+#: src/components/vote-lock/migration/migration-card.tsx:277
+msgid "This wallet still holds an old {oldSymbol} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares to return {symbol} to your wallet."
+msgstr "此 Wallet 仍持有旧的 {oldSymbol} vote-lock，已无法用它投票或赚取奖励。Redeem 其份额后，{symbol} 将返还到你的 Wallet。"
+
+#: src/components/vote-lock/migration/migration-card.tsx:282
 msgid "This wallet still holds an old vote-lock for this DTF. You can't vote or earn rewards with it anymore. Redeem its shares to return {symbol} to your wallet."
 msgstr "此 Wallet 仍持有此 DTF 的旧 vote-lock，已无法用它投票或赚取奖励。Redeem 其份额后，{symbol} 将返还到你的 Wallet。"
 
@@ -11861,7 +11881,7 @@ msgstr "交易 2"
 
 #: src/components/stake-drawer/components/submit-stake-button.tsx:180
 #: src/components/stake-drawer/components/submit-unstake-button.tsx:80
-#: src/components/vote-lock/components/submit-lock-button.tsx:286
+#: src/components/vote-lock/components/submit-lock-button.tsx:288
 #: src/components/vote-lock/components/submit-unlock-button.tsx:170
 #: src/hooks/useWatchTransaction.ts:56
 msgid "Transaction confirmed"
@@ -11876,7 +11896,7 @@ msgstr "交易失败"
 msgid "Transaction Failed"
 msgstr "交易失败"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:28
+#: src/components/vote-lock/migration/migration-card.tsx:212
 msgid "Transaction failed · Retry"
 msgstr "交易失败 · 重试"
 
@@ -11987,7 +12007,7 @@ msgid "Try adjusting your filters or check back later"
 msgstr "尝试调整筛选条件或稍后再查看"
 
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:1090
-#: src/views/portfolio-page/index.tsx:181
+#: src/views/portfolio-page/index.tsx:189
 msgid "Try again"
 msgstr "重试"
 
@@ -12797,8 +12817,8 @@ msgid "View portfolio"
 msgstr "查看我的资产"
 
 #: src/components/vote-lock/migration/migration-card.tsx:214
-msgid "View progress"
-msgstr "查看进度"
+#~ msgid "View progress"
+#~ msgstr "查看进度"
 
 #: src/views/index-dtf/auctions/legacy/components/auction-list.tsx:26
 msgid "View proposal"
@@ -12813,8 +12833,8 @@ msgid "View quotes"
 msgstr "查看报价"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:70
-msgid "View redemption transaction"
-msgstr "查看 Redeem 交易"
+#~ msgid "View redemption transaction"
+#~ msgstr "查看 Redeem 交易"
 
 #: src/views/index-dtf/governance/components/governance-vote-lock.tsx:154
 msgid "View reward tokens"
@@ -12831,6 +12851,10 @@ msgstr "查看原始快速提案"
 #: src/views/index-dtf/governance/views/proposal/components/proposal-vote.tsx:236
 msgid "View the standard proposal"
 msgstr "查看标准提案"
+
+#: src/components/vote-lock/migration/migration-card.tsx:199
+msgid "View transaction"
+msgstr "查看交易"
 
 #: src/views/index-dtf/overview/components/index-transaction-table-with-swaps/columns.tsx:105
 #: src/views/index-dtf/overview/components/index-transaction-table.tsx:104
@@ -12889,7 +12913,7 @@ msgid "Vote Extension"
 msgstr "投票延长"
 
 #. placeholder {0}: stToken.underlying.symbol
-#: src/components/vote-lock/components/submit-lock-button.tsx:288
+#: src/components/vote-lock/components/submit-lock-button.tsx:290
 msgid "Vote lock {0}"
 msgstr "投票锁定 {0}"
 
@@ -12905,7 +12929,7 @@ msgstr "新 DAO 不允许使用投票锁定地址"
 msgid "Vote Lock Frequently Asked Questions"
 msgstr "投票锁定常见问题"
 
-#: src/components/vote-lock/components/submit-lock-button.tsx:229
+#: src/components/vote-lock/components/submit-lock-button.tsx:230
 msgid "Vote lock successful"
 msgstr "投票锁定成功"
 
@@ -12977,7 +13001,7 @@ msgstr "Vote-lock 1.1.0 升级提案已创建"
 msgid "Vote-Lock DAO Token"
 msgstr "投票锁定 DAO 代币"
 
-#: src/components/vote-lock/migration/migration-card.tsx:40
+#: src/components/vote-lock/migration/migration-card.tsx:45
 msgid "Vote-lock migration"
 msgstr "Vote-lock 迁移"
 
@@ -12985,7 +13009,7 @@ msgstr "Vote-lock 迁移"
 msgid "Vote-Lock on Index DTFs"
 msgstr "在 Index DTF 上进行投票锁定"
 
-#: src/components/vote-lock/migration/migration-card.tsx:262
+#: src/components/vote-lock/migration/migration-card.tsx:362
 msgid "Vote-lock upgrade"
 msgstr "Vote-lock 升级"
 
@@ -13002,7 +13026,7 @@ msgstr ""
 msgid "Vote-locked"
 msgstr "Vote-locked"
 
-#: src/views/portfolio-page/components/vote-locked-positions.tsx:311
+#: src/views/portfolio-page/components/vote-locked-positions.tsx:307
 msgid "Vote-locked positions"
 msgstr "Vote-locked 仓位"
 
@@ -13239,7 +13263,7 @@ msgstr "等待确认中……"
 msgid "Waiting for orders"
 msgstr "等待 Orders"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:26
+#: src/components/vote-lock/migration/migration-card.tsx:208
 msgid "Waiting for your Safe to execute..."
 msgstr "等待你的 Safe 执行..."
 
@@ -13783,9 +13807,13 @@ msgstr "你的 {0} 已被 Redeem。"
 #~ msgid "Your {symbol} is locked in the {vault} vault."
 #~ msgstr "你的 {symbol} 已锁定在 {vault} 金库中。"
 
+#: src/components/vote-lock/migration/migration-card.tsx:242
+msgid "Your {symbol} returned to your wallet. Lock it in {vault} to vote and earn rewards."
+msgstr "你的 {symbol} 已返还到你的 Wallet。将其锁定到 {vault} 即可投票并赚取奖励。"
+
 #: src/components/vote-lock/migration/migration-card.tsx:186
-msgid "Your {symbol} transaction is confirming"
-msgstr "你的 {symbol} 交易正在确认"
+#~ msgid "Your {symbol} transaction is confirming"
+#~ msgstr "你的 {symbol} 交易正在确认"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:99
 #~ msgid "Your {vault} votes are delegated to {0}."
@@ -13811,6 +13839,11 @@ msgstr "你的 Decentralized Token Fund 投资。"
 msgid "Your DTF has been minted."
 msgstr "你的 DTF 已被 Mint。"
 
+#. placeholder {0}: shortenAddress(fallback)
+#: src/components/vote-lock/components/submit-lock-button.tsx:258
+msgid "Your fast votes stay delegated to {0}"
+msgstr "你的快速投票仍委托给 {0}"
+
 #: src/components/vote-lock/migration/migration-modal.tsx:273
 #~ msgid "Your full old-vault position"
 #~ msgstr "你在旧金库中的全部仓位"
@@ -13822,6 +13855,11 @@ msgstr "你的 DTF 已被 Mint。"
 #: src/views/earn/views/index-dtf/components/vote-lock-positions.tsx:272
 msgid "Your lock"
 msgstr "您的 Vote-lock"
+
+#. placeholder {0}: shortenAddress(fallback)
+#: src/components/vote-lock/components/submit-lock-button.tsx:256
+msgid "Your normal votes stay delegated to {0}"
+msgstr "你的普通投票仍委托给 {0}"
 
 #: src/components/vote-lock/migration/migration-card.tsx:157
 #~ msgid "Your old vote-lock has been redeemed. Your {symbol} is in your wallet but cannot vote or earn rewards yet. Lock it in {vault} to finish."
@@ -13863,6 +13901,10 @@ msgstr "您的可赎回金额"
 #~ msgid "Your redeemed RSR is in your wallet."
 #~ msgstr "你 Redeem 的 RSR 已在你的 Wallet 中。"
 
+#: src/components/vote-lock/migration/migration-card.tsx:270
+msgid "Your redemption is confirming"
+msgstr "你的 Redeem 正在确认中"
+
 #: src/components/vote-lock/migration/migration-modal.tsx:137
 #~ msgid "Your RSR is locked in the shared vlRSR vault."
 #~ msgstr "你的 RSR 已锁定在共享的 vlRSR 金库中。"
@@ -13884,13 +13926,18 @@ msgid "Your total participation awards available across all chains"
 msgstr "你在所有 chains 上可领取的参与奖励总额"
 
 #: src/components/vote-lock/migration/migration-card.tsx:193
-msgid "Your transaction was submitted. Check its status before taking another action."
-msgstr "你的交易已提交。请先查看其状态，再进行其他操作。"
+#~ msgid "Your transaction was submitted. Check its status before taking another action."
+#~ msgstr "你的交易已提交。请先查看其状态，再进行其他操作。"
 
 #: src/views/explorer/components/governance/index.tsx:221
 #: src/views/explorer/components/governance/index.tsx:286
 msgid "Your vote"
 msgstr "你的投票"
+
+#. placeholder {0}: shortenAddress(fallback)
+#: src/components/vote-lock/components/submit-lock-button.tsx:254
+msgid "Your votes stay delegated to {0}"
+msgstr "你的投票仍委托给 {0}"
 
 #: src/views/index-dtf/governance/views/proposal/components/proposal-vote.tsx:111
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalVote.tsx:124
