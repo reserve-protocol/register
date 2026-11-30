@@ -588,12 +588,17 @@ msgid "{symbol} market cap"
 msgstr "Market cap de {symbol}"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:260
-msgid "{symbol} to approve"
-msgstr "{symbol} a aprobar"
+#~ msgid "{symbol} to approve"
+#~ msgstr "{symbol} a aprobar"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:261
-msgid "{symbol} to lock"
-msgstr "{symbol} a bloquear"
+#~ msgid "{symbol} to lock"
+#~ msgstr "{symbol} a bloquear"
+
+#: src/components/vote-lock/migration/migration-card.tsx:160
+#: src/components/vote-lock/migration/migration-modal.tsx:47
+msgid "{symbol} was returned to your wallet."
+msgstr "{symbol} volvió a tu wallet."
 
 #: src/views/index-dtf/issuance/async-mint/components/ondo-limits-banner.tsx:67
 msgid "{symbolList} are outside trading hours, so minting and redeeming is unavailable right now."
@@ -850,7 +855,7 @@ msgstr "Retrasos de desbloqueo de 7 días"
 msgid "90 day"
 msgstr "90 días"
 
-#: src/components/vote-lock/components/drawer-footer.tsx:68
+#: src/components/vote-lock/components/drawer-footer.tsx:69
 msgid "A {delay}-day unlock delay period begins & you stop accumulating rewards"
 msgstr "Comienza un período de retraso de desbloqueo de {delay} días y dejas de acumular recompensas"
 
@@ -980,13 +985,13 @@ msgid "Across Reserve"
 msgstr "En todo Reserve"
 
 #: src/views/internal/dtf-list/components/dtf-table.tsx:201
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:370
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:375
 #: src/views/portfolio-page/components/staked-positions.tsx:118
 #: src/views/portfolio-page/components/vote-locked-positions.tsx:257
 msgid "Action"
 msgstr "Acción"
 
-#: src/components/vote-lock/migration/migration-card.tsx:141
+#: src/components/vote-lock/migration/migration-card.tsx:181
 msgid "Action needed"
 msgstr "Acción necesaria"
 
@@ -1355,12 +1360,12 @@ msgid "Allow RToken basket to change weights"
 msgstr "Permitir que la cesta del RToken cambie sus pesos"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:65
-msgid "Allow the {vault} vault to use your {symbol}."
-msgstr "Permite que el vault {vault} use tu {symbol}."
+#~ msgid "Allow the {vault} vault to use your {symbol}."
+#~ msgstr "Permite que el vault {vault} use tu {symbol}."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:64
-msgid "Allow the shared vlRSR vault to use your RSR."
-msgstr "Permite que el vault compartido vlRSR use tu RSR."
+#~ msgid "Allow the shared vlRSR vault to use your RSR."
+#~ msgstr "Permite que el vault compartido vlRSR use tu RSR."
 
 #: src/components/transaction-modal/index.tsx:53
 msgid "Allow use of {symbol}"
@@ -1398,8 +1403,8 @@ msgid "Amount"
 msgstr "Monto"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:232
-msgid "Amount locked"
-msgstr "Cantidad bloqueada"
+#~ msgid "Amount locked"
+#~ msgstr "Cantidad bloqueada"
 
 #: src/views/index-dtf/issuance/manual/components/asset-list.tsx:179
 msgid "Amount:"
@@ -1497,8 +1502,8 @@ msgid "Apply"
 msgstr "Aplicar"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:72
-msgid "Approval complete"
-msgstr "Aprobación completa"
+#~ msgid "Approval complete"
+#~ msgstr "Aprobación completa"
 
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/deploy-assets-approvals.tsx:213
 #: src/views/index-dtf/issuance/manual/components/asset-list.tsx:157
@@ -1514,8 +1519,8 @@ msgstr "Aprobar {0}"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:58
 #: src/components/vote-lock/migration/migration-modal.tsx:86
-msgid "Approve {symbol}"
-msgstr "Aprobar {symbol}"
+#~ msgid "Approve {symbol}"
+#~ msgstr "Aprobar {symbol}"
 
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/approve-all-deploy-button.tsx:93
 #: src/views/index-dtf/issuance/manual/components/approve-all-button.tsx:86
@@ -1532,17 +1537,17 @@ msgid "Approve RSR"
 msgstr "Aprobar RSR"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:79
-msgid "Approve the exact {symbol} amount received for the {vault} vault."
-msgstr "Aprueba la cantidad exacta de {symbol} recibida para el vault {vault}."
+#~ msgid "Approve the exact {symbol} amount received for the {vault} vault."
+#~ msgstr "Aprueba la cantidad exacta de {symbol} recibida para el vault {vault}."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:78
-msgid "Approve the exact RSR amount received for the shared vlRSR vault."
-msgstr "Aprueba la cantidad exacta de RSR recibida para el vault compartido vlRSR."
+#~ msgid "Approve the exact RSR amount received for the shared vlRSR vault."
+#~ msgstr "Aprueba la cantidad exacta de RSR recibida para el vault compartido vlRSR."
 
 #. placeholder {0}: stToken.underlying.symbol
 #. placeholder {0}: tokenIn.symbol
 #. placeholder {0}: usedToken.symbol || 'ERC20'
-#: src/components/vote-lock/components/submit-lock-button.tsx:222
+#: src/components/vote-lock/components/submit-lock-button.tsx:289
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:153
 #: src/views/yield-dtf/issuance/components/zapV2/submit/ZapApprovalButton.tsx:61
 msgid "Approve use of {0}"
@@ -1816,7 +1821,7 @@ msgstr "Colateral disponible"
 msgid "Available optimistic actions"
 msgstr "Acciones optimistas disponibles"
 
-#: src/views/portfolio-page/components/available-rewards.tsx:165
+#: src/views/portfolio-page/components/available-rewards.tsx:170
 msgid "Available Rewards"
 msgstr "Recompensas disponibles"
 
@@ -1922,9 +1927,9 @@ msgstr "Respaldos"
 
 #: src/components/ui/swap.tsx:218
 #: src/views/index-dtf/issuance/async-mint/steps/configure-mint.tsx:218
-#: src/views/portfolio-page/components/available-rewards.tsx:122
+#: src/views/portfolio-page/components/available-rewards.tsx:127
 #: src/views/portfolio-page/components/dtf-positions.tsx:134
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:338
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:343
 #: src/views/portfolio-page/components/rsr-section.tsx:47
 #: src/views/portfolio-page/components/staked-positions.tsx:85
 #: src/views/portfolio-page/components/vote-locked-positions.tsx:244
@@ -2568,8 +2573,8 @@ msgid "Checking wallet..."
 msgstr "Verificando la Wallet..."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:109
-msgid "Checking your redemption..."
-msgstr "Verificando tu redeem..."
+#~ msgid "Checking your redemption..."
+#~ msgstr "Verificando tu redeem..."
 
 #: src/components/rtoken-setup/governance/GovernanceSetup.tsx:52
 msgid "Choose between our Alexios Governor and anything between one-person rule to arbitrary DAO structure under your defined Ethereum address."
@@ -2591,8 +2596,8 @@ msgstr "Elige etiquetas..."
 #: src/components/transactions/table/index.tsx:52
 #: src/views/explorer/components/filters/TransactionTypeFilter.tsx:16
 #: src/views/explorer/components/transactions/display.tsx:24
-#: src/views/portfolio-page/components/available-rewards.tsx:79
-#: src/views/portfolio-page/components/available-rewards.tsx:147
+#: src/views/portfolio-page/components/available-rewards.tsx:84
+#: src/views/portfolio-page/components/available-rewards.tsx:152
 #: src/views/yield-dtf/overview/components/rtoken-transactions.tsx:81
 msgid "Claim"
 msgstr "Reclamar"
@@ -2618,7 +2623,7 @@ msgstr "Emisiones reclamables"
 msgid "Claimable reward tokens."
 msgstr ""
 
-#: src/views/portfolio-page/components/available-rewards.tsx:80
+#: src/views/portfolio-page/components/available-rewards.tsx:85
 msgid "Claimed"
 msgstr "Reclamado"
 
@@ -2630,7 +2635,7 @@ msgstr "Reclamando"
 msgid "Clarified in H.8/H.9 that the LCAP token contracts are based on the Reserve Index Protocol factory smart contracts, which have been audited by Trust Security, Cantina, and Trail of Bits with no critical issues ever found."
 msgstr "Se aclaró en H.8/H.9 que los contratos del token LCAP se basan en los contratos inteligentes factory del Reserve Index Protocol, que han sido auditados por Trust Security, Cantina y Trail of Bits sin que jamás se haya encontrado ningún problema crítico."
 
-#: src/views/portfolio-page/index.tsx:116
+#: src/views/portfolio-page/index.tsx:117
 msgid "Clear"
 msgstr "Limpiar"
 
@@ -2644,7 +2649,6 @@ msgid "Click retry or use individual approve buttons below."
 msgstr "Haz clic en reintentar o usa los botones de aprobación individuales que aparecen abajo."
 
 #: src/components/video-modal/index.tsx:58
-#: src/components/vote-lock/migration/migration-modal.tsx:292
 #: src/views/index-dtf/overview/components/charts/candlestick-tooltip.tsx:36
 #: src/views/index-dtf/overview/components/video-library/series-modal.tsx:129
 msgid "Close"
@@ -2654,7 +2658,7 @@ msgstr "Cerrar"
 msgid "Close DTF pages"
 msgstr "Cerrar páginas del DTF"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:154
+#: src/components/vote-lock/migration/migration-modal.tsx:53
 msgid "Close migration"
 msgstr "Cerrar migración"
 
@@ -2763,7 +2767,7 @@ msgid "Collect Rewards"
 msgstr "Cobrar recompensas"
 
 #. placeholder {0}: stToken.underlying.symbol
-#: src/components/vote-lock/components/drawer-footer.tsx:79
+#: src/components/vote-lock/components/drawer-footer.tsx:80
 msgid "Come back to your account balance page to withdraw your unlocked {0}"
 msgstr "Vuelve a la página de saldo de tu cuenta para retirar tu {0} desbloqueado"
 
@@ -2883,7 +2887,7 @@ msgstr "Confirmar los cambios realizados"
 msgid "Confirm delegate"
 msgstr "Confirmar delegación"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:103
+#: src/components/vote-lock/migration/migration-modal.tsx:25
 msgid "Confirm in wallet..."
 msgstr "Confirma en tu wallet..."
 
@@ -2925,14 +2929,14 @@ msgstr "Confirmando aprobación..."
 msgid "Confirming transaction"
 msgstr "Confirmando transacción"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:107
+#: src/components/vote-lock/migration/migration-modal.tsx:27
 #: src/views/index-dtf/issuance/manual/components/index-manual-issuance.tsx:202
 msgid "Confirming transaction..."
 msgstr "Confirmando transacción..."
 
 #: src/components/stake-drawer/components/submit-stake-button.tsx:217
 #: src/components/stake-drawer/components/submit-unstake-button.tsx:104
-#: src/components/vote-lock/components/submit-lock-button.tsx:213
+#: src/components/vote-lock/components/submit-lock-button.tsx:280
 #: src/components/vote-lock/components/submit-unlock-button.tsx:164
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/confirm-manual-deploy-button.tsx:182
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:141
@@ -2966,7 +2970,7 @@ msgstr "Conectar"
 msgid "Connect a wallet to see your votes"
 msgstr "Conecta un wallet para ver tus votos"
 
-#: src/components/vote-lock/migration/migration-card.tsx:233
+#: src/components/vote-lock/migration/migration-card.tsx:279
 msgid "Connect to check"
 msgstr "Conecta para verificar"
 
@@ -2990,7 +2994,7 @@ msgstr "Conecta tu Wallet"
 msgid "Connect your wallet to set a delegate after vote-locking."
 msgstr "Conecta tu Wallet para asignar un delegado después del vote-lock."
 
-#: src/views/portfolio-page/index.tsx:40
+#: src/views/portfolio-page/index.tsx:41
 msgid "Connect your wallet to view your portfolio"
 msgstr "Conecta tu Wallet para ver tu portafolio"
 
@@ -3011,7 +3015,6 @@ msgstr "Disputada"
 msgid "Continue"
 msgstr "Continuar"
 
-#: src/components/vote-lock/migration/migration-card.tsx:183
 #: src/views/portfolio-page/components/vote-locked-positions.tsx:284
 msgid "Continue migration"
 msgstr "Continuar migración"
@@ -3118,7 +3121,7 @@ msgstr "No se pudo leer el nonce de rebalanceo o los tiempos de governance de es
 msgid "Couldn't read this DTF's trade allowlist. Try again later."
 msgstr "No se pudo leer la lista de tokens permitidos de este DTF. Inténtalo más tarde."
 
-#: src/components/vote-lock/migration/migration-modal.tsx:115
+#: src/components/vote-lock/migration/migration-modal.tsx:30
 msgid "Couldn't send the transaction · Retry"
 msgstr "No se pudo enviar la transacción · Reintentar"
 
@@ -3772,7 +3775,7 @@ msgstr "Nombre de usuario de Discord"
 msgid "Discover DTFs"
 msgstr "Descubrir DTFs"
 
-#: src/views/home/components/discover-dtfs-card.tsx:78
+#: src/views/home/components/discover-dtfs-card.tsx:80
 msgid "Discover more DTFs"
 msgstr "Descubre más DTFs"
 
@@ -3814,7 +3817,7 @@ msgstr "Distribuye las comisiones acumuladas a los destinatarios. Cualquiera pue
 
 #: src/views/index-dtf/settings/components/distribute-fees.tsx:53
 #: src/views/index-dtf/settings/components/distribute-fees.tsx:91
-#: src/views/portfolio-page/components/available-rewards.tsx:79
+#: src/views/portfolio-page/components/available-rewards.tsx:84
 msgid "Distribute Fees"
 msgstr "Distribuir comisiones"
 
@@ -3823,7 +3826,7 @@ msgid "Distribute weights equally among all tokens in the basket."
 msgstr "Distribuir los pesos de forma equitativa entre todos los tokens de la cesta."
 
 #: src/views/explorer/components/revenue/distribute-button.tsx:72
-#: src/views/portfolio-page/components/available-rewards.tsx:80
+#: src/views/portfolio-page/components/available-rewards.tsx:85
 msgid "Distributed"
 msgstr "Distribuido"
 
@@ -3872,8 +3875,8 @@ msgstr "Cuenta en dólares"
 msgid "Don’t see your token?"
 msgstr "¿No ves tu token?"
 
-#: src/components/vote-lock/migration/migration-card.tsx:131
-#: src/components/vote-lock/migration/migration-modal.tsx:248
+#: src/components/vote-lock/migration/migration-card.tsx:170
+#: src/components/vote-lock/migration/migration-modal.tsx:84
 msgid "Done"
 msgstr "Listo"
 
@@ -4134,7 +4137,7 @@ msgstr "Cada tipo de intercambio actualmente solo puede ocurrir de una forma; el
 msgid "Earn"
 msgstr "Rendimientos"
 
-#: src/views/portfolio-page/components/available-rewards.tsx:167
+#: src/views/portfolio-page/components/available-rewards.tsx:172
 msgid "Earn rewards by staking or participating in governance. <0>Learn more</0>."
 msgstr "Gana recompensas haciendo Stake o participando en la gobernanza. <0>Más información</0>."
 
@@ -4721,7 +4724,7 @@ msgstr "Expira en:"
 msgid "Explore"
 msgstr "Explorar"
 
-#: src/views/portfolio-page/index.tsx:75
+#: src/views/portfolio-page/index.tsx:76
 msgid "Explore DTFs"
 msgstr "Explorar DTFs"
 
@@ -4776,7 +4779,7 @@ msgstr "Error al conectar la Wallet"
 msgid "Failed to find a route"
 msgstr "No se encontró una ruta"
 
-#: src/views/portfolio-page/index.tsx:172
+#: src/views/portfolio-page/index.tsx:175
 msgid "Failed to load portfolio data"
 msgstr "No se pudieron cargar los datos del portafolio"
 
@@ -4812,6 +4815,10 @@ msgstr "Rápido"
 #: src/components/vote-lock/components/submit-delegate-button.tsx:121
 msgid "fast delegate"
 msgstr "delegado rápido"
+
+#: src/components/vote-lock/components/submit-lock-button.tsx:255
+msgid "Fast delegate after locking: {fallback}"
+msgstr "Delegado rápido después de bloquear: {fallback}"
 
 #: src/views/index-dtf/governance/views/propose/components/proposal-type-selector.tsx:123
 msgid "Fast Governance"
@@ -4998,8 +5005,8 @@ msgstr "Buscando ruta..."
 
 #: src/components/vote-lock/migration/migration-card.tsx:148
 #: src/components/vote-lock/migration/migration-modal.tsx:130
-msgid "Finish re-locking your {symbol}"
-msgstr "Termina de volver a bloquear tu {symbol}"
+#~ msgid "Finish re-locking your {symbol}"
+#~ msgstr "Termina de volver a bloquear tu {symbol}"
 
 #: src/components/governance/address-hovercard/address-profile-card.tsx:315
 msgid "First action"
@@ -5598,7 +5605,7 @@ msgstr "Confirmo que tengo permitido comprar acciones tokenizadas según las ley
 msgid "I have read and agree to the <0>Terms of Use</0>."
 msgstr "He leído y acepto los <0>Términos de Uso</0>."
 
-#: src/components/vote-lock/components/drawer-footer.tsx:31
+#: src/components/vote-lock/components/drawer-footer.tsx:32
 msgid "I'm aware of the {delay}-day unlock delay"
 msgstr "Estoy al tanto del retraso de desbloqueo de {delay} días"
 
@@ -5624,7 +5631,7 @@ msgid "If several DTFs use the same vault, does it matter where I lock?"
 msgstr ""
 
 #. placeholder {0}: stToken.underlying.symbol
-#: src/components/vote-lock/components/drawer-footer.tsx:34
+#: src/components/vote-lock/components/drawer-footer.tsx:35
 msgid "If you decide to unlock {0} in the future, you'll need to wait {delay} days until you can complete the withdrawal"
 msgstr "Si decides desbloquear {0} en el futuro, deberás esperar {delay} días hasta poder completar el retiro"
 
@@ -5698,7 +5705,7 @@ msgstr "Aumentar"
 msgid "Index"
 msgstr "Index"
 
-#: src/views/home/components/discover-dtfs-card.tsx:109
+#: src/views/home/components/discover-dtfs-card.tsx:114
 msgid "Index and Yield DTFs are onchain portfolios in a single token. Browse all of them, with prices, baskets and performance."
 msgstr "Los Index y Yield DTFs son portafolios onchain en un solo token. Explóralos todos, con precios, cestas y rendimiento."
 
@@ -6291,8 +6298,8 @@ msgstr "Ubicación restringida"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:59
 #: src/components/vote-lock/migration/migration-modal.tsx:87
-msgid "Lock {symbol} in {vault}"
-msgstr "Bloquear {symbol} en {vault}"
+#~ msgid "Lock {symbol} in {vault}"
+#~ msgstr "Bloquear {symbol} en {vault}"
 
 #. placeholder {0}: dtf.stToken?.underlying.symbol ?? 'Unknown'
 #: src/views/index-dtf/overview/components/index-governance-overview.tsx:86
@@ -6300,28 +6307,29 @@ msgid "Lock ${0} to Govern"
 msgstr "Bloquea ${0} para gobernar"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:73
-msgid "Lock complete"
-msgstr "Bloqueo completo"
+#~ msgid "Lock complete"
+#~ msgstr "Bloqueo completo"
 
+#: src/components/vote-lock/migration/migration-card.tsx:142
 #: src/views/index-dtf/components/vote-lock-migration/upcoming-vote-lock.tsx:111
 msgid "Lock in {vault}"
 msgstr "Bloquear en {vault}"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:82
-msgid "Lock the {symbol} you received in the {vault} vault."
-msgstr "Bloquea el {symbol} que recibiste en el vault {vault}."
+#~ msgid "Lock the {symbol} you received in the {vault} vault."
+#~ msgstr "Bloquea el {symbol} que recibiste en el vault {vault}."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:81
-msgid "Lock the RSR you received in the shared vlRSR vault."
-msgstr "Bloquea el RSR que recibiste en el vault compartido vlRSR."
+#~ msgid "Lock the RSR you received in the shared vlRSR vault."
+#~ msgstr "Bloquea el RSR que recibiste en el vault compartido vlRSR."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:68
-msgid "Lock your {symbol} in the {vault} vault."
-msgstr "Bloquea tu {symbol} en el vault {vault}."
+#~ msgid "Lock your {symbol} in the {vault} vault."
+#~ msgstr "Bloquea tu {symbol} en el vault {vault}."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:67
-msgid "Lock your RSR in the shared vlRSR vault."
-msgstr "Bloquea tu RSR en el vault compartido vlRSR."
+#~ msgid "Lock your RSR in the shared vlRSR vault."
+#~ msgstr "Bloquea tu RSR en el vault compartido vlRSR."
 
 #: src/views/earn/views/index-dtf/components/faq.tsx:184
 msgid "Locking from a particular DTF page does not create a separate reward rate for that DTF."
@@ -6662,12 +6670,12 @@ msgid "Migrate this DTF to Reserve Optimistic Governor using the configured succ
 msgstr "Migra este DTF a Reserve Optimistic Governor usando la bóveda sucesora de bloqueo de votos configurada. Actualiza la gobernanza, los roles y el destinatario de comisiones de gobernanza mediante el contrato de actualización."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:128
-msgid "Migration complete"
-msgstr "Migración completa"
+#~ msgid "Migration complete"
+#~ msgstr "Migración completa"
 
 #: src/components/vote-lock/migration/migration-card.tsx:141
-msgid "Migration in progress"
-msgstr "Migración en curso"
+#~ msgid "Migration in progress"
+#~ msgstr "Migración en curso"
 
 #: src/views/portfolio-page/components/vote-locked-positions.tsx:165
 msgid "Migration needed"
@@ -7152,8 +7160,8 @@ msgid "No"
 msgstr "No"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:275
-msgid "No {symbol} left in your wallet to lock."
-msgstr "No queda {symbol} en tu wallet para bloquear."
+#~ msgid "No {symbol} left in your wallet to lock."
+#~ msgstr "No queda {symbol} en tu wallet para bloquear."
 
 #: src/views/yield-dtf/auctions/auctions-sidebar/Revenue.tsx:36
 msgid "No actionable revenue available"
@@ -7291,7 +7299,7 @@ msgstr "Ninguna propuesta coincide con estos filtros"
 msgid "No rebalances found"
 msgstr "No se encontraron reequilibrios"
 
-#: src/views/portfolio-page/index.tsx:61
+#: src/views/portfolio-page/index.tsx:62
 msgid "No Reserve activity found in this wallet"
 msgstr "No se encontró actividad de Reserve en esta Wallet"
 
@@ -7445,6 +7453,10 @@ msgstr "delegado normal"
 msgid "Normal Delegate"
 msgstr "Delegado normal"
 
+#: src/components/vote-lock/components/submit-lock-button.tsx:250
+msgid "Normal delegate after locking: {fallback}"
+msgstr "Delegado normal después de bloquear: {fallback}"
+
 #: src/views/index-dtf/governance/components/proposal-preview/vote-lock-upgrade-preview.tsx:103
 msgid "Not a registered {VOTE_LOCK_UPGRADE_TO} implementation"
 msgstr "No es una implementación registrada de {VOTE_LOCK_UPGRADE_TO}"
@@ -7527,16 +7539,16 @@ msgid "Old units"
 msgstr "Unidades anteriores"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:258
-msgid "Old vote-lock shares"
-msgstr "Shares del vote-lock anterior"
+#~ msgid "Old vote-lock shares"
+#~ msgstr "Shares del vote-lock anterior"
 
-#: src/components/vote-lock/migration/migration-card.tsx:221
+#: src/components/vote-lock/migration/migration-card.tsx:267
 msgid "Old vote-locks for this DTF no longer vote or earn rewards. If you already moved yours or only locked in {vault}, you're all set. Connect to check this wallet."
 msgstr "Los vote-locks anteriores de este DTF ya no votan ni generan recompensas. Si ya moviste el tuyo o solo bloqueaste en {vault}, no tienes que hacer nada. Conecta tu wallet para verificarla."
 
 #: src/components/vote-lock/migration/migration-card.tsx:219
-msgid "Old vote-locks need to move to {vault}"
-msgstr "Los vote-locks anteriores deben pasar a {vault}"
+#~ msgid "Old vote-locks need to move to {vault}"
+#~ msgstr "Los vote-locks anteriores deben pasar a {vault}"
 
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-summary/BasketChangeSummary.tsx:201
 msgid "Old weight / New weight"
@@ -7827,7 +7839,7 @@ msgstr "Parámetros"
 msgid "Participate & Earn"
 msgstr "Participa y obtén rendimientos"
 
-#: src/views/portfolio-page/index.tsx:81
+#: src/views/portfolio-page/index.tsx:82
 msgid "Participate and earn"
 msgstr "Participa y gana"
 
@@ -7911,7 +7923,7 @@ msgstr "Comisiones pendientes"
 msgid "Pending queue"
 msgstr "Cola de pendientes"
 
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:391
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:396
 msgid "Pending Withdrawals"
 msgstr "Retiros pendientes"
 
@@ -7919,7 +7931,7 @@ msgstr "Retiros pendientes"
 #: src/components/stake-drawer/components/submit-unstake-button.tsx:105
 #: src/components/transaction-modal/index.tsx:159
 #: src/components/vote-lock/components/submit-delegate-button.tsx:182
-#: src/components/vote-lock/components/submit-lock-button.tsx:214
+#: src/components/vote-lock/components/submit-lock-button.tsx:281
 #: src/components/vote-lock/components/submit-unlock-button.tsx:165
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/confirm-manual-deploy-button.tsx:182
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:142
@@ -8180,7 +8192,7 @@ msgstr "Pool"
 #: src/components/governance/address-hovercard/address-profile-card.tsx:346
 #: src/components/layout/header/components/app-navigation.tsx:84
 #: src/components/layout/header/components/mobile-navigation-drawer.tsx:132
-#: src/views/portfolio-page/index.tsx:169
+#: src/views/portfolio-page/index.tsx:172
 msgid "Portfolio"
 msgstr "Portafolio"
 
@@ -8375,7 +8387,7 @@ msgstr "Continuar en la Wallet"
 
 #: src/components/stake-drawer/components/submit-stake-button.tsx:215
 #: src/components/stake-drawer/components/submit-unstake-button.tsx:102
-#: src/components/vote-lock/components/submit-lock-button.tsx:211
+#: src/components/vote-lock/components/submit-lock-button.tsx:278
 #: src/components/vote-lock/components/submit-unlock-button.tsx:162
 msgid "Processing transaction..."
 msgstr "Procesando transacción..."
@@ -8385,7 +8397,7 @@ msgstr "Procesando transacción..."
 msgid "Processing..."
 msgstr "Procesando..."
 
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:363
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:368
 msgid "Progress"
 msgstr "Progreso"
 
@@ -8742,12 +8754,12 @@ msgid "Raw"
 msgstr "Sin procesar"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:131
-msgid "Re-lock your {symbol}"
-msgstr "Vuelve a bloquear tu {symbol}"
+#~ msgid "Re-lock your {symbol}"
+#~ msgstr "Vuelve a bloquear tu {symbol}"
 
 #: src/components/vote-lock/migration/migration-card.tsx:150
-msgid "Re-lock your {symbol} in {vault}"
-msgstr "Vuelve a bloquear tu {symbol} en {vault}"
+#~ msgid "Re-lock your {symbol} in {vault}"
+#~ msgstr "Vuelve a bloquear tu {symbol} en {vault}"
 
 #: src/views/index-dtf/overview/components/basket-overview/bridge-info-dialog.tsx:279
 msgid "Read about risks"
@@ -8769,7 +8781,7 @@ msgstr "Leer más"
 msgid "Read more about revenue distribution"
 msgstr "Leer más sobre la distribución de ingresos"
 
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:222
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:227
 msgid "Ready"
 msgstr "Listo"
 
@@ -8837,8 +8849,8 @@ msgid "Rebalance state just refreshed — try again"
 msgstr "El estado del reequilibrio acaba de actualizarse — inténtalo de nuevo"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:62
-msgid "Receive {symbol} from your old vote-lock."
-msgstr "Recibe {symbol} de tu vote-lock anterior."
+#~ msgid "Receive {symbol} from your old vote-lock."
+#~ msgstr "Recibe {symbol} de tu vote-lock anterior."
 
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:1401
 #: src/views/index-dtf/issuance/async-mint/steps/success.tsx:240
@@ -8846,8 +8858,8 @@ msgid "Received"
 msgstr "Recibido"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:276
-msgid "Received from your old-vault redemption"
-msgstr "Recibido del redeem de tu vault anterior"
+#~ msgid "Received from your old-vault redemption"
+#~ msgstr "Recibido del redeem de tu vault anterior"
 
 #: src/components/rtoken-setup/token/ExternalRevenueSplit.tsx:109
 msgid "Receiving eth address"
@@ -8886,7 +8898,6 @@ msgid "Record limit"
 msgstr "Límite de registros"
 
 #: src/components/transactions/table/index.tsx:47
-#: src/components/vote-lock/migration/migration-modal.tsx:57
 #: src/views/explorer/components/filters/TransactionTypeFilter.tsx:12
 #: src/views/explorer/components/transactions/display.tsx:19
 #: src/views/index-dtf/issuance/async-mint/steps/configure-mint.tsx:154
@@ -8919,11 +8930,12 @@ msgstr "Redeem de {0}"
 msgid "Redeem {0} for {1}."
 msgstr "Redeem de {0} por {1}."
 
-#: src/components/vote-lock/migration/migration-modal.tsx:85
+#: src/components/vote-lock/migration/migration-modal.tsx:31
+#: src/components/vote-lock/migration/migration-modal.tsx:42
 msgid "Redeem {oldSymbol}"
 msgstr "Redeem de {oldSymbol}"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:76
+#: src/components/vote-lock/migration/migration-modal.tsx:48
 msgid "Redeem all your old-vault shares. {symbol} arrives in your wallet in this transaction."
 msgstr "Haz redeem de todas tus shares del vault anterior. El {symbol} llega a tu wallet en esta transacción."
 
@@ -8946,8 +8958,8 @@ msgid "Redeem capacity exceeded"
 msgstr "Se ha superado el límite disponible de Redeem"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:71
-msgid "Redeem complete"
-msgstr "Redeem completo"
+#~ msgid "Redeem complete"
+#~ msgstr "Redeem completo"
 
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:1327
 msgid "Redeem completed"
@@ -8957,25 +8969,37 @@ msgstr "Redeem completado"
 msgid "Redeem Completed"
 msgstr "Redeem completado"
 
+#: src/components/vote-lock/migration/migration-card.tsx:216
+msgid "Redeem old vote-lock"
+msgstr "Hacer redeem del vote-lock anterior"
+
+#: src/components/vote-lock/migration/migration-card.tsx:265
+msgid "Redeem retired vote-locks"
+msgstr "Haz redeem de los vote-locks retirados"
+
 #: src/views/yield-dtf/issuance/components/zapV2/token-selector/ZapTokensModal.tsx:111
 msgid "Redeem using"
 msgstr "Redeem usando"
 
+#: src/components/vote-lock/migration/migration-card.tsx:188
+msgid "Redeem your old vote-lock"
+msgstr "Haz redeem de tu vote-lock anterior"
+
 #: src/components/vote-lock/migration/migration-modal.tsx:148
-msgid "Redeem your old vote-lock, approve the {symbol}, then lock it in the {vault} vault."
-msgstr "Haz redeem de tu vote-lock anterior, aprueba el {symbol} y luego bloquéalo en el vault {vault}."
+#~ msgid "Redeem your old vote-lock, approve the {symbol}, then lock it in the {vault} vault."
+#~ msgstr "Haz redeem de tu vote-lock anterior, aprueba el {symbol} y luego bloquéalo en el vault {vault}."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:141
-msgid "Redeem your old vote-lock, approve the RSR, then lock it in the shared vlRSR vault."
-msgstr "Haz redeem de tu vote-lock anterior, aprueba el RSR y luego bloquéalo en el vault compartido vlRSR."
+#~ msgid "Redeem your old vote-lock, approve the RSR, then lock it in the shared vlRSR vault."
+#~ msgstr "Haz redeem de tu vote-lock anterior, aprueba el RSR y luego bloquéalo en el vault compartido vlRSR."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:149
-msgid "Redeem your old vote-lock, then lock the {symbol} in the {vault} vault."
-msgstr "Haz redeem de tu vote-lock anterior y luego bloquea el {symbol} en el vault {vault}."
+#~ msgid "Redeem your old vote-lock, then lock the {symbol} in the {vault} vault."
+#~ msgstr "Haz redeem de tu vote-lock anterior y luego bloquea el {symbol} en el vault {vault}."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:142
-msgid "Redeem your old vote-lock, then lock the RSR in the shared vlRSR vault."
-msgstr "Haz redeem de tu vote-lock anterior y luego bloquea el RSR en el vault compartido vlRSR."
+#~ msgid "Redeem your old vote-lock, then lock the RSR in the shared vlRSR vault."
+#~ msgstr "Haz redeem de tu vote-lock anterior y luego bloquea el RSR en el vault compartido vlRSR."
 
 #: src/views/yield-dtf/issuance/components/issue/IssuanceInfo.tsx:180
 msgid "Redeemable now"
@@ -9002,6 +9026,11 @@ msgstr "Redeems no disponibles durante la recolateralización"
 #: src/components/rtoken-setup/token/BackingForm.tsx:155
 msgid "Redemption amount - allows the issuer to limit the amount of RTokens redeemed per hour. This matters in the event of an exploit where an attacker tries to redeem RTokens.This buys time for users with pause or freeze permissions to reduce the amount of RTokens that can be redeemed."
 msgstr "Monto de redención: permite al emisor limitar la cantidad de RTokens que pueden hacerse Redeem por hora. Esto es relevante en caso de un exploit en el que un atacante intente hacer Redeem de RTokens. Le da tiempo a los usuarios con permisos de pausa o congelamiento para reducir la cantidad de RTokens que pueden hacerse Redeem."
+
+#: src/components/vote-lock/migration/migration-card.tsx:159
+#: src/components/vote-lock/migration/migration-modal.tsx:42
+msgid "Redemption complete"
+msgstr "Redeem completado"
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:142
 msgid "Redemption rate - allows the issuer to limit the amount of RTokens redeemed per hour based on a percentage of the current RToken market cap. This matters in the event of an exploit where an attacker tries to redeem RTokens. This buys time for users with pause or freeze permissions to reduce the amount of RTokens that can be redeemed."
@@ -9086,7 +9115,7 @@ msgstr "Mint regular "
 msgid "Regulatory and Compliance Risk: Tokenized equities and related on-chain transfer mechanisms may be subject to evolving regulatory interpretations and enforcement actions. Ondo Tokenized Stocks may also be subject to contractual eligibility requirements, permissioning, whitelisting, jurisdictional limitations, sanctions screening, or other compliance gating that can be changed or applied with little notice. If regulations or compliance requirements change, the DTF may be forced to restrict access, halt mints/redemptions, rebalance away from affected components, or wind down positions under adverse market conditions, potentially causing tracking error, reduced liquidity, and losses."
 msgstr "Riesgo regulatorio y de cumplimiento: las acciones tokenizadas y los mecanismos de transferencia on-chain relacionados pueden estar sujetos a interpretaciones regulatorias cambiantes y a acciones de aplicación de la ley. Las Ondo Tokenized Stocks también pueden estar sujetas a requisitos contractuales de elegibilidad, permisos, listas blancas, limitaciones jurisdiccionales, controles de sanciones u otras restricciones de cumplimiento que pueden cambiar o aplicarse con poca antelación. Si la regulación o los requisitos de cumplimiento cambian, el DTF podría verse obligado a restringir el acceso, detener los Mints/Redeems, rebalancear fuera de los componentes afectados o liquidar posiciones en condiciones de mercado adversas, lo que podría causar errores de seguimiento, menor liquidez y pérdidas."
 
-#: src/components/vote-lock/migration/migration-modal.tsx:316
+#: src/components/vote-lock/migration/migration-modal.tsx:109
 msgid "Rejected it in your Safe? Sign again"
 msgstr "¿La rechazaste en tu Safe? Firma de nuevo"
 
@@ -9225,7 +9254,7 @@ msgstr "Solicitar en Canny"
 msgid "Request plugin"
 msgstr "Solicitar plugin"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:113
+#: src/components/vote-lock/migration/migration-modal.tsx:29
 msgid "Request rejected · Retry"
 msgstr "Solicitud rechazada · Reintentar"
 
@@ -9341,7 +9370,7 @@ msgstr "Reintentando…"
 
 #: src/views/explorer/components/kit/explorer-nav.tsx:56
 #: src/views/explorer/components/revenue/index.tsx:62
-#: src/views/portfolio-page/components/available-rewards.tsx:110
+#: src/views/portfolio-page/components/available-rewards.tsx:115
 msgid "Revenue"
 msgstr "Ingresos"
 
@@ -9516,7 +9545,7 @@ msgstr "Proporción de recompensa: cantidad de la recompensa actual que debe rep
 msgid "Reward ratio (decimals)"
 msgstr "Proporción de recompensa (decimales)"
 
-#: src/views/portfolio-page/components/available-rewards.tsx:98
+#: src/views/portfolio-page/components/available-rewards.tsx:103
 msgid "Reward Token"
 msgstr "Token de recompensa"
 
@@ -10356,7 +10385,7 @@ msgstr "Lo sentimos, tu solicitud supera el límite Global Max Redeem. El Global
 msgid "Sort"
 msgstr "Orden"
 
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:332
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:337
 msgid "Source"
 msgstr "Origen"
 
@@ -10473,7 +10502,7 @@ msgstr "Sobrecolateralización del RSR en Stake"
 msgid "Staked RSR Positions"
 msgstr "Posiciones de RSR en Stake"
 
-#: src/views/portfolio-page/components/available-rewards.tsx:112
+#: src/views/portfolio-page/components/available-rewards.tsx:117
 msgid "Staking"
 msgstr "Staking"
 
@@ -10533,8 +10562,8 @@ msgid "Start Issue"
 msgstr "Iniciar emisión"
 
 #: src/components/vote-lock/migration/migration-card.tsx:185
-msgid "Start migration"
-msgstr "Iniciar migración"
+#~ msgid "Start migration"
+#~ msgstr "Iniciar migración"
 
 #: src/views/home/components/fintech-card.tsx:97
 msgid "Start monetizing your stablecoin balances with eUSD the way UGLYCASH does."
@@ -10586,12 +10615,10 @@ msgstr "Ten paciencia mientras la transacción está en curso y no cierres esta 
 msgid "Stay up to date in long form"
 msgstr "Mantente al día en formato extenso"
 
-#. placeholder {0}: index + 1
-#. placeholder {1}: stages.length
 #: src/components/vote-lock/migration/migration-modal.tsx:183
 #: src/components/vote-lock/migration/migration-modal.tsx:198
-msgid "Step {0} of {1}"
-msgstr "Paso {0} de {1}"
+#~ msgid "Step {0} of {1}"
+#~ msgstr "Paso {0} de {1}"
 
 #: src/views/index-dtf/overview/components/zap-mint/submit-zap.tsx:235
 #~ msgid "Step 1. Approve use of {inputSymbol}"
@@ -11386,7 +11413,7 @@ msgstr "Este vault no tiene un token jar para recibir las fees de governance. No
 msgid "This vote-lock can't govern a 6.0 DTF. Use a vault created with the current governance deployer, like vlRSR, or create a new one."
 msgstr "Este vote-lock no puede gobernar un DTF 6.0. Usa un vault creado con el deployer de gobernanza actual, como vlRSR, o crea uno nuevo."
 
-#: src/views/portfolio-page/index.tsx:64
+#: src/views/portfolio-page/index.tsx:65
 msgid "This wallet does not currently hold any DTFs, staked RSR, vote-locked positions, rewards, pending withdrawals, or active governance activity."
 msgstr "Esta Wallet no tiene actualmente DTFs, RSR en Stake, posiciones con Vote-lock, recompensas, retiros pendientes ni actividad de gobernanza activa."
 
@@ -11395,13 +11422,21 @@ msgid "This wallet is not eligible to access this product. If you think this is 
 msgstr "Este wallet no es elegible para acceder a este producto. Si crees que se trata de un error, intenta conectar un wallet diferente o contacta a soporte."
 
 #. placeholder {0}: migration.oldSymbol
+#: src/components/vote-lock/migration/migration-card.tsx:195
+msgid "This wallet still holds an old {0} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares to return {symbol} to your wallet."
+msgstr "Esta wallet todavía tiene un vote-lock anterior de {0}. Ya no puedes votar ni ganar recompensas con él. Haz redeem de sus shares para recibir {symbol} en tu wallet."
+
 #: src/components/vote-lock/migration/migration-card.tsx:162
-msgid "This wallet still holds an old {0} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares, then lock the {symbol} you receive in {vault}."
-msgstr "Esta wallet todavía tiene un vote-lock anterior de {0}. Ya no puedes votar ni ganar recompensas con él. Haz redeem de sus shares y luego bloquea el {symbol} que recibas en {vault}."
+#~ msgid "This wallet still holds an old {0} vote-lock. You can't vote or earn rewards with it anymore. Redeem its shares, then lock the {symbol} you receive in {vault}."
+#~ msgstr "Esta wallet todavía tiene un vote-lock anterior de {0}. Ya no puedes votar ni ganar recompensas con él. Haz redeem de sus shares y luego bloquea el {symbol} que recibas en {vault}."
+
+#: src/components/vote-lock/migration/migration-card.tsx:200
+msgid "This wallet still holds an old vote-lock for this DTF. You can't vote or earn rewards with it anymore. Redeem its shares to return {symbol} to your wallet."
+msgstr "Esta wallet todavía tiene un vote-lock anterior de este DTF. Ya no puedes votar ni ganar recompensas con él. Haz redeem de sus shares para recibir {symbol} en tu wallet."
 
 #: src/components/vote-lock/migration/migration-card.tsx:167
-msgid "This wallet still holds an old vote-lock for this DTF. You can't vote or earn rewards with it anymore. Redeem its shares, then lock the {symbol} you receive in {vault}."
-msgstr "Esta wallet todavía tiene un vote-lock anterior de este DTF. Ya no puedes votar ni ganar recompensas con él. Haz redeem de sus shares y luego bloquea el {symbol} que recibas en {vault}."
+#~ msgid "This wallet still holds an old vote-lock for this DTF. You can't vote or earn rewards with it anymore. Redeem its shares, then lock the {symbol} you receive in {vault}."
+#~ msgstr "Esta wallet todavía tiene un vote-lock anterior de este DTF. Ya no puedes votar ni ganar recompensas con él. Haz redeem de sus shares y luego bloquea el {symbol} que recibas en {vault}."
 
 #: src/views/index-dtf/governance/views/proposal/components/proposal-vote.tsx:201
 msgid "This was originally a fast proposal that did not pass governance. Please review the details of this contested proposal closely."
@@ -11480,7 +11515,7 @@ msgstr "Cambiar tema"
 #: src/views/index-dtf/governance/components/proposal-preview/rebalance-preview/rebalance-basket-preview.tsx:71
 #: src/views/index-dtf/governance/views/propose/basket/components/proposal-basket-preview.tsx:160
 #: src/views/index-dtf/governance/views/propose/basket/components/proposal-basket-setup/proposal-basket-table.tsx:49
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:307
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:312
 #: src/views/portfolio-page/components/transactions.tsx:100
 #: src/views/tokens/components/UnlistedTokensTable.tsx:83
 #: src/views/yield-dtf/overview/components/backing/collateral-exposure.tsx:316
@@ -11826,7 +11861,7 @@ msgstr "Transacción 2"
 
 #: src/components/stake-drawer/components/submit-stake-button.tsx:180
 #: src/components/stake-drawer/components/submit-unstake-button.tsx:80
-#: src/components/vote-lock/components/submit-lock-button.tsx:219
+#: src/components/vote-lock/components/submit-lock-button.tsx:286
 #: src/components/vote-lock/components/submit-unlock-button.tsx:170
 #: src/hooks/useWatchTransaction.ts:56
 msgid "Transaction confirmed"
@@ -11841,7 +11876,7 @@ msgstr "Transacción fallida"
 msgid "Transaction Failed"
 msgstr "Transacción fallida"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:111
+#: src/components/vote-lock/migration/migration-modal.tsx:28
 msgid "Transaction failed · Retry"
 msgstr "Transacción fallida · Reintentar"
 
@@ -11952,7 +11987,7 @@ msgid "Try adjusting your filters or check back later"
 msgstr "Prueba ajustar los filtros o vuelve más tarde"
 
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:1090
-#: src/views/portfolio-page/index.tsx:178
+#: src/views/portfolio-page/index.tsx:181
 msgid "Try again"
 msgstr "Intentar de nuevo"
 
@@ -12154,7 +12189,7 @@ msgstr "Desbloquear"
 msgid "Unlock initiated successfully"
 msgstr "Desbloqueo iniciado correctamente"
 
-#: src/components/vote-lock/components/drawer-footer.tsx:64
+#: src/components/vote-lock/components/drawer-footer.tsx:65
 msgid "Unlock process"
 msgstr "Proceso de desbloqueo"
 
@@ -12216,7 +12251,7 @@ msgstr "Proceso de Unstake"
 msgid "Unstake RSR"
 msgstr "Unstake de RSR"
 
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:392
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:397
 msgid "Unstaking and unlock cooldown periods."
 msgstr "Períodos de enfriamiento para Unstaking y desbloqueo."
 
@@ -12511,9 +12546,9 @@ msgstr "Validando..."
 msgid "Valuation & NAV Calculation Risk – The DTF’s NAV depends on accurate, timely marks for tokenized equities and any associated components. Pricing inputs may be derived from thinly traded on-chain markets, off-chain reference feeds, or oracle mechanisms that can be stale, interrupted, manipulated, or subject to methodology changes. Market-hour mismatches, delayed corporate action processing, and settlement lags can further distort marks. Misvaluation may cause incorrect mint/redeem pricing, unfair dilution among holders, and adverse or mistimed rebalances."
 msgstr "Riesgo de valoración y cálculo del NAV: el NAV del DTF depende de valoraciones precisas y oportunas de las acciones tokenizadas y de cualquier componente asociado. Los datos de precios pueden derivarse de mercados on-chain con poca operativa, de fuentes de referencia off-chain o de mecanismos de oráculo que pueden quedar desactualizados, interrumpirse, manipularse o sufrir cambios de metodología. Los desfases entre horarios de mercado, el procesamiento retrasado de eventos corporativos y los retardos de liquidación pueden distorsionar aún más las valoraciones. Una valoración incorrecta puede causar precios de Mint/Redeem erróneos, dilución injusta entre titulares y rebalanceos adversos o inoportunos."
 
-#: src/views/portfolio-page/components/available-rewards.tsx:135
+#: src/views/portfolio-page/components/available-rewards.tsx:140
 #: src/views/portfolio-page/components/dtf-positions.tsx:151
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:351
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:356
 #: src/views/portfolio-page/components/rsr-section.tsx:60
 #: src/views/portfolio-page/components/staked-positions.tsx:102
 #: src/views/portfolio-page/components/vote-locked-positions.tsx:250
@@ -12656,10 +12691,9 @@ msgstr "Ver"
 msgid "View {0} on block explorer"
 msgstr "Ver {0} en el explorador de bloques"
 
-#. placeholder {0}: titles[stage]
 #: src/components/vote-lock/migration/migration-modal.tsx:206
-msgid "View {0} transaction on explorer"
-msgstr "Ver la transacción de {0} en el explorador"
+#~ msgid "View {0} transaction on explorer"
+#~ msgstr "Ver la transacción de {0} en el explorador"
 
 #: src/views/index-dtf/overview/components/basket-overview/index.tsx:218
 msgid "View all {activeCount} assets"
@@ -12762,7 +12796,7 @@ msgstr "Ver PDF →"
 msgid "View portfolio"
 msgstr "Ver portafolio"
 
-#: src/components/vote-lock/migration/migration-card.tsx:181
+#: src/components/vote-lock/migration/migration-card.tsx:214
 msgid "View progress"
 msgstr "Ver progreso"
 
@@ -12777,6 +12811,10 @@ msgstr "Consulta propuestas de los distintos DTFs en los que hiciste bloqueo de 
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:506
 msgid "View quotes"
 msgstr "Ver cotizaciones"
+
+#: src/components/vote-lock/migration/migration-modal.tsx:70
+msgid "View redemption transaction"
+msgstr "Ver transacción de redeem"
 
 #: src/views/index-dtf/governance/components/governance-vote-lock.tsx:154
 msgid "View reward tokens"
@@ -12803,7 +12841,7 @@ msgstr "Ver transacción en el explorador"
 msgid "View tx"
 msgstr "Ver tx"
 
-#: src/views/portfolio-page/index.tsx:101
+#: src/views/portfolio-page/index.tsx:102
 msgid "Viewing portfolio of"
 msgstr "Viendo el portafolio de"
 
@@ -12851,7 +12889,7 @@ msgid "Vote Extension"
 msgstr "Extensión de votación"
 
 #. placeholder {0}: stToken.underlying.symbol
-#: src/components/vote-lock/components/submit-lock-button.tsx:221
+#: src/components/vote-lock/components/submit-lock-button.tsx:288
 msgid "Vote lock {0}"
 msgstr "Bloquear votos de {0}"
 
@@ -12867,7 +12905,7 @@ msgstr "No se permite una dirección de Vote Lock para un nuevo DAO"
 msgid "Vote Lock Frequently Asked Questions"
 msgstr "Preguntas frecuentes sobre el bloqueo de votos"
 
-#: src/components/vote-lock/components/submit-lock-button.tsx:176
+#: src/components/vote-lock/components/submit-lock-button.tsx:229
 msgid "Vote lock successful"
 msgstr "Bloqueo de votos correcto"
 
@@ -12939,7 +12977,7 @@ msgstr "Propuesta de actualización de vote-lock 1.1.0 creada"
 msgid "Vote-Lock DAO Token"
 msgstr "Token de DAO con bloqueo de votos"
 
-#: src/components/vote-lock/migration/migration-card.tsx:35
+#: src/components/vote-lock/migration/migration-card.tsx:40
 msgid "Vote-lock migration"
 msgstr "Migración de vote-lock"
 
@@ -12947,7 +12985,7 @@ msgstr "Migración de vote-lock"
 msgid "Vote-Lock on Index DTFs"
 msgstr "Vote-Lock en Index DTFs"
 
-#: src/components/vote-lock/migration/migration-card.tsx:216
+#: src/components/vote-lock/migration/migration-card.tsx:262
 msgid "Vote-lock upgrade"
 msgstr "Actualización de vote-lock"
 
@@ -13152,7 +13190,7 @@ msgid "w. {tokensLabel} in {projectLabel}"
 msgstr "w. {tokensLabel} en {projectLabel}"
 
 #: src/components/stake-drawer/index.tsx:125
-#: src/components/vote-lock/components/drawer-footer.tsx:75
+#: src/components/vote-lock/components/drawer-footer.tsx:76
 msgid "Wait {delay} days"
 msgstr "Espera {delay} días"
 
@@ -13201,7 +13239,7 @@ msgstr "Esperando confirmación..."
 msgid "Waiting for orders"
 msgstr "Esperando las órdenes"
 
-#: src/components/vote-lock/migration/migration-modal.tsx:105
+#: src/components/vote-lock/migration/migration-modal.tsx:26
 msgid "Waiting for your Safe to execute..."
 msgstr "Esperando que tu Safe ejecute..."
 
@@ -13446,7 +13484,7 @@ msgstr ""
 #: src/views/explorer/components/filters/TransactionTypeFilter.tsx:19
 #: src/views/explorer/components/transactions/display.tsx:28
 #: src/views/explorer/components/transactions/display.tsx:30
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:101
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:106
 #: src/views/yield-dtf/overview/components/rtoken-transactions.tsx:85
 #: src/views/yield-dtf/overview/components/rtoken-transactions.tsx:87
 #: src/views/yield-dtf/staking/components/withdraw/available-unstake.tsx:79
@@ -13477,7 +13515,7 @@ msgstr "Retiros"
 msgid "Withdrawals temporarily disabled"
 msgstr "Retiros deshabilitados temporalmente"
 
-#: src/views/portfolio-page/components/pending-withdrawals.tsx:101
+#: src/views/portfolio-page/components/pending-withdrawals.tsx:106
 msgid "Withdrawn"
 msgstr "Retirado"
 
@@ -13738,25 +13776,24 @@ msgid "Your {0} has been redeemed."
 msgstr "Se ha hecho Redeem de tu {0}."
 
 #: src/components/vote-lock/migration/migration-card.tsx:116
-msgid "Your {symbol} is locked in {vault}"
-msgstr "Tu {symbol} está bloqueado en {vault}"
+#~ msgid "Your {symbol} is locked in {vault}"
+#~ msgstr "Tu {symbol} está bloqueado en {vault}"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:144
-msgid "Your {symbol} is locked in the {vault} vault."
-msgstr "Tu {symbol} está bloqueado en el vault {vault}."
+#~ msgid "Your {symbol} is locked in the {vault} vault."
+#~ msgstr "Tu {symbol} está bloqueado en el vault {vault}."
 
-#: src/components/vote-lock/migration/migration-card.tsx:146
+#: src/components/vote-lock/migration/migration-card.tsx:186
 msgid "Your {symbol} transaction is confirming"
 msgstr "Tu transacción de {symbol} se está confirmando"
 
-#. placeholder {0}: shortenAddress(flow.delegatee)
 #: src/components/vote-lock/migration/migration-modal.tsx:99
-msgid "Your {vault} votes are delegated to {0}."
-msgstr "Tus votos de {vault} están delegados a {0}."
+#~ msgid "Your {vault} votes are delegated to {0}."
+#~ msgstr "Tus votos de {vault} están delegados a {0}."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:98
-msgid "Your {vault} votes are delegated to you."
-msgstr "Tus votos de {vault} están delegados a ti."
+#~ msgid "Your {vault} votes are delegated to you."
+#~ msgstr "Tus votos de {vault} están delegados a ti."
 
 #: src/views/home/components/fintech-card.tsx:14
 msgid "Your app"
@@ -13775,33 +13812,32 @@ msgid "Your DTF has been minted."
 msgstr "Se ha hecho Mint de tu DTF."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:273
-msgid "Your full old-vault position"
-msgstr "Toda tu posición en el vault anterior"
+#~ msgid "Your full old-vault position"
+#~ msgstr "Toda tu posición en el vault anterior"
 
-#. placeholder {0}: formatAmount(flow.estimate)
 #: src/components/vote-lock/migration/migration-modal.tsx:272
-msgid "Your full old-vault position · about {0} {symbol}"
-msgstr "Toda tu posición en el vault anterior · unos {0} {symbol}"
+#~ msgid "Your full old-vault position · about {0} {symbol}"
+#~ msgstr "Toda tu posición en el vault anterior · unos {0} {symbol}"
 
 #: src/views/earn/views/index-dtf/components/vote-lock-positions.tsx:272
 msgid "Your lock"
 msgstr "Tu Vote-lock"
 
 #: src/components/vote-lock/migration/migration-card.tsx:157
-msgid "Your old vote-lock has been redeemed. Your {symbol} is in your wallet but cannot vote or earn rewards yet. Lock it in {vault} to finish."
-msgstr "Tu vote-lock anterior ya tiene redeem. Tu {symbol} está en tu wallet, pero todavía no puede votar ni ganar recompensas. Bloquéalo en {vault} para terminar."
+#~ msgid "Your old vote-lock has been redeemed. Your {symbol} is in your wallet but cannot vote or earn rewards yet. Lock it in {vault} to finish."
+#~ msgstr "Tu vote-lock anterior ya tiene redeem. Tu {symbol} está en tu wallet, pero todavía no puede votar ni ganar recompensas. Bloquéalo en {vault} para terminar."
 
-#: src/views/portfolio-page/index.tsx:43
+#: src/views/portfolio-page/index.tsx:44
 msgid "Your portfolio brings together DTF holdings, staked and vote-locked governance positions, rewards, pending withdrawals, voting power, RSR balances, and recent transactions."
 msgstr "Tu portafolio reúne posiciones en DTFs, posiciones de gobernanza en Stake y con Vote-lock, recompensas, retiros pendientes, poder de voto, saldos de RSR y transacciones recientes."
 
 #: src/components/vote-lock/migration/migration-card.tsx:121
-msgid "Your position is in the {vault} vault."
-msgstr "Tu posición está en el vault {vault}."
+#~ msgid "Your position is in the {vault} vault."
+#~ msgstr "Tu posición está en el vault {vault}."
 
 #: src/components/vote-lock/migration/migration-card.tsx:119
-msgid "Your position is in the shared vlRSR vault."
-msgstr "Tu posición está en el vault compartido vlRSR."
+#~ msgid "Your position is in the shared vlRSR vault."
+#~ msgstr "Tu posición está en el vault compartido vlRSR."
 
 #: src/views/index-dtf/components/confirm-eligibility-modal.tsx:282
 msgid "Your privacy is protected. This confirmation is only ever associated with your wallet address - never your personal information. <0>Privacy Policy</0>"
@@ -13820,16 +13856,16 @@ msgid "Your redeemable"
 msgstr "Tu monto canjeable"
 
 #: src/components/vote-lock/migration/migration-modal.tsx:146
-msgid "Your redeemed {symbol} is in your wallet."
-msgstr "Tu {symbol} con redeem está en tu wallet."
+#~ msgid "Your redeemed {symbol} is in your wallet."
+#~ msgstr "Tu {symbol} con redeem está en tu wallet."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:139
-msgid "Your redeemed RSR is in your wallet."
-msgstr "Tu RSR con redeem está en tu wallet."
+#~ msgid "Your redeemed RSR is in your wallet."
+#~ msgstr "Tu RSR con redeem está en tu wallet."
 
 #: src/components/vote-lock/migration/migration-modal.tsx:137
-msgid "Your RSR is locked in the shared vlRSR vault."
-msgstr "Tu RSR está bloqueado en el vault compartido vlRSR."
+#~ msgid "Your RSR is locked in the shared vlRSR vault."
+#~ msgstr "Tu RSR está bloqueado en el vault compartido vlRSR."
 
 #: src/views/earn/views/yield-dtf/components/staking-positions.tsx:125
 msgid "Your stake"
@@ -13847,7 +13883,7 @@ msgstr ""
 msgid "Your total participation awards available across all chains"
 msgstr "Tus recompensas totales por participación disponibles en todos los Chains"
 
-#: src/components/vote-lock/migration/migration-card.tsx:155
+#: src/components/vote-lock/migration/migration-card.tsx:193
 msgid "Your transaction was submitted. Check its status before taking another action."
 msgstr "Tu transacción fue enviada. Revisa su estado antes de hacer otra acción."
 
