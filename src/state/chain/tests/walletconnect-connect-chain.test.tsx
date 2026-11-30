@@ -57,7 +57,7 @@ const chainBoundWallet = (type: string) => {
     onChainChanged() {},
     onDisconnect() {},
   }))
-  return { connector, connect }
+  return { connector, connect, switchChain }
 }
 
 const connectFromKit = async (type: string) => {
@@ -77,16 +77,19 @@ const connectFromKit = async (type: string) => {
   const { result } = renderHook(() => useWalletConnectors(), { wrapper })
   await waitFor(() => expect(result.current).toHaveLength(1))
   await act(() => result.current[0].connect().catch(() => {}))
-  return { config, connect: wallet.connect }
+  return { config, connect: wallet.connect, switchChain: wallet.switchChain }
 }
 
 describe('connect from the wallet kit while the app is on mainnet', () => {
   it('registers a WalletConnect wallet on its own chain when it rejects the switch', async () => {
-    const { config, connect } = await connectFromKit('walletConnect')
+    const { config, connect, switchChain } = await connectFromKit('walletConnect')
 
     expect(connect).toHaveBeenCalledWith(
       expect.objectContaining({ chainId: undefined })
     )
+    // Only the kit's follow-up switch, sent after wagmi recorded the connection; its rejection must not undo it.
+    expect(switchChain).toHaveBeenCalledTimes(1)
+    expect(switchChain).toHaveBeenCalledWith(mainnet.id)
     expect(config.state.status).toBe('connected')
     expect(config.state.chainId).toBe(base.id)
   })
