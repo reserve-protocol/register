@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://bsc-rpc.publicnode.com",
-    "capturedAt": "2026-10-14T14:41:30.290Z",
+    "capturedAt": "2026-11-30T20:10:07.199Z",
     "dtf": "0xa0fe4e0aeca5479705ce996615b2eacb6b6a10fb",
     "chainId": 56
   },
@@ -19,18 +19,18 @@
         "0x149bda9e7251dc36f536d1fe7f92a5ea203f4f3d"
       ],
       "amounts": [
-        "0x19c2741265731bc898",
-        "0xabebdfc7706509075c",
-        "0x37bc17dafa653cedb2",
-        "0x1ea1ff9dcf5216eb67",
-        "0x4d07d58d5450e98507",
-        "0x1e0a60ade47cb3375e",
-        "0xe1b86d64bea5d9162",
-        "0x2c6c66345f78303332",
-        "0x1d4791262c82e29a00"
+        "0x1e46537cb80f0a5f2f",
+        "0xca0e414129ea8ecf3c",
+        "0x4180ff76768a8b702a",
+        "0x24008a53bc279d3f34",
+        "0x5a88514934f03db79d",
+        "0x234e57ed0380117428",
+        "0x10948dad2b72c592db",
+        "0x3435bf816e321f58f2",
+        "0x226962efe8ecc2d80e"
       ]
     },
-    "totalSupply": "0x5eca76e4e68699c8233",
+    "totalSupply": "0x6f7dfd0c0535804a5d6",
     "decimals": 18,
     "version": "5.0.0",
     "basketTokens": [
@@ -87,6 +87,22 @@
         "name": "Applied Optoelectronics (Ondo Tokenized)",
         "symbol": "AAOIon",
         "decimals": 18
+      }
+    ],
+    "legacyVaults": [
+      {
+        "address": "0x2575953e4644da528d6a61eff1095b2eb757d71f",
+        "name": "Vote Lock vlRSR-PHOTON",
+        "symbol": "vlRSR-PHOTON",
+        "decimals": 18,
+        "owner": "0x93a9210a0851fcb5181b03a739f95b2f8831bc00",
+        "unstakingDelay": "0x93a80",
+        "asset": {
+          "address": "0x23f72a3db61d6cb8abe5d9af1ac4b6c99327bfee",
+          "name": "Reserve Rights",
+          "symbol": "RSR",
+          "decimals": 18
+        }
       }
     ]
   }

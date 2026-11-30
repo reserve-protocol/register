@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/dtf/exposure?chainId=8453&address=0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8&period=7d",
-    "capturedAt": "2026-10-14T14:40:42.396Z",
+    "capturedAt": "2026-11-30T20:09:23.155Z",
     "dtf": "0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8",
     "chainId": 8453,
     "window": {
@@ -23,9 +23,9 @@
         {
           "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
           "symbol": "cbBTC",
-          "weight": 42.14,
-          "change": -0.006258226626728955,
-          "marketCap": 7905815473,
+          "weight": 42.61,
+          "change": -0.048421536440991994,
+          "marketCap": 6427145794,
           "bridge": {
             "id": "coinbase",
             "name": "Coinbase",
@@ -42,10 +42,10 @@
           }
         }
       ],
-      "totalWeight": 42.14,
-      "change": -0.006258226626728955,
+      "totalWeight": 42.61,
+      "change": -0.048421536440991994,
       "hasNewlyAdded": false,
-      "marketCap": 1649144794888
+      "marketCap": 1172645836516
     },
     {
       "native": {
@@ -60,9 +60,9 @@
         {
           "address": "0x4200000000000000000000000000000000000006",
           "symbol": "WETH",
-          "weight": 20.6,
-          "change": -0.041149767853123576,
-          "marketCap": 683262203,
+          "weight": 20.06,
+          "change": -0.06215453639045741,
+          "marketCap": 515864990,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -78,195 +78,74 @@
           }
         }
       ],
-      "totalWeight": 20.6,
-      "change": -0.041149767853123576,
+      "totalWeight": 20.06,
+      "change": -0.06215453639045741,
       "hasNewlyAdded": false,
-      "marketCap": 297392061493
+      "marketCap": 199098406535
     },
     {
-      "native": {
-        "symbol": "XRP",
-        "name": "XRP",
-        "logo": "https://assets.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png",
-        "caip2": "xrpl:mainnet",
-        "url": "https://coinmarketcap.com/currencies/xrp/",
-        "coingeckoId": "ripple"
-      },
+      "native": null,
       "tokens": [
         {
-          "address": "0x2615a94df961278DcbC41Fb0a54fEc5f10a693aE",
-          "symbol": "uXRP",
-          "weight": 12.81,
-          "change": -0.05269813112846035,
-          "marketCap": 2450753,
-          "bridge": {
-            "id": "universal",
-            "name": "Universal Protocol",
-            "url": "https://universal.xyz",
-            "description": "Asset-backed token platform with 1:1 backing and Coinbase Custody",
-            "logo": "https://storage.reserve.org/universal.svg",
-            "logoDark": null,
-            "risks": [
-              "Smart contract risk - Tokens are minted and burned using open-source smart contracts",
-              "Custodial risks - A custodian holds the underlying asset with Coinbase Custody",
-              "Liquidity risks - Redemptions rely on liquidity pools or merchant networks"
-            ],
-            "wrappedVersion": false
-          }
+          "address": "0xcb585250f852C6c6bf90434AB21A00f02833a4af",
+          "symbol": "cbXRP",
+          "weight": 12.88,
+          "change": -0.025464793834103085,
+          "marketCap": 153579236
         }
       ],
-      "totalWeight": 12.81,
-      "change": -0.05269813112846035,
+      "totalWeight": 12.88,
+      "change": -0.025464793834103085,
       "hasNewlyAdded": false,
-      "marketCap": 84435923369
+      "marketCap": 153579236
     },
     {
-      "native": {
-        "symbol": "SOL",
-        "name": "Solana",
-        "logo": "https://assets.coingecko.com/coins/images/4128/large/solana.png",
-        "caip2": "solana:mainnet",
-        "url": "https://coinmarketcap.com/currencies/solana/",
-        "coingeckoId": "solana"
-      },
+      "native": null,
       "tokens": [
         {
-          "address": "0x9B8Df6E244526ab5F6e6400d331DB28C8fdDdb55",
-          "symbol": "uSOL",
-          "weight": 10.99,
-          "change": -0.08961660229832234,
-          "marketCap": 2778984,
-          "bridge": {
-            "id": "universal",
-            "name": "Universal Protocol",
-            "url": "https://universal.xyz",
-            "description": "Asset-backed token platform with 1:1 backing and Coinbase Custody",
-            "logo": "https://storage.reserve.org/universal.svg",
-            "logoDark": null,
-            "risks": [
-              "Smart contract risk - Tokens are minted and burned using open-source smart contracts",
-              "Custodial risks - A custodian holds the underlying asset with Coinbase Custody",
-              "Liquidity risks - Redemptions rely on liquidity pools or merchant networks"
-            ],
-            "wrappedVersion": false
-          }
+          "address": "0xcbADA732173e39521CDBE8bf59a6Dc85A9fc7b8c",
+          "symbol": "cbADA",
+          "weight": 1.35,
+          "change": -0.04577754452008724,
+          "marketCap": 7871284
         }
       ],
-      "totalWeight": 10.99,
-      "change": -0.08961660229832234,
+      "totalWeight": 1.35,
+      "change": -0.04577754452008724,
       "hasNewlyAdded": false,
-      "marketCap": 61490780802
+      "marketCap": 7871284
     },
     {
-      "native": {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "logo": "https://assets.coingecko.com/coins/images/5/large/dogecoin.png",
-        "caip2": "dogecoin:mainnet",
-        "url": "https://coinmarketcap.com/currencies/dogecoin/",
-        "coingeckoId": "dogecoin"
-      },
+      "native": null,
       "tokens": [
         {
-          "address": "0x12E96C2BFEA6E835CF8Dd38a5834fa61Cf723736",
-          "symbol": "uDOGE",
+          "address": "0x311935Cd80B76769bF2ecC9D8Ab7635b2139cf82",
+          "symbol": "SOL",
+          "weight": 10.64,
+          "change": -0.03623439452984343,
+          "marketCap": 3409632
+        }
+      ],
+      "totalWeight": 10.64,
+      "change": -0.03623439452984343,
+      "hasNewlyAdded": false,
+      "marketCap": 3409632
+    },
+    {
+      "native": null,
+      "tokens": [
+        {
+          "address": "0xcbD06E5A2B0C65597161de254AA074E489dEb510",
+          "symbol": "cbDOGE",
           "weight": 1.99,
-          "change": -0.058870874841488556,
-          "marketCap": 280545,
-          "bridge": {
-            "id": "universal",
-            "name": "Universal Protocol",
-            "url": "https://universal.xyz",
-            "description": "Asset-backed token platform with 1:1 backing and Coinbase Custody",
-            "logo": "https://storage.reserve.org/universal.svg",
-            "logoDark": null,
-            "risks": [
-              "Smart contract risk - Tokens are minted and burned using open-source smart contracts",
-              "Custodial risks - A custodian holds the underlying asset with Coinbase Custody",
-              "Liquidity risks - Redemptions rely on liquidity pools or merchant networks"
-            ],
-            "wrappedVersion": false
-          }
+          "change": 0.012763887144714383,
+          "marketCap": 7365371
         }
       ],
       "totalWeight": 1.99,
-      "change": -0.058870874841488556,
+      "change": 0.012763887144714383,
       "hasNewlyAdded": false,
-      "marketCap": 12824521967
-    },
-    {
-      "native": {
-        "symbol": "ADA",
-        "name": "Cardano",
-        "logo": "https://assets.coingecko.com/coins/images/975/large/cardano.png",
-        "caip2": "cardano:mainnet",
-        "url": "https://coinmarketcap.com/currencies/cardano/",
-        "coingeckoId": "cardano"
-      },
-      "tokens": [
-        {
-          "address": "0xa3A34A0D9A08CCDDB6Ed422Ac0A28a06731335aA",
-          "symbol": "uADA",
-          "weight": 1.51,
-          "change": -0.08970898892853175,
-          "marketCap": 33.33,
-          "bridge": {
-            "id": "universal",
-            "name": "Universal Protocol",
-            "url": "https://universal.xyz",
-            "description": "Asset-backed token platform with 1:1 backing and Coinbase Custody",
-            "logo": "https://storage.reserve.org/universal.svg",
-            "logoDark": null,
-            "risks": [
-              "Smart contract risk - Tokens are minted and burned using open-source smart contracts",
-              "Custodial risks - A custodian holds the underlying asset with Coinbase Custody",
-              "Liquidity risks - Redemptions rely on liquidity pools or merchant networks"
-            ],
-            "wrappedVersion": false
-          }
-        }
-      ],
-      "totalWeight": 1.51,
-      "change": -0.08970898892853175,
-      "hasNewlyAdded": false,
-      "marketCap": 8545763921
-    },
-    {
-      "native": {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "logo": "https://assets.coingecko.com/coins/images/100/large/Stellar_symbol_black_RGB.png",
-        "caip2": "stellar:public",
-        "url": "https://coinmarketcap.com/currencies/stellar/",
-        "coingeckoId": "stellar"
-      },
-      "tokens": [
-        {
-          "address": "0x378c326A472915d38b2D8D41e1345987835FaB64",
-          "symbol": "uXLM",
-          "weight": 0.91,
-          "change": -0.08280393413549622,
-          "marketCap": 104774,
-          "bridge": {
-            "id": "universal",
-            "name": "Universal Protocol",
-            "url": "https://universal.xyz",
-            "description": "Asset-backed token platform with 1:1 backing and Coinbase Custody",
-            "logo": "https://storage.reserve.org/universal.svg",
-            "logoDark": null,
-            "risks": [
-              "Smart contract risk - Tokens are minted and burned using open-source smart contracts",
-              "Custodial risks - A custodian holds the underlying asset with Coinbase Custody",
-              "Liquidity risks - Redemptions rely on liquidity pools or merchant networks"
-            ],
-            "wrappedVersion": false
-          }
-        }
-      ],
-      "totalWeight": 0.91,
-      "change": -0.08280393413549622,
-      "hasNewlyAdded": false,
-      "marketCap": 6432879249
+      "marketCap": 7365371
     },
     {
       "native": {
@@ -281,9 +160,9 @@
         {
           "address": "0x15D0e0c55a3E7eE67152aD7E89acf164253Ff68d",
           "symbol": "HYPE",
-          "weight": 9.05,
-          "change": -0.09291434969358717,
-          "marketCap": 2269938,
+          "weight": 10.47,
+          "change": -0.008893748841404304,
+          "marketCap": 54458429,
           "bridge": {
             "id": "wormhole",
             "name": "Wormhole",
@@ -300,10 +179,10 @@
           }
         }
       ],
-      "totalWeight": 9.05,
-      "change": -0.09291434969358717,
+      "totalWeight": 10.47,
+      "change": -0.008893748841404304,
       "hasNewlyAdded": false,
-      "marketCap": 17748388083
+      "marketCap": 15324207218
     }
   ]
 }

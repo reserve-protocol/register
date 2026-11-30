@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/dtf/exposure?chainId=56&address=0x2f8a339b5889ffac4c5a956787cda593b3c36867&period=7d",
-    "capturedAt": "2026-10-14T14:40:52.297Z",
+    "capturedAt": "2026-11-30T20:09:33.523Z",
     "dtf": "0x2f8a339b5889ffac4c5a956787cda593b3c36867",
     "chainId": 56,
     "window": {
@@ -23,9 +23,9 @@
         {
           "address": "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c",
           "symbol": "BTCB",
-          "weight": 71.02,
-          "change": -0.008099675994580568,
-          "marketCap": 5359480515,
+          "weight": 71.42,
+          "change": -0.050156981158171556,
+          "marketCap": 3807119321,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -42,10 +42,10 @@
           }
         }
       ],
-      "totalWeight": 71.02,
-      "change": -0.008099675994580568,
+      "totalWeight": 71.42,
+      "change": -0.050156981158171556,
       "hasNewlyAdded": false,
-      "marketCap": 1653173019767
+      "marketCap": 1169722204007
     },
     {
       "native": {
@@ -60,9 +60,9 @@
         {
           "address": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8",
           "symbol": "ETH",
-          "weight": 12.81,
-          "change": -0.04139279345542642,
-          "marketCap": 1510300332,
+          "weight": 12.15,
+          "change": -0.06260656167499953,
+          "marketCap": 1000726081,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -79,10 +79,10 @@
           }
         }
       ],
-      "totalWeight": 12.81,
-      "change": -0.04139279345542642,
+      "totalWeight": 12.15,
+      "change": -0.06260656167499953,
       "hasNewlyAdded": false,
-      "marketCap": 298383133988
+      "marketCap": 198890435163
     },
     {
       "native": {
@@ -97,9 +97,9 @@
         {
           "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
           "symbol": "WBNB",
-          "weight": 4.21,
-          "change": -0.036916730436649045,
-          "marketCap": 1149905833,
+          "weight": 4.4,
+          "change": -0.0203507003412921,
+          "marketCap": 855721932,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -115,10 +115,10 @@
           }
         }
       ],
-      "totalWeight": 4.21,
-      "change": -0.036916730436649045,
+      "totalWeight": 4.4,
+      "change": -0.0203507003412921,
       "hasNewlyAdded": false,
-      "marketCap": 97895356591
+      "marketCap": 71819616936
     },
     {
       "native": {
@@ -133,9 +133,9 @@
         {
           "address": "0x1D2F0da169ceB9fC7B3144628dB156f3F6c60dBE",
           "symbol": "XRP",
-          "weight": 3.64,
-          "change": -0.053867570352733,
-          "marketCap": 444098286,
+          "weight": 3.57,
+          "change": -0.027865012140640293,
+          "marketCap": 305225757,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -152,10 +152,10 @@
           }
         }
       ],
-      "totalWeight": 3.64,
-      "change": -0.053867570352733,
+      "totalWeight": 3.57,
+      "change": -0.027865012140640293,
       "hasNewlyAdded": false,
-      "marketCap": 84901397424
+      "marketCap": 58825076826
     },
     {
       "native": {
@@ -170,9 +170,9 @@
         {
           "address": "0x570A5D26f7765Ecb712C0924E4De545B89fD43dF",
           "symbol": "SOL",
-          "weight": 2.64,
-          "change": -0.09299268895103234,
-          "marketCap": 117337771,
+          "weight": 2.54,
+          "change": -0.037714264565918795,
+          "marketCap": 78360009,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -189,10 +189,10 @@
           }
         }
       ],
-      "totalWeight": 2.64,
-      "change": -0.09299268895103234,
+      "totalWeight": 2.54,
+      "change": -0.037714264565918795,
       "hasNewlyAdded": false,
-      "marketCap": 61801253224
+      "marketCap": 41695694683
     },
     {
       "native": {
@@ -207,9 +207,9 @@
         {
           "address": "0xCE7de646e7208a4Ef112cb6ed5038FA6cC6b12e3",
           "symbol": "TRX",
-          "weight": 1.37,
-          "change": -0.0022807102613759678,
-          "marketCap": 98426012,
+          "weight": 1.7,
+          "change": -0.04901976000692376,
+          "marketCap": 87356978,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -226,10 +226,10 @@
           }
         }
       ],
-      "totalWeight": 1.37,
-      "change": -0.0022807102613759678,
+      "totalWeight": 1.7,
+      "change": -0.04901976000692376,
       "hasNewlyAdded": false,
-      "marketCap": 31660456382
+      "marketCap": 28090244327
     },
     {
       "native": {
@@ -244,9 +244,9 @@
         {
           "address": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
           "symbol": "DOGE",
-          "weight": 0.56,
-          "change": -0.06461232449902748,
-          "marketCap": 215510622,
+          "weight": 0.61,
+          "change": 0.01133407250120209,
+          "marketCap": 146750282,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -263,10 +263,10 @@
           }
         }
       ],
-      "totalWeight": 0.56,
-      "change": -0.06461232449902748,
+      "totalWeight": 0.61,
+      "change": 0.01133407250120209,
       "hasNewlyAdded": false,
-      "marketCap": 12877398238
+      "marketCap": 9069707306
     },
     {
       "native": {
@@ -281,9 +281,9 @@
         {
           "address": "0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47",
           "symbol": "ADA",
-          "weight": 0.36,
-          "change": -0.09467424983012639,
-          "marketCap": 106241795,
+          "weight": 0.32,
+          "change": -0.04633548198127167,
+          "marketCap": 65143248,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -300,10 +300,10 @@
           }
         }
       ],
-      "totalWeight": 0.36,
-      "change": -0.09467424983012639,
+      "totalWeight": 0.32,
+      "change": -0.04633548198127167,
       "hasNewlyAdded": false,
-      "marketCap": 8584545268
+      "marketCap": 5381828243
     },
     {
       "native": {
@@ -318,9 +318,9 @@
         {
           "address": "0xAeD86A53A8f3DbBa4FB6aE7A5f65f337c606bf28",
           "symbol": "HYPE",
-          "weight": 0.87,
-          "change": -0.09254946270047666,
-          "marketCap": 311407,
+          "weight": 1,
+          "change": -0.0028308917888643726,
+          "marketCap": 177590,
           "bridge": {
             "id": "celer",
             "name": "Celer cBridge",
@@ -337,10 +337,10 @@
           }
         }
       ],
-      "totalWeight": 0.87,
-      "change": -0.09254946270047666,
+      "totalWeight": 1,
+      "change": -0.0028308917888643726,
       "hasNewlyAdded": false,
-      "marketCap": 17866667546
+      "marketCap": 15326661274
     },
     {
       "native": {
@@ -356,9 +356,9 @@
         {
           "address": "0xF8A0BF9cF54Bb92F17374d9e9A321E6a111a51bD",
           "symbol": "LINK",
-          "weight": 0.4,
-          "change": -0.058413644851673524,
-          "marketCap": 9874481780,
+          "weight": 0.42,
+          "change": 0.0012321381901173965,
+          "marketCap": 7020301038,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -375,10 +375,10 @@
           }
         }
       ],
-      "totalWeight": 0.4,
-      "change": -0.058413644851673524,
+      "totalWeight": 0.42,
+      "change": 0.0012321381901173965,
       "hasNewlyAdded": false,
-      "marketCap": 9569425152
+      "marketCap": 6909777530
     },
     {
       "native": {
@@ -393,9 +393,9 @@
         {
           "address": "0x43C934A845205F0b514417d757d7235B8f53f1B9",
           "symbol": "XLM",
-          "weight": 0.28,
-          "change": -0.0814891140810579,
-          "marketCap": 7945434,
+          "weight": 0.26,
+          "change": -0.0767544683921202,
+          "marketCap": 6472106,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -412,10 +412,10 @@
           }
         }
       ],
-      "totalWeight": 0.28,
-      "change": -0.0814891140810579,
+      "totalWeight": 0.26,
+      "change": -0.0767544683921202,
       "hasNewlyAdded": false,
-      "marketCap": 6461393313
+      "marketCap": 4304808160
     },
     {
       "native": {
@@ -430,9 +430,9 @@
         {
           "address": "0x8fF795a6F4D97E7887C79beA79aba5cc76444aDf",
           "symbol": "BCH",
-          "weight": 0.23,
-          "change": -0.09519495178993716,
-          "marketCap": 26437273,
+          "weight": 0.25,
+          "change": 0.03043691493232156,
+          "marketCap": 20304887,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -449,10 +449,10 @@
           }
         }
       ],
-      "totalWeight": 0.23,
-      "change": -0.09519495178993716,
+      "totalWeight": 0.25,
+      "change": 0.03043691493232156,
       "hasNewlyAdded": false,
-      "marketCap": 5447277411
+      "marketCap": 4181058324
     },
     {
       "native": {
@@ -467,9 +467,9 @@
         {
           "address": "0xBf5140A22578168FD562DCcF235E5D43A02ce9B1",
           "symbol": "UNI",
-          "weight": 0.2,
-          "change": -0.08146708302547881,
-          "marketCap": 4708944170,
+          "weight": 0.18,
+          "change": -0.05585974842320874,
+          "marketCap": 31422083,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -486,10 +486,10 @@
           }
         }
       ],
-      "totalWeight": 0.2,
-      "change": -0.08146708302547881,
+      "totalWeight": 0.18,
+      "change": -0.05585974842320874,
       "hasNewlyAdded": false,
-      "marketCap": 4509690985
+      "marketCap": 2812981854
     },
     {
       "native": {
@@ -504,9 +504,9 @@
         {
           "address": "0x1CE0c2827e2eF14D5C4f29a091d735A204794041",
           "symbol": "AVAX",
-          "weight": 0.19,
-          "change": -0.11569604299768069,
-          "marketCap": 20465673,
+          "weight": 0.17,
+          "change": -0.06765639289717867,
+          "marketCap": 12741535,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -523,84 +523,10 @@
           }
         }
       ],
-      "totalWeight": 0.19,
-      "change": -0.11569604299768069,
+      "totalWeight": 0.17,
+      "change": -0.06765639289717867,
       "hasNewlyAdded": false,
-      "marketCap": 4379084310
-    },
-    {
-      "native": {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "logo": "https://assets.coingecko.com/coins/images/3688/large/hbar.png",
-        "caip2": "hedera:mainnet",
-        "url": "https://coinmarketcap.com/currencies/hedera/",
-        "coingeckoId": "hedera-hashgraph"
-      },
-      "tokens": [
-        {
-          "address": "0x0422f966Bf8E978075a97D47eF4c7EFd3563Fa51",
-          "symbol": "HBAR",
-          "weight": 0.16,
-          "change": -0.0913952838432242,
-          "marketCap": 3430184,
-          "bridge": {
-            "id": "bsc_bridge",
-            "name": "BSC Bridge",
-            "url": "https://www.bnbchain.org/en/bridge",
-            "description": "Binance Smart Chain official bridge for cross-chain asset transfers",
-            "logo": "https://assets.coingecko.com/coins/images/825/large/bnb-icon2_2x.png",
-            "logoDark": null,
-            "risks": [
-              "Centralization risk - Bridge operated by Binance",
-              "Smart contract risk - Bridge contracts could have vulnerabilities",
-              "Liquidity risk - Depends on BSC ecosystem liquidity"
-            ],
-            "wrappedVersion": false
-          }
-        }
-      ],
-      "totalWeight": 0.16,
-      "change": -0.0913952838432242,
-      "hasNewlyAdded": false,
-      "marketCap": 3714440373
-    },
-    {
-      "native": {
-        "symbol": "LTC",
-        "name": "Litecoin",
-        "logo": "https://assets.coingecko.com/coins/images/2/large/litecoin.png",
-        "caip2": "litecoin:mainnet",
-        "url": "https://coinmarketcap.com/currencies/litecoin/",
-        "coingeckoId": "litecoin"
-      },
-      "tokens": [
-        {
-          "address": "0x4338665CBB7B2485A8855A139b75D5e34AB0DB94",
-          "symbol": "LTC",
-          "weight": 0.19,
-          "change": -0.10329171755094334,
-          "marketCap": 45527689,
-          "bridge": {
-            "id": "bsc_bridge",
-            "name": "BSC Bridge",
-            "url": "https://www.bnbchain.org/en/bridge",
-            "description": "Binance Smart Chain official bridge for cross-chain asset transfers",
-            "logo": "https://assets.coingecko.com/coins/images/825/large/bnb-icon2_2x.png",
-            "logoDark": null,
-            "risks": [
-              "Centralization risk - Bridge operated by Binance",
-              "Smart contract risk - Bridge contracts could have vulnerabilities",
-              "Liquidity risk - Depends on BSC ecosystem liquidity"
-            ],
-            "wrappedVersion": false
-          }
-        }
-      ],
-      "totalWeight": 0.19,
-      "change": -0.10329171755094334,
-      "hasNewlyAdded": false,
-      "marketCap": 4606741844
+      "marketCap": 2857687185
     },
     {
       "native": {
@@ -615,9 +541,9 @@
         {
           "address": "0x1Ba42e5193dfA8B03D15dd1B86a3113bbBEF8Eeb",
           "symbol": "ZEC",
-          "weight": 0.87,
-          "change": -0.08419704002543305,
-          "marketCap": 267883982,
+          "weight": 0.8,
+          "change": -0.04924011147610145,
+          "marketCap": 164913333,
           "bridge": {
             "id": "bsc_bridge",
             "name": "BSC Bridge",
@@ -634,10 +560,47 @@
           }
         }
       ],
-      "totalWeight": 0.87,
-      "change": -0.08419704002543305,
+      "totalWeight": 0.8,
+      "change": -0.04924011147610145,
       "hasNewlyAdded": false,
-      "marketCap": 20312199706
+      "marketCap": 13106175326
+    },
+    {
+      "native": {
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "logo": "https://assets.coingecko.com/coins/images/2/large/litecoin.png",
+        "caip2": "litecoin:mainnet",
+        "url": "https://coinmarketcap.com/currencies/litecoin/",
+        "coingeckoId": "litecoin"
+      },
+      "tokens": [
+        {
+          "address": "0x4338665CBB7B2485A8855A139b75D5e34AB0DB94",
+          "symbol": "LTC",
+          "weight": 0.21,
+          "change": 0.022373246269194295,
+          "marketCap": 32501079,
+          "bridge": {
+            "id": "bsc_bridge",
+            "name": "BSC Bridge",
+            "url": "https://www.bnbchain.org/en/bridge",
+            "description": "Binance Smart Chain official bridge for cross-chain asset transfers",
+            "logo": "https://assets.coingecko.com/coins/images/825/large/bnb-icon2_2x.png",
+            "logoDark": null,
+            "risks": [
+              "Centralization risk - Bridge operated by Binance",
+              "Smart contract risk - Bridge contracts could have vulnerabilities",
+              "Liquidity risk - Depends on BSC ecosystem liquidity"
+            ],
+            "wrappedVersion": false
+          }
+        }
+      ],
+      "totalWeight": 0.21,
+      "change": 0.022373246269194295,
+      "hasNewlyAdded": false,
+      "marketCap": 3336406876
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://ethereum-rpc.publicnode.com",
-    "capturedAt": "2026-10-14T14:41:02.689Z",
+    "capturedAt": "2026-11-30T20:09:46.022Z",
     "dtf": "0x323c03c48660fe31186fa82c289b0766d331ce21",
     "chainId": 1
   },
@@ -20,19 +20,19 @@
         "0xdbdb4d16eda451d0503b854cf79d55697f90c8df"
       ],
       "amounts": [
-        "0x224edb587a6c898692",
-        "0x9fbb34a9c2b4e60f694",
-        "0x3cd625b3f68c39b1491a",
-        "0x54a2a62476ca0cd29de",
-        "0x21b0593f7dca8310d2",
-        "0x133e4f4d1e233ea7ec9d",
-        "0x11e3550bdda504f86ce11",
-        "0xc549b32b46ff5b337fd",
-        "0x3d967a89bc9ecf2dfe",
-        "0x3ab923ce0d2e391dd8"
+        "0x1d24c673d1ee985f78",
+        "0x87afdc6ae3f4f809fa6",
+        "0x33adc62cbb4b8d07072e",
+        "0x47e52c3dc934f468947",
+        "0x1c9e209142efd3ccfe",
+        "0x1058c0ddb868cbf95206",
+        "0xf32019be20386efbe380",
+        "0xa797165d25ad376078b",
+        "0x34512766339c88012b",
+        "0x31e23456248c7264a3"
       ]
     },
-    "totalSupply": "0x4edacfaa48d2a2793c38",
+    "totalSupply": "0x430cb9db1b19d783ff25",
     "decimals": 18,
     "version": "4.0.0",
     "basketTokens": [
@@ -95,6 +95,22 @@
         "name": "Alchemix",
         "symbol": "ALCX",
         "decimals": 18
+      }
+    ],
+    "legacyVaults": [
+      {
+        "address": "0x2aea77c4757d897aae2710b8a60280777f504e8c",
+        "name": "Vote Lock vlSQUILL-OPEN",
+        "symbol": "vlSQUILL-OPEN",
+        "decimals": 18,
+        "owner": "0x0000000000000000000000000000000000000000",
+        "unstakingDelay": "0x0",
+        "asset": {
+          "address": "0x7ebab7190d3d574ce82d29f2fa1422f18e29969c",
+          "name": "Squill",
+          "symbol": "SQUILL",
+          "decimals": 18
+        }
       }
     ]
   }

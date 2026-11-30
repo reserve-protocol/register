@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-mainnet/prod/gn",
-    "capturedAt": "2026-10-14T14:41:04.043Z",
+    "capturedAt": "2026-11-30T20:09:48.685Z",
     "dtf": "0x323c03c48660fe31186fa82c289b0766d331ce21",
     "chainId": 1,
     "query": "getGovernanceStats"
@@ -10,7 +10,7 @@
     "governances": [
       {
         "id": "0x020d7c4a87485709d91e78aeeb2b2177ebfbaf41",
-        "proposalCount": "7",
+        "proposalCount": "9",
         "proposals": [
           {
             "id": "108018124472755119534442365132850479893226729531943823465863389542258308961864",
@@ -32,16 +32,35 @@
             }
           },
           {
+            "id": "108474964712126324362234922291989193626172447740172910165928590571685496528878",
+            "description": "Reserve Optimistic Governor upgrade #1",
+            "creationTime": "1793743031",
+            "state": "EXECUTED",
+            "forWeightedVotes": "336940306499764794780469",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1794351851",
+            "executionTime": "1794351875",
+            "quorumVotes": "198241271053262199362962",
+            "voteStart": "1793915831",
+            "voteEnd": "1794175031",
+            "executionBlock": "26387681",
+            "creationBlock": "26337110",
+            "proposer": {
+              "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
+            }
+          },
+          {
             "id": "114507617790253507636989273168008375710739056351903668533000807203545982835844",
             "description": "# Extend auction window and add rebalance operator for OPEN\n [OPEN Governance Parameters Update - Q2 2026](https://forum.reserve.org/t/open-governance-parameters-update-q2-2026/1528)\n Following the Q2 parameter discussion, this proposal delivers two operational improvements:\n\n 1. Increase auction duration from 30 to 40 minutes — wider bidding windows improve price discovery and reduce slippage during rebalance auctions, benefitting all OPEN holders.\n 2. Add a rebalance operator — extends rebalance execution coverage with a second executor alongside the existing operator, reducing single-point-of-failure risk. The operator contract is immutable and owner-gated.\n\n No change to index methodology, mandate, or fee schedule.",
             "creationTime": "1791912491",
-            "state": "PENDING",
+            "state": "ACTIVE",
             "forWeightedVotes": "0",
             "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "0",
+            "againstWeightedVotes": "466632672447854662477701",
             "executionETA": null,
             "executionTime": null,
-            "quorumVotes": "149664390826416544007960",
+            "quorumVotes": "132160847368841466241975",
             "voteStart": "1792085291",
             "voteEnd": "1792344491",
             "executionBlock": null,
@@ -65,6 +84,25 @@
             "voteEnd": "1754767535",
             "executionBlock": "23142013",
             "creationBlock": "23069775",
+            "proposer": {
+              "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
+            }
+          },
+          {
+            "id": "33635525644240552533208378196379930801195167209350820528561040226302723534411",
+            "description": "# DTF Settings → DTF proposal threshold 4% (up from 1%), quorum 15% (up from 10%). \n [https://forum.reserve.org/t/rfc-raise-open-s-proposal-threshold-and-quorum/1668/2](https://forum.reserve.org/t/rfc-raise-open-s-proposal-threshold-and-quorum/1668/2) \n DTF Settings → Raise proposal threshold from 1% to 4% and quorum from 10% to 15%. Governs fees, distributions, auctions, roles, and technical configuration.",
+            "creationTime": "1792873451",
+            "state": "EXECUTED",
+            "forWeightedVotes": "576252349760480081650214",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1793553299",
+            "executionTime": "1793742335",
+            "quorumVotes": "132160847368841466241975",
+            "voteStart": "1793046251",
+            "voteEnd": "1793305451",
+            "executionBlock": "26337052",
+            "creationBlock": "26264881",
             "proposer": {
               "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
             }
@@ -95,7 +133,7 @@
             "state": "ACTIVE",
             "forWeightedVotes": "0",
             "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "507199165943938982992550",
+            "againstWeightedVotes": "688840731760402608294427",
             "executionETA": null,
             "executionTime": null,
             "quorumVotes": "148792743146767868437844",
@@ -148,147 +186,18 @@
         ]
       },
       {
-        "id": "0x34a5fac531a7576d22df18d6cac89478f5688d90",
-        "proposalCount": "7",
-        "proposals": [
-          {
-            "id": "102380104465757607779355122336829913377375941933675137263679009382933794255161",
-            "description": "# OPEN Non-Basket voting delay, voting period, execution delay update \n [https://forum.reserve.org/t/open-governance-parameters-update-q2-2026/1528](https://forum.reserve.org/t/open-governance-parameters-update-q2-2026/1528) \n Changing non-basket voting delay, voting period and execution delay. See details in RFC.",
-            "creationTime": "1778523419",
-            "state": "EXECUTED",
-            "forWeightedVotes": "392363647634676498897624",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "0",
-            "executionETA": "1779204683",
-            "executionTime": "1779236519",
-            "quorumVotes": "112613728105839017765107",
-            "voteStart": "1778696219",
-            "voteEnd": "1778955419",
-            "executionBlock": "25132827",
-            "creationBlock": "25073598",
-            "proposer": {
-              "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
-            }
-          },
-          {
-            "id": "15748852789219193762478408309890491086381123198933212253787613310879980393719",
-            "description": "# Approve $OPEN, eUSD, RSR for VIDA0 Rewards \n []() \n $OPEN needs to be approved as a reward token for VIDA0 so it can be claimed by SQUILL voters. eUSD and RSR are proposed to be used in future rewards. SQUILL program.\n\n",
-            "creationTime": "1745870867",
-            "state": "EXECUTED",
-            "forWeightedVotes": "322590107420176520000000",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "0",
-            "executionETA": "1745949323",
-            "executionTime": "1745951579",
-            "quorumVotes": "38441642113975147165448",
-            "voteStart": "1745878067",
-            "voteEnd": "1745888867",
-            "executionBlock": "22376525",
-            "creationBlock": "22369842",
-            "proposer": {
-              "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
-            }
-          },
-          {
-            "id": "24772461670023241142033256853129160570492938116134050825294045193599788460182",
-            "description": "# Make vote long again\n\nWhile some people complain the governanc is a slow process, 7h from proposal to execution is a bit too fast\n\nAs such this proposal will set the voting delay, voting period and execution delay to last 1 day each.\n\nSee https://github.com/Rozengarden/OPEN_DAO/blob/ab2d5c7ed79ce8104c011a06c6473511bc2b1d8e/scripts/proposals.py for implementation",
-            "creationTime": "1746217775",
-            "state": "ACTIVE",
-            "forWeightedVotes": "0",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "23516990164282276632715",
-            "executionETA": null,
-            "executionTime": null,
-            "quorumVotes": "39618054913037988690385",
-            "voteStart": "1746224975",
-            "voteEnd": "1746235775",
-            "executionBlock": null,
-            "creationBlock": "22398502",
-            "proposer": {
-              "address": "0x02feb744ca516fd6e41d940ae2d0f7cb6fcb1ac3"
-            }
-          },
-          {
-            "id": "26436857730956334062589037166126567845454062707908893165812112571719833847097",
-            "description": "# Approve $OPEN, eUSD, RSR for vIDAO rewards \n []() \n $OPEN needs to be approved as a reward token to the VIDAO so it can be claimed by SQUILL vote-lockers. eUSD and RSR are proposed as rewards tokens for future campaigns.",
-            "creationTime": "1745625695",
-            "state": "PENDING",
-            "forWeightedVotes": "0",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "0",
-            "executionETA": null,
-            "executionTime": null,
-            "quorumVotes": "32376138726056944765448",
-            "voteStart": "1745632895",
-            "voteEnd": "1745643695",
-            "executionBlock": null,
-            "creationBlock": "22349488",
-            "proposer": {
-              "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
-            }
-          },
-          {
-            "id": "35624031272988913685515733627879373544904287946923251646686832018184824623986",
-            "description": "# Adjust the vlDAO delays and threshold\n\n> target: [DAO Governance](https://etherscan.io/address/0x34a5fac531a7576d22df18d6cac89478f5688d90)\n\nCurrently the vlDAO can expediate a vote in 7h. Which is both a risk of governance attack and a problem to coordinate voters (see the [first ever proposal on this DAO who collected 0 votes](https://app.reserve.org/ethereum/index-dtf/0x323c03c48660fe31186fa82c289b0766d331ce21/governance/proposal/26436857730956334062589037166126567845454062707908893165812112571719833847097) )\n\nAs such this proposal will set the voting delay to two day, the voting period to three day and the execution delay to last two day for the vlDAO.\nMoreover to lower the risk of proposal spam this proposal will set the threshold to create a proposal to 1% (With the current number of stacked token this represent ~4k vlSQUILL or a bit less than 1500$) \n\n## TL;DR:\n\n**vlDAO:**\n| Parameter          | Before  | After  |\n| ------------------ | ------- | ------ |\n| voting delay       | 2 hours | 2 days |\n| voting period      | 3 hours | 3 days |\n| execution delay    | 2 hours | 2 days |\n| proposal threshold | 0.01%   | 1%     |\n\nSee https://github.com/Rozengarden/OPEN_DAO/blob/main/scripts/proposals.py for implementation",
-            "creationTime": "1746564767",
-            "state": "EXECUTED",
-            "forWeightedVotes": "215098256671310470253822",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "0",
-            "executionETA": "1746606527",
-            "executionTime": "1746633791",
-            "quorumVotes": "44761142921917938123208",
-            "voteStart": "1746571967",
-            "voteEnd": "1746582767",
-            "executionBlock": "22432802",
-            "creationBlock": "22427166",
-            "proposer": {
-              "address": "0x02feb744ca516fd6e41d940ae2d0f7cb6fcb1ac3"
-            }
-          },
-          {
-            "id": "81842708688966764611439493126840873081304332512921447970828360995279261870943",
-            "description": "# Open relationship Commitment can be scary, for this Reason I propose to lower the unstaking delay to 1 second",
-            "creationTime": "1746042791",
-            "state": "ACTIVE",
-            "forWeightedVotes": "0",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "236702362202662879632715",
-            "executionETA": null,
-            "executionTime": null,
-            "quorumVotes": "39246633475478854528720",
-            "voteStart": "1746049991",
-            "voteEnd": "1746060791",
-            "executionBlock": null,
-            "creationBlock": "22384065",
-            "proposer": {
-              "address": "0x02feb744ca516fd6e41d940ae2d0f7cb6fcb1ac3"
-            }
-          },
-          {
-            "id": "94774037207912622580799535222324172410079056051158673227647396215574687414501",
-            "description": "# OPEN vlDAO voting period and execution delay update \n [https://forum.reserve.org/t/open-governance-parameters-update-q2-2026/1528](https://forum.reserve.org/t/open-governance-parameters-update-q2-2026/1528) \n Changing basket voting period and execution delay. See details in RFC",
-            "creationTime": "1778523587",
-            "state": "EXECUTED",
-            "forWeightedVotes": "392363647634676498897624",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "0",
-            "executionETA": "1779204695",
-            "executionTime": "1779236495",
-            "quorumVotes": "112613728105839017765107",
-            "voteStart": "1778696387",
-            "voteEnd": "1778955587",
-            "executionBlock": "25132825",
-            "creationBlock": "25073612",
-            "proposer": {
-              "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
-            }
-          }
-        ]
+        "id": "0x0f3986de2ca935f58a0ee1efb4075888bbf2ec44",
+        "proposalCount": "0",
+        "proposals": []
+      },
+      {
+        "id": "0x8997c2469deedade760f84e9328baa2adede426c",
+        "proposalCount": "0",
+        "proposals": []
       },
       {
         "id": "0xedebefe7179c5fc74853ad30147beecc20860579",
-        "proposalCount": "7",
+        "proposalCount": "8",
         "proposals": [
           {
             "id": "34122924272494016731058133705213408319660077627438526260619109247062109540403",
@@ -367,6 +276,25 @@
             }
           },
           {
+            "id": "73850361775436775522768974793800235459933986799851170701069185848046802181301",
+            "description": "# Basket Settings → DTF Basket proposal threshold 4% (up from 1%), quorum 15% (up from 10%). \n [https://forum.reserve.org/t/rfc-raise-open-s-proposal-threshold-and-quorum/1668/2](https://forum.reserve.org/t/rfc-raise-open-s-proposal-threshold-and-quorum/1668/2) \n Basket Settings → Raise proposal threshold from 1% to 4% and quorum from 10% to 15%. Governs assets, weights, and rebalancing.",
+            "creationTime": "1792873631",
+            "state": "EXECUTED",
+            "forWeightedVotes": "576252349760480081650214",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1793741795",
+            "executionTime": "1793742347",
+            "quorumVotes": "132160847368841466241975",
+            "voteStart": "1793046431",
+            "voteEnd": "1793478431",
+            "executionBlock": "26337053",
+            "creationBlock": "26264896",
+            "proposer": {
+              "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
+            }
+          },
+          {
             "id": "91759882675975319050407368179136735380489756061091806916271331462856333367339",
             "description": "# OPEN Q3 Rebalance - 3rd try \n [https://forum.reserve.org/t/rfc-open-stablecoin-index-regenesis-q3-2025/1158](https://forum.reserve.org/t/rfc-open-stablecoin-index-regenesis-q3-2025/1158) \n ",
             "creationTime": "1753393847",
@@ -427,61 +355,61 @@
       }
     ],
     "stakingToken": {
-      "id": "0x2aea77c4757d897aae2710b8a60280777f504e8c",
-      "totalDelegates": "241",
+      "id": "0x60e71dd36fa5bf92bcd9320e85cf0040ffe437bc",
+      "totalDelegates": "24",
       "token": {
-        "totalSupply": "1321608473688414662419752"
+        "totalSupply": "756778410205017182886252"
       },
       "delegates": [
         {
           "address": "0xccbf601eb2f5aa2d5d68b069610da6f1627d485d",
-          "delegatedVotes": "159977.01459122991358703",
-          "numberVotes": 11
+          "delegatedVotes": "139934.775207722998939325",
+          "numberVotes": 0
         },
         {
           "address": "0xb7d411007208143b9fec4f0790f56a3de984e66b",
-          "delegatedVotes": "112547",
-          "numberVotes": 1
-        },
-        {
-          "address": "0x73eb240a06f0e0747c698a219462059be6aaccc8",
-          "delegatedVotes": "107210.833598215481278072",
-          "numberVotes": 7
-        },
-        {
-          "address": "0xec092c15e8d5a48a77cde36827f8e228ce39471a",
-          "delegatedVotes": "93153.680264353647282715",
-          "numberVotes": 6
+          "delegatedVotes": "112509.308107900991684309",
+          "numberVotes": 0
         },
         {
           "address": "0x759a159d78342340ebacffb027c05910c093f430",
-          "delegatedVotes": "86393.828909184803968949",
-          "numberVotes": 4
+          "delegatedVotes": "84523.122367947393549347",
+          "numberVotes": 0
+        },
+        {
+          "address": "0x9d5df30f475cea915b1ed4c0cca59255c897b61b",
+          "delegatedVotes": "79589.388094914459336689",
+          "numberVotes": 0
         },
         {
           "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650",
-          "delegatedVotes": "65961.9605002116",
-          "numberVotes": 8
-        },
-        {
-          "address": "0xb19d6b66b18fae0fca1023138b229e5f970b5180",
-          "delegatedVotes": "63000",
-          "numberVotes": 11
+          "delegatedVotes": "65606.982641380299828328",
+          "numberVotes": 0
         },
         {
           "address": "0x9c768177521c9a832b0f8567265ef02e89d0282e",
-          "delegatedVotes": "60467.787309696818",
-          "numberVotes": 2
-        },
-        {
-          "address": "0xfe11a5009f2121622271e7dd0fd470264e076af6",
-          "delegatedVotes": "53612.606181379603405963",
+          "delegatedVotes": "60005.277515790130845049",
           "numberVotes": 0
         },
         {
           "address": "0x16c7e68ca75eb0b7ca65eadd4d067af7d7654e11",
-          "delegatedVotes": "51565.102401279187640198",
-          "numberVotes": 4
+          "delegatedVotes": "51548.528236185618631396",
+          "numberVotes": 0
+        },
+        {
+          "address": "0xdcb7943f8454a5742b2b881b6ecfc8c7d198f631",
+          "delegatedVotes": "43042.626650767819151596",
+          "numberVotes": 0
+        },
+        {
+          "address": "0x1a9152528aefbcd9e5df4e0770f4f510e7056913",
+          "delegatedVotes": "30244.863935154860829481",
+          "numberVotes": 0
+        },
+        {
+          "address": "0x84afb4b60844f8759154d6ff7b0580daa2d4e37d",
+          "delegatedVotes": "20374.451129148634603864",
+          "numberVotes": 0
         }
       ]
     }

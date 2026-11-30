@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-base/prod/gn",
-    "capturedAt": "2026-10-14T14:41:10.246Z",
+    "capturedAt": "2026-11-30T20:09:54.919Z",
     "dtf": "0x47686106181b3cefe4eaf94c4c10b48ac750370b",
     "chainId": 8453,
     "query": "GetIndexDTF"
@@ -9,10 +9,11 @@
   "data": {
     "dtf": {
       "id": "0x47686106181b3cefe4eaf94c4c10b48ac750370b",
+      "version": "4.0.0",
       "proxyAdmin": "0x7c1faffc7f3a52aa9dbd265e5709202eea3a8a48",
       "timestamp": "1739494629",
       "deployer": "0x50b7a52556e0746f190663fc58a8133427fb6be2",
-      "ownerAddress": "0xc290b859f4f6f0644600dd18d53822bcf95d2602",
+      "ownerAddress": "0x0000000000000000000000000000000000000000",
       "admins": [],
       "mintingFee": "3000000000000000",
       "tvlFee": "318694058",
@@ -20,89 +21,46 @@
       "mandate": "Curated index of the largest AI agents created on Virtuals Protocol, rebalanced frequently to capture the upside from newly launched agents in the ecosystem.",
       "auctionDelay": "172800",
       "auctionLength": "1800",
+      "maxAuctionLength": null,
+      "tradeAllowlistEnabled": null,
+      "tradeTokenAllowlist": [],
       "auctionApprovers": [],
       "auctionLaunchers": [],
       "brandManagers": [
         "0x50b7a52556e0746f190663fc58a8133427fb6be2",
         "0x6f1d6b86d4ad705385e751e6e88b0fdfdbadf298"
       ],
-      "totalRevenue": "12401018656686797622258",
-      "protocolRevenue": "6200509328343398815404",
-      "governanceRevenue": "3100254664171699403437",
-      "externalRevenue": "3100254664171699403417",
+      "totalRevenue": "12505886888961262227488",
+      "protocolRevenue": "6235465405768220350453",
+      "governanceRevenue": "3135210741596520938528",
+      "externalRevenue": "3135210741596520938507",
+      "selfRevenue": "0",
       "feeRecipients": "0x3305c5bd8da08bd6982dd40be3eecc7b2433e5c3:500000000000000000,0x50b7a52556e0746f190663fc58a8133427fb6be2:100000000000000000,0x93db2e90f8b2b073010b425f9350202330bd923e:400000000000000000",
+      "immutableFeeRecipients": null,
+      "folioFeeForSelf": null,
       "bidsEnabled": null,
       "trustedFillerRegistry": "0x72db5f49d0599c314e2f2fedf6fe33e1ba6c7a18",
       "trustedFillerEnabled": true,
       "weightControl": true,
       "priceControl": 1,
-      "ownerGovernance": {
-        "id": "0xa8ce43762de703d285b019fac8829148e3013442",
-        "name": "Reserve Folio Governor",
-        "version": "1",
-        "votingDelay": "172800",
-        "votingPeriod": "259200",
-        "proposalThreshold": "10000000000000000",
-        "proposalThresholdExact": true,
-        "lateQuorumVoteExtension": null,
-        "quorumVotes": "664369411331952627386",
-        "quorumNumerator": "10",
-        "quorumDenominator": "100",
-        "isOptimistic": false,
-        "optimisticVetoDelay": null,
-        "optimisticVetoPeriod": null,
-        "optimisticVetoThreshold": null,
-        "optimisticProposalThrottleCapacity": null,
-        "optimisticSelectorRegistry": null,
-        "optimisticProposers": [],
-        "timelock": {
-          "id": "0xc290b859f4f6f0644600dd18d53822bcf95d2602",
-          "guardians": [
-            "0xa8ce43762de703d285b019fac8829148e3013442",
-            "0x50b7a52556e0746f190663fc58a8133427fb6be2",
-            "0x6f1d6b86d4ad705385e751e6e88b0fdfdbadf298"
-          ],
-          "optimisticProposers": [],
-          "executionDelay": "172800",
-          "type": "OWNER"
-        }
-      },
+      "ownerGovernance": null,
       "legacyAdmins": [
         "0xe926577a152ffd5f5036f88bf7e8e8d3652b558c",
         "0x4720dbcaeef5834aef590781f93d70fd1e3acadb",
         "0xa8ce43762de703d285b019fac8829148e3013442"
       ],
-      "tradingGovernance": {
-        "id": "0xc570368439b4e26e30e6fb8a51122b1d33c3b3ba",
-        "name": "Reserve Folio Governor",
-        "version": "1",
-        "votingDelay": "86400",
-        "votingPeriod": "86400",
-        "proposalThreshold": "10000000000000000",
-        "proposalThresholdExact": true,
-        "lateQuorumVoteExtension": null,
-        "quorumVotes": "559795031169523200004",
-        "quorumNumerator": "10",
-        "quorumDenominator": "100",
-        "isOptimistic": false,
-        "optimisticVetoDelay": null,
-        "optimisticVetoPeriod": null,
-        "optimisticVetoThreshold": null,
-        "optimisticProposalThrottleCapacity": null,
-        "optimisticSelectorRegistry": null,
-        "optimisticProposers": [],
-        "timelock": {
-          "id": "0xccb16edde81843e42f3c39ab70598671eb668bb0",
-          "guardians": [
-            "0xc570368439b4e26e30e6fb8a51122b1d33c3b3ba",
-            "0x50b7a52556e0746f190663fc58a8133427fb6be2",
-            "0x6f1d6b86d4ad705385e751e6e88b0fdfdbadf298"
-          ],
-          "optimisticProposers": [],
-          "executionDelay": "86400",
-          "type": "TRADING"
+      "legacyAdminGovernances": [
+        {
+          "id": "0xa8ce43762de703d285b019fac8829148e3013442",
+          "token": {
+            "id": "0x3305c5bd8da08bd6982dd40be3eecc7b2433e5c3",
+            "governance": {
+              "id": "0xd8f869c8d9ee22f4dd786ea37efcd236810f9942"
+            }
+          }
         }
-      },
+      ],
+      "tradingGovernance": null,
       "legacyAuctionApprovers": [
         "0xc570368439b4e26e30e6fb8a51122b1d33c3b3ba"
       ],
@@ -112,14 +70,14 @@
         "name": "Virtuals Index",
         "symbol": "VTF",
         "decimals": 18,
-        "totalSupply": "25544882111794789538319",
-        "currentHolderCount": "8132",
-        "cumulativeHolderCount": "10179",
-        "transferCount": "92224",
-        "mintCount": "14829",
-        "burnCount": "7344",
-        "totalBurned": "3760415910433303470004130",
-        "totalMinted": "3785960792545098259542449"
+        "totalSupply": "17690315266878250407252",
+        "currentHolderCount": "8134",
+        "cumulativeHolderCount": "10200",
+        "transferCount": "92820",
+        "mintCount": "14833",
+        "burnCount": "7355",
+        "totalBurned": "3768375345510494473740427",
+        "totalMinted": "3786065660777372724147679"
       },
       "stToken": {
         "id": "0x3305c5bd8da08bd6982dd40be3eecc7b2433e5c3",

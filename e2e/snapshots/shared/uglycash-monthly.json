@@ -1,13 +1,13 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/metrics/uglycash/monthly",
-    "capturedAt": "2026-11-23T14:22:51.754Z",
+    "capturedAt": "2026-11-30T20:09:20.688Z",
     "window": {
       "downsampledSeries": []
     }
   },
   "data": {
-    "generatedAt": "2026-11-23T00:14:03Z",
+    "generatedAt": "2026-11-30T00:14:42Z",
     "launchDate": "2023-12-20",
     "categories": [
       "deposits",
@@ -735,42 +735,42 @@
         "month": "2026-10",
         "volume": {
           "deposits": 26449284,
-          "withdrawals": 17597056,
+          "withdrawals": 17598359,
           "sends": 2031920,
           "card": 7461312,
           "other": 760085
         },
         "count": {
           "deposits": 71438,
-          "withdrawals": 46577,
+          "withdrawals": 46585,
           "sends": 7496,
           "card": 155089,
           "other": 14811
         },
-        "totalVolume": 54299657,
-        "totalCount": 295411,
+        "totalVolume": 54300960,
+        "totalCount": 295419,
         "balance": 17605288,
         "partial": false
       },
       {
         "month": "2026-11",
         "volume": {
-          "deposits": 19704118,
-          "withdrawals": 16058489,
-          "sends": 2223417,
-          "card": 4611618,
-          "other": 502931
+          "deposits": 24741490,
+          "withdrawals": 19644394,
+          "sends": 2623975,
+          "card": 6212400,
+          "other": 751068
         },
         "count": {
-          "deposits": 53537,
-          "withdrawals": 38495,
-          "sends": 7037,
-          "card": 101575,
-          "other": 12057
+          "deposits": 68279,
+          "withdrawals": 49212,
+          "sends": 8730,
+          "card": 136098,
+          "other": 15816
         },
-        "totalVolume": 43100573,
-        "totalCount": 212701,
-        "balance": 16946196,
+        "totalVolume": 53973327,
+        "totalCount": 278135,
+        "balance": 16967657,
         "partial": true
       }
     ]

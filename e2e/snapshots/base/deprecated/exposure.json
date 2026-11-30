@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/dtf/exposure?chainId=8453&address=0x47686106181b3cefe4eaf94c4c10b48ac750370b&period=7d",
-    "capturedAt": "2026-10-14T14:41:09.776Z",
+    "capturedAt": "2026-11-30T20:09:54.452Z",
     "dtf": "0x47686106181b3cefe4eaf94c4c10b48ac750370b",
     "chainId": 8453,
     "window": {
@@ -16,15 +16,15 @@
         {
           "address": "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
           "symbol": "AIXBT",
-          "weight": 8.98,
-          "change": -0.04826071713795773,
-          "marketCap": 20195322
+          "weight": 8.66,
+          "change": 0.01718724325026544,
+          "marketCap": 12212996
         }
       ],
-      "totalWeight": 8.98,
-      "change": -0.04826071713795773,
+      "totalWeight": 8.66,
+      "change": 0.01718724325026544,
       "hasNewlyAdded": false,
-      "marketCap": 20195322
+      "marketCap": 12212996
     },
     {
       "native": null,
@@ -32,15 +32,15 @@
         {
           "address": "0x1C4CcA7C5DB003824208aDDA61Bd749e55F463a3",
           "symbol": "GAME",
-          "weight": 2.09,
-          "change": -0.1224939932832796,
-          "marketCap": 4570351
+          "weight": 1.6,
+          "change": -0.07574827704843314,
+          "marketCap": 2185227
         }
       ],
-      "totalWeight": 2.09,
-      "change": -0.1224939932832796,
+      "totalWeight": 1.6,
+      "change": -0.07574827704843314,
       "hasNewlyAdded": false,
-      "marketCap": 4570351
+      "marketCap": 2185227
     },
     {
       "native": null,
@@ -48,15 +48,15 @@
         {
           "address": "0x731814e491571A2e9eE3c5b1F7f3b962eE8f4870",
           "symbol": "VADER",
-          "weight": 0.46,
-          "change": -0.16608315440730595,
-          "marketCap": 1078803
+          "weight": 0.41,
+          "change": -0.030340478620443513,
+          "marketCap": 602216
         }
       ],
-      "totalWeight": 0.46,
-      "change": -0.16608315440730595,
+      "totalWeight": 0.41,
+      "change": -0.030340478620443513,
       "hasNewlyAdded": false,
-      "marketCap": 1078803
+      "marketCap": 602216
     },
     {
       "native": null,
@@ -64,15 +64,15 @@
         {
           "address": "0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4",
           "symbol": "LUNA",
-          "weight": 1.73,
-          "change": -0.09701373486582457,
-          "marketCap": 5127468
+          "weight": 1.17,
+          "change": -0.08174444920529209,
+          "marketCap": 2200337
         }
       ],
-      "totalWeight": 1.73,
-      "change": -0.09701373486582457,
+      "totalWeight": 1.17,
+      "change": -0.08174444920529209,
       "hasNewlyAdded": false,
-      "marketCap": 5127468
+      "marketCap": 2200337
     },
     {
       "native": null,
@@ -80,15 +80,15 @@
         {
           "address": "0x58Db197E91Bc8Cf1587F75850683e4bd0730e6BF",
           "symbol": "AXR",
-          "weight": 0.1,
-          "change": -0.11491292434643606,
-          "marketCap": 233365
+          "weight": 0.07,
+          "change": -0.12314244990900511,
+          "marketCap": 98770
         }
       ],
-      "totalWeight": 0.1,
-      "change": -0.11491292434643606,
+      "totalWeight": 0.07,
+      "change": -0.12314244990900511,
       "hasNewlyAdded": false,
-      "marketCap": 233365
+      "marketCap": 98770
     },
     {
       "native": null,
@@ -96,15 +96,15 @@
         {
           "address": "0x0b3AE50BaBE7FFa4E1A50569ceE6bDEFd4ccAeE0",
           "symbol": "WIRE",
-          "weight": 0.53,
-          "change": -0.06061550369278709,
-          "marketCap": 984895
+          "weight": 0.58,
+          "change": 0.09820117125923773,
+          "marketCap": 611340
         }
       ],
-      "totalWeight": 0.53,
-      "change": -0.06061550369278709,
+      "totalWeight": 0.58,
+      "change": 0.09820117125923773,
       "hasNewlyAdded": false,
-      "marketCap": 984895
+      "marketCap": 611340
     },
     {
       "native": null,
@@ -112,15 +112,15 @@
         {
           "address": "0x98aC5B33A4Ef1151f138941c979211599c2fF953",
           "symbol": "VPAY",
-          "weight": 0.09,
-          "change": -0.24300737438905248,
-          "marketCap": 180648
+          "weight": 0.07,
+          "change": -0.0697296452007918,
+          "marketCap": 89434
         }
       ],
-      "totalWeight": 0.09,
-      "change": -0.24300737438905248,
+      "totalWeight": 0.07,
+      "change": -0.0697296452007918,
       "hasNewlyAdded": false,
-      "marketCap": 180648
+      "marketCap": 89434
     },
     {
       "native": null,
@@ -128,15 +128,15 @@
         {
           "address": "0xA4A2E2ca3fBfE21aed83471D28b6f65A233C6e00",
           "symbol": "TIBBIR",
-          "weight": 85.48,
-          "change": -0.18853644297310343,
-          "marketCap": 108269212
+          "weight": 87.14,
+          "change": -0.06042543122663212,
+          "marketCap": 51193713
         }
       ],
-      "totalWeight": 85.48,
-      "change": -0.18853644297310343,
+      "totalWeight": 87.14,
+      "change": -0.06042543122663212,
       "hasNewlyAdded": false,
-      "marketCap": 108269212
+      "marketCap": 51193713
     },
     {
       "native": null,
@@ -144,15 +144,15 @@
         {
           "address": "0xFAC77f01957ed1B3DD1cbEa992199B8f85B6E886",
           "symbol": "FACY",
-          "weight": 0.13,
-          "change": -0.11247590599256299,
-          "marketCap": 704873
+          "weight": 0.1,
+          "change": -0.07463171308052356,
+          "marketCap": 336397
         }
       ],
-      "totalWeight": 0.13,
-      "change": -0.11247590599256299,
+      "totalWeight": 0.1,
+      "change": -0.07463171308052356,
       "hasNewlyAdded": false,
-      "marketCap": 704873
+      "marketCap": 336397
     },
     {
       "native": null,
@@ -160,15 +160,15 @@
         {
           "address": "0xC44141a684f6AA4E36cD9264ab55550B03C88643",
           "symbol": "ETHY",
-          "weight": 0.41,
-          "change": -0.10372631978836551,
-          "marketCap": 1164932
+          "weight": 0.2,
+          "change": -0.14738567379992498,
+          "marketCap": 381417
         }
       ],
-      "totalWeight": 0.41,
-      "change": -0.10372631978836551,
+      "totalWeight": 0.2,
+      "change": -0.14738567379992498,
       "hasNewlyAdded": false,
-      "marketCap": 1164932
+      "marketCap": 381417
     }
   ]
 }

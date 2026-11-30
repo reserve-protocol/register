@@ -1,0 +1,105 @@
+{
+  "_meta": {
+    "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-bsc/prod/gn",
+    "capturedAt": "2026-11-30T20:10:11.064Z",
+    "dtf": "0xa0fe4e0aeca5479705ce996615b2eacb6b6a10fb",
+    "chainId": 56,
+    "query": "getProposalDetail",
+    "proposalId": "98655110640090061355123475733820437597067793852905159576479667858487995777451"
+  },
+  "data": {
+    "proposal": {
+      "id": "98655110640090061355123475733820437597067793852905159576479667858487995777451",
+      "timelockId": "0xcd7c2d69ed7c184da1330fcba1b8715ebf228f2230ae6e059b5d4663885f191f",
+      "description": "# vlRSR spam resistance: proposalThreshold 0.1% -> 1% \n [https://forum.reserve.org/t/rfc-shared-vlrsr-proposal-thresholds/1695](https://forum.reserve.org/t/rfc-shared-vlrsr-proposal-thresholds/1695) \n StakingVault governor's proposalThreshold 0.1% -> 1%",
+      "creationTime": "1794359141",
+      "voteStart": "1794531941",
+      "voteEnd": "1794791141",
+      "queueBlock": "133957034",
+      "queueTime": "1794845355",
+      "state": "EXECUTED",
+      "executionETA": "1795018155",
+      "executionTime": "1795022598",
+      "creationBlock": "132877298",
+      "cancellationTime": null,
+      "calldatas": [
+        "0xece40cc1000000000000000000000000000000000000000000000000002386f26fc10000"
+      ],
+      "targets": [
+        "0xbaf703e7891943d46ee462a4ec74945b09c67b86"
+      ],
+      "proposer": {
+        "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+      },
+      "votes": [
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x20ef721d984a8c1ca9de334cefa6702a8fd258e8"
+          },
+          "weight": "10791291987545645820789277"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x22957432b699dd154945a7e0614481fcbd173af7"
+          },
+          "weight": "10791206853544484399055918"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x26f270ea78149671e55cfa90a0fe6d5cdaa708c4"
+          },
+          "weight": "10791248473949514932233062"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x49b4564cb533e092d43c628386258f0b78d86c52"
+          },
+          "weight": "22384029414903590000000000"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x616b7de7560aa30d7ee6d361660309167a4c5139"
+          },
+          "weight": "20895451491243925281092452"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x9458579d65e99c59858fdea120fa59dc618e732c"
+          },
+          "weight": "2365611368051473718766902"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+          },
+          "weight": "24990000000000000000000000"
+        }
+      ],
+      "forWeightedVotes": "103008839589238634151937611",
+      "againstWeightedVotes": "0",
+      "abstainWeightedVotes": "0",
+      "quorumVotes": "53222496146230904938788567",
+      "forDelegateVotes": "7",
+      "abstainDelegateVotes": "0",
+      "againstDelegateVotes": "0",
+      "executionTxnHash": "0x91662f0bdf8b3f0132b1e3eae4e2ce65a427f9b68c9727ab61676ba308df94d5",
+      "governance": {
+        "id": "0xbaf703e7891943d46ee462a4ec74945b09c67b86",
+        "token": {
+          "id": "0xe744c8157c346b2931807f42552c8cbc0bb6d34f"
+        },
+        "timelock": {
+          "id": "0xb8d699cf52f53a8c9801806e6252a837b3e6b039",
+          "type": "VOTE_LOCKING"
+        }
+      }
+    }
+  }
+}

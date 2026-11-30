@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://bsc-rpc.publicnode.com",
-    "capturedAt": "2026-10-14T14:40:53.374Z",
+    "capturedAt": "2026-11-30T20:09:35.386Z",
     "dtf": "0x2f8a339b5889ffac4c5a956787cda593b3c36867",
     "chainId": 56
   },
@@ -22,31 +22,29 @@
         "0x8ff795a6f4d97e7887c79bea79aba5cc76444adf",
         "0xbf5140a22578168fd562dccf235e5d43a02ce9b1",
         "0x1ce0c2827e2ef14d5c4f29a091d735a204794041",
-        "0x0422f966bf8e978075a97d47ef4c7efd3563fa51",
-        "0x4338665cbb7b2485a8855a139b75d5e34ab0db94",
-        "0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb"
+        "0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb",
+        "0x4338665cbb7b2485a8855a139b75d5e34ab0db94"
       ],
       "amounts": [
-        "0x2b788850f0e09a4b0",
-        "0x108397bc9f23ba61e4",
-        "0x1203fe32dd10ed2dfe",
-        "0x214a7d3ba89ef35d6b01",
-        "0x4f952aef1a1003a6cc",
-        "0x375d5eeaeb",
-        "0x23b16cac5a8a",
-        "0x134f8c596401b38bfe63",
-        "0x2214c1ec7b50a5ab09",
-        "0x64f7c41107e5889b11",
-        "0x12c3b3ef536a23c366c2",
-        "0x2b16547da6d6d9f49",
-        "0x5576380093abb62a3f",
-        "0x3c45a5df3efb824783",
-        "0x175a5b5d0bb098ef89f7",
-        "0xa4d2b162ba0f8fd7c",
-        "0x24b36fa99fefb0351"
+        "0x1b95ba9c7a0fd7244",
+        "0xa7ac4044fa3ee516d",
+        "0xb49c577bf65417cd6",
+        "0x153e11c97aaa05fd2f62",
+        "0x32b344f18624894902",
+        "0x22de0f6371",
+        "0x18c35f03a51a",
+        "0xc3cfba3e628605aa535",
+        "0x15b600bd206d09b113",
+        "0x40d370d3bf0eb7fc79",
+        "0xbd590520555e0e90a21",
+        "0x1b4e7e0afd2b7ec63",
+        "0x355657e972620ee1ec",
+        "0x258219526eb46c7b39",
+        "0x17329bb513b65f659",
+        "0x6c80f1d18a5655147"
       ]
     },
-    "totalSupply": "0x75c0da7a243cc7a1103",
+    "totalSupply": "0x4aa7bffdd027fa4f8d5",
     "decimals": 18,
     "version": "5.0.0",
     "basketTokens": [
@@ -135,9 +133,9 @@
         "decimals": 18
       },
       {
-        "address": "0x0422f966bf8e978075a97d47ef4c7efd3563fa51",
-        "name": "Binance-Peg Hedera",
-        "symbol": "HBAR",
+        "address": "0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb",
+        "name": "Zcash Token",
+        "symbol": "ZEC",
         "decimals": 18
       },
       {
@@ -145,12 +143,22 @@
         "name": "Litecoin Token",
         "symbol": "LTC",
         "decimals": 18
-      },
+      }
+    ],
+    "legacyVaults": [
       {
-        "address": "0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb",
-        "name": "Zcash Token",
-        "symbol": "ZEC",
-        "decimals": 18
+        "address": "0xede6a014caa31e23e9d8c345c022101477a91292",
+        "name": "Vote Lock vlRSR-CMCindex",
+        "symbol": "vlRSR-CMCindex",
+        "decimals": 18,
+        "owner": "0x0000000000000000000000000000000000000000",
+        "unstakingDelay": "0x0",
+        "asset": {
+          "address": "0x23f72a3db61d6cb8abe5d9af1ac4b6c99327bfee",
+          "name": "Reserve Rights",
+          "symbol": "RSR",
+          "decimals": 18
+        }
       }
     ]
   }

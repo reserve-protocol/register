@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/dtf/exposure?chainId=1&address=0x323c03c48660fe31186fa82c289b0766d331ce21&period=7d",
-    "capturedAt": "2026-10-14T14:41:01.868Z",
+    "capturedAt": "2026-11-30T20:09:44.784Z",
     "dtf": "0x323c03c48660fe31186fa82c289b0766d331ce21",
     "chainId": 1,
     "window": {
@@ -23,9 +23,9 @@
         {
           "address": "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
           "symbol": "AAVE",
-          "weight": 50.71,
-          "change": -0.08193795546050474,
-          "marketCap": 2474183361,
+          "weight": 52.41,
+          "change": -0.06631765945695751,
+          "marketCap": 1415475185,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -41,10 +41,10 @@
           }
         }
       ],
-      "totalWeight": 50.71,
-      "change": -0.08193795546050474,
+      "totalWeight": 52.41,
+      "change": -0.06631765945695751,
       "hasNewlyAdded": false,
-      "marketCap": 2407612523
+      "marketCap": 1431338483
     },
     {
       "native": {
@@ -60,9 +60,9 @@
         {
           "address": "0xD533a949740bb3306d119CC777fa900bA034cd52",
           "symbol": "CRV",
-          "weight": 7.91,
-          "change": -0.05395740199344604,
-          "marketCap": 534058187,
+          "weight": 7.01,
+          "change": -0.09096884586053523,
+          "marketCap": 270391379,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -78,10 +78,10 @@
           }
         }
       ],
-      "totalWeight": 7.91,
-      "change": -0.05395740199344604,
+      "totalWeight": 7.01,
+      "change": -0.09096884586053523,
       "hasNewlyAdded": false,
-      "marketCap": 513875138
+      "marketCap": 264680644
     },
     {
       "native": {
@@ -97,9 +97,9 @@
         {
           "address": "0x8207c1FfC5B6804F6024322CcF34F29c3541Ae26",
           "symbol": "OGN",
-          "weight": 4.58,
-          "change": 0.466622601774454,
-          "marketCap": 26361397,
+          "weight": 4.74,
+          "change": -0.047135579593079624,
+          "marketCap": 13772072,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -115,10 +115,10 @@
           }
         }
       ],
-      "totalWeight": 4.58,
-      "change": 0.466622601774454,
+      "totalWeight": 4.74,
+      "change": -0.047135579593079624,
       "hasNewlyAdded": false,
-      "marketCap": 23358787
+      "marketCap": 13805048
     },
     {
       "native": null,
@@ -126,15 +126,15 @@
         {
           "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
           "symbol": "FXS",
-          "weight": 4.16,
-          "change": 0.10918256539537186,
-          "marketCap": 30296443
+          "weight": 4.3,
+          "change": -0.02675481790284097,
+          "marketCap": 21602681
         }
       ],
-      "totalWeight": 4.16,
-      "change": 0.10918256539537186,
+      "totalWeight": 4.3,
+      "change": -0.02675481790284097,
       "hasNewlyAdded": false,
-      "marketCap": 30296443
+      "marketCap": 21602681
     },
     {
       "native": {
@@ -150,9 +150,9 @@
         {
           "address": "0x41D5D79431A913C4aE7d69a668ecdfE5fF9DFB68",
           "symbol": "INV",
-          "weight": 3.55,
-          "change": 0.15450906334384268,
-          "marketCap": 7856617,
+          "weight": 4.04,
+          "change": -0.0339817864936926,
+          "marketCap": 5324976,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -168,10 +168,10 @@
           }
         }
       ],
-      "totalWeight": 3.55,
-      "change": 0.15450906334384268,
+      "totalWeight": 4.04,
+      "change": -0.0339817864936926,
       "hasNewlyAdded": false,
-      "marketCap": 8195960
+      "marketCap": 5207794
     },
     {
       "native": {
@@ -187,9 +187,9 @@
         {
           "address": "0x6DEA81C8171D0bA574754EF6F8b412F2Ed88c54D",
           "symbol": "LQTY",
-          "weight": 9.88,
-          "change": -0.08421035542719346,
-          "marketCap": 21662604,
+          "weight": 10.8,
+          "change": 0.003498342540860259,
+          "marketCap": 13074727,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -205,10 +205,10 @@
           }
         }
       ],
-      "totalWeight": 9.88,
-      "change": -0.08421035542719346,
+      "totalWeight": 10.8,
+      "change": 0.003498342540860259,
       "hasNewlyAdded": false,
-      "marketCap": 20568187
+      "marketCap": 13142677
     },
     {
       "native": {
@@ -224,9 +224,9 @@
         {
           "address": "0x320623b8E4fF03373931769A31Fc52A4E78B5d70",
           "symbol": "RSR",
-          "weight": 1.35,
-          "change": 0.20617366475346352,
-          "marketCap": 130198113,
+          "weight": 1.48,
+          "change": -0.03581432243777076,
+          "marketCap": 76964594,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -242,10 +242,10 @@
           }
         }
       ],
-      "totalWeight": 1.35,
-      "change": 0.20617366475346352,
+      "totalWeight": 1.48,
+      "change": -0.03581432243777076,
       "hasNewlyAdded": false,
-      "marketCap": 121966146
+      "marketCap": 76396131
     },
     {
       "native": {
@@ -260,9 +260,9 @@
         {
           "address": "0x419905009e4656fdC02418C7Df35B1E61Ed5F726",
           "symbol": "RSUP",
-          "weight": 3.3,
-          "change": -0.0676712854640788,
-          "marketCap": 3124189,
+          "weight": 1.84,
+          "change": -0.2636113242658632,
+          "marketCap": 1098492,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -278,10 +278,10 @@
           }
         }
       ],
-      "totalWeight": 3.3,
-      "change": -0.0676712854640788,
+      "totalWeight": 1.84,
+      "change": -0.2636113242658632,
       "hasNewlyAdded": false,
-      "marketCap": 3120604
+      "marketCap": 1079929
     },
     {
       "native": {
@@ -296,9 +296,9 @@
         {
           "address": "0x365AccFCa291e7D3914637ABf1F7635dB165Bb09",
           "symbol": "FXN",
-          "weight": 13.12,
-          "change": -0.27373022448511347,
-          "marketCap": 3621748,
+          "weight": 11.65,
+          "change": -0.1624976032842258,
+          "marketCap": 2037267,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -314,10 +314,10 @@
           }
         }
       ],
-      "totalWeight": 13.12,
-      "change": -0.27373022448511347,
+      "totalWeight": 11.65,
+      "change": -0.1624976032842258,
       "hasNewlyAdded": false,
-      "marketCap": 3680125
+      "marketCap": 1867160
     },
     {
       "native": {
@@ -333,9 +333,9 @@
         {
           "address": "0xdBdb4d16EdA451D0503b854CF79D55697F90c8DF",
           "symbol": "ALCX",
-          "weight": 1.44,
-          "change": -0.01919000605781506,
-          "marketCap": 6787160,
+          "weight": 1.73,
+          "change": 0.017991681966521348,
+          "marketCap": 4567671,
           "bridge": {
             "id": "native_wrap",
             "name": "Native Wrapped",
@@ -351,10 +351,10 @@
           }
         }
       ],
-      "totalWeight": 1.44,
-      "change": -0.01919000605781506,
+      "totalWeight": 1.73,
+      "change": 0.017991681966521348,
       "hasNewlyAdded": false,
-      "marketCap": 6559590
+      "marketCap": 4515866
     }
   ]
 }

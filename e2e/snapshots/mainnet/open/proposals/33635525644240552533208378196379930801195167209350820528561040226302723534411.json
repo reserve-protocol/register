@@ -1,0 +1,149 @@
+{
+  "_meta": {
+    "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-mainnet/prod/gn",
+    "capturedAt": "2026-11-30T20:09:50.493Z",
+    "dtf": "0x323c03c48660fe31186fa82c289b0766d331ce21",
+    "chainId": 1,
+    "query": "getProposalDetail",
+    "proposalId": "33635525644240552533208378196379930801195167209350820528561040226302723534411"
+  },
+  "data": {
+    "proposal": {
+      "id": "33635525644240552533208378196379930801195167209350820528561040226302723534411",
+      "timelockId": "0x6a6081469141ce746a46f59f05829a30fd4deb448bb31a26e515b41bd2fff79d",
+      "description": "# DTF Settings → DTF proposal threshold 4% (up from 1%), quorum 15% (up from 10%). \n [https://forum.reserve.org/t/rfc-raise-open-s-proposal-threshold-and-quorum/1668/2](https://forum.reserve.org/t/rfc-raise-open-s-proposal-threshold-and-quorum/1668/2) \n DTF Settings → Raise proposal threshold from 1% to 4% and quorum from 10% to 15%. Governs fees, distributions, auctions, roles, and technical configuration.",
+      "creationTime": "1792873451",
+      "voteStart": "1793046251",
+      "voteEnd": "1793305451",
+      "queueBlock": "26307000",
+      "queueTime": "1793380499",
+      "state": "EXECUTED",
+      "executionETA": "1793553299",
+      "executionTime": "1793742335",
+      "creationBlock": "26264881",
+      "cancellationTime": null,
+      "calldatas": [
+        "0xece40cc1000000000000000000000000000000000000000000000000008e1bc9bf040001",
+        "0x06f3f9e6000000000000000000000000000000000000000000000000000000000000000f"
+      ],
+      "targets": [
+        "0x020d7c4a87485709d91e78aeeb2b2177ebfbaf41",
+        "0x020d7c4a87485709d91e78aeeb2b2177ebfbaf41"
+      ],
+      "proposer": {
+        "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
+      },
+      "votes": [
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x0208a8e743f0748fd8600171636b0bcd6fa01776"
+          },
+          "weight": "9841803768096909089438"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x0e4d5032c0b076cb132a10347d940bfbb8354869"
+          },
+          "weight": "3154317483241006321549"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x16c7e68ca75eb0b7ca65eadd4d067af7d7654e11"
+          },
+          "weight": "51565102401279187640198"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x1a9152528aefbcd9e5df4e0770f4f510e7056913"
+          },
+          "weight": "31654195273397807760335"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x759a159d78342340ebacffb027c05910c093f430"
+          },
+          "weight": "86393828909184803968949"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x928cf40df6de703cd8b9a581819c2dd65974eb0a"
+          },
+          "weight": "1960000000000000000000"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x9458579d65e99c59858fdea120fa59dc618e732c"
+          },
+          "weight": "1960000000000000000000"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x955af4de9ca03f84c9462457d075acabf1a8afc8"
+          },
+          "weight": "555000000000000000000"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x9d1d4d631ae6bc24bd09adff6ca82651e928b650"
+          },
+          "weight": "65961960500211600000000"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0xb19d6b66b18fae0fca1023138b229e5f970b5180"
+          },
+          "weight": "63000000000000000000000"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0xccbf601eb2f5aa2d5d68b069610da6f1627d485d"
+          },
+          "weight": "159977014591229913587030"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0xec092c15e8d5a48a77cde36827f8e228ce39471a"
+          },
+          "weight": "93153680264353647282715"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0xfd8bd978f198503a0ba9c5d7f7586e23fc4a4b40"
+          },
+          "weight": "7075446569485206000000"
+        }
+      ],
+      "forWeightedVotes": "576252349760480081650214",
+      "againstWeightedVotes": "0",
+      "abstainWeightedVotes": "0",
+      "quorumVotes": "132160847368841466241975",
+      "forDelegateVotes": "13",
+      "abstainDelegateVotes": "0",
+      "againstDelegateVotes": "0",
+      "executionTxnHash": "0x001a7ea19cc91ec91d6b5ed533b365d6532a106c4b129079572651381b86b72f",
+      "governance": {
+        "id": "0x020d7c4a87485709d91e78aeeb2b2177ebfbaf41",
+        "token": {
+          "id": "0x2aea77c4757d897aae2710b8a60280777f504e8c"
+        },
+        "timelock": {
+          "id": "0xd900b9a9cf3a0ecc394b6b9935ea3e56dafc02c1",
+          "type": "OWNER"
+        }
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://base-rpc.publicnode.com",
-    "capturedAt": "2026-10-14T14:41:10.632Z",
+    "capturedAt": "2026-11-30T20:09:55.371Z",
     "dtf": "0x47686106181b3cefe4eaf94c4c10b48ac750370b",
     "chainId": 8453
   },
@@ -20,19 +20,19 @@
         "0xc44141a684f6aa4e36cd9264ab55550b03c88643"
       ],
       "amounts": [
-        "0xa3e08949e45dd3c326e",
-        "0xaa18eecd5e2c5279400",
-        "0x9c15b834fde73cbbd84",
-        "0x7ba41a4123cdb7d3834",
-        "0x813469405c8e5a3a407",
-        "0xc35b2c9b7daf85bd767",
-        "0xb47c37726008709205a",
-        "0xa03af723082ed094ada",
-        "0x3bfe4bb4e242664bbea",
-        "0x794558edce9f226ac8c"
+        "0x710429df99657fbf1ae",
+        "0x754e5833cc6a747415e",
+        "0x6ba47516d79c83bc04f",
+        "0x554491839f423752776",
+        "0x591ad442bd82addde85",
+        "0x86b9b9ced8ace50f2e1",
+        "0x7c784b463c34121c432",
+        "0x6e8055da57dfb3189d9",
+        "0x295fb37a6dce4c252f8",
+        "0x53a220232024c73833f"
       ]
     },
-    "totalSupply": "0x56d27acd5480a2b527f",
+    "totalSupply": "0x3bf420ce327ef45db34",
     "decimals": 18,
     "version": "4.0.0",
     "basketTokens": [
@@ -96,6 +96,7 @@
         "symbol": "ETHY",
         "decimals": 18
       }
-    ]
+    ],
+    "legacyVaults": []
   }
 }

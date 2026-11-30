@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "e2e/scripts/capture-yield.ts",
-    "capturedAt": "2026-10-14T14:18:28.660Z",
+    "capturedAt": "2026-11-30T19:36:06.253Z",
     "dtf": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
     "chainId": 8453,
     "subgraph": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-yield-base/4.2.0-v2/gn"
@@ -18,7 +18,7 @@
           "0xc9a3e2b3064c1c0546d3d0edc0a748e9f93cf18d",
           "0x641b0453487c9d14c5df96d45a481ef1dc84e31f"
         ],
-        "fromTime": 1791382637
+        "fromTime": 1795462474
       },
       "data": {
         "tokenDailySnapshots": [
@@ -26,126 +26,126 @@
             "token": {
               "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
             },
-            "dailyVolume": "248803473453999371722"
-          },
-          {
-            "token": {
-              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
-            },
-            "dailyVolume": "28359629610036101412"
+            "dailyVolume": "1117858834112217087"
           },
           {
             "token": {
               "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
             },
-            "dailyVolume": "1166411755254667036933"
+            "dailyVolume": "110736521127284177"
           },
           {
             "token": {
               "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
             },
-            "dailyVolume": "792757275043541486148"
+            "dailyVolume": "189140145884721560524"
           },
           {
             "token": {
               "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
             },
-            "dailyVolume": "508043945805194546339"
+            "dailyVolume": "118262182849629110"
           },
           {
             "token": {
               "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
             },
-            "dailyVolume": "2920099704421953340"
-          },
-          {
-            "token": {
-              "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
-            },
-            "dailyVolume": "1654360931094218071999"
-          },
-          {
-            "token": {
-              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
-            },
-            "dailyVolume": "97305966854178142959"
-          },
-          {
-            "token": {
-              "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
-            },
-            "dailyVolume": "474950737584870012022"
+            "dailyVolume": "145142997908955783453"
           },
           {
             "token": {
               "id": "0xc9a3e2b3064c1c0546d3d0edc0a748e9f93cf18d"
             },
-            "dailyVolume": "5004330229822797300"
+            "dailyVolume": "472820603235859763"
+          },
+          {
+            "token": {
+              "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
+            },
+            "dailyVolume": "334005033888127737"
+          },
+          {
+            "token": {
+              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
+            },
+            "dailyVolume": "339958936400870842373"
+          },
+          {
+            "token": {
+              "id": "0xc9a3e2b3064c1c0546d3d0edc0a748e9f93cf18d"
+            },
+            "dailyVolume": "380269217529407778"
+          },
+          {
+            "token": {
+              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
+            },
+            "dailyVolume": "301660596227589879491"
+          },
+          {
+            "token": {
+              "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
+            },
+            "dailyVolume": "4247952338700685859"
+          },
+          {
+            "token": {
+              "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
+            },
+            "dailyVolume": "12098825939385510899"
+          },
+          {
+            "token": {
+              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
+            },
+            "dailyVolume": "8585161424981197180"
+          },
+          {
+            "token": {
+              "id": "0xc9a3e2b3064c1c0546d3d0edc0a748e9f93cf18d"
+            },
+            "dailyVolume": "391414315946384138"
+          },
+          {
+            "token": {
+              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
+            },
+            "dailyVolume": "68240495055723550219"
+          },
+          {
+            "token": {
+              "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
+            },
+            "dailyVolume": "149590730715141994"
           },
           {
             "token": {
               "id": "0x641b0453487c9d14c5df96d45a481ef1dc84e31f"
             },
-            "dailyVolume": "275475775301608333957"
-          },
-          {
-            "token": {
-              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
-            },
-            "dailyVolume": "2571213967967669039"
-          },
-          {
-            "token": {
-              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
-            },
-            "dailyVolume": "97150464181744393194"
+            "dailyVolume": "39410088544022574342"
           },
           {
             "token": {
               "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
             },
-            "dailyVolume": "1292111056761667231659"
-          },
-          {
-            "token": {
-              "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
-            },
-            "dailyVolume": "1517824962858386366720"
-          },
-          {
-            "token": {
-              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
-            },
-            "dailyVolume": "83372204339471039804"
-          },
-          {
-            "token": {
-              "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff"
-            },
-            "dailyVolume": "547119003120233789695"
-          },
-          {
-            "token": {
-              "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
-            },
-            "dailyVolume": "262826361291018165045"
+            "dailyVolume": "12086582960623900154"
           }
         ],
         "tokens": [
           {
             "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
-            "lastPriceUSD": "1.135745843096594741",
+            "lastPriceUSD": "1.137445809031807288",
             "name": "High Yield USD",
             "symbol": "hyUSD",
-            "totalSupply": "51088521824184379651998",
-            "holderCount": "3387",
-            "transferCount": "196732",
-            "cumulativeVolume": "277085152476337226131685494",
+            "totalSupply": "49083715035099156943306",
+            "holderCount": "3353",
+            "transferCount": "197350",
+            "cumulativeVolume": "277093818935024737858717636",
             "rToken": {
               "backing": "1000000000000000000",
               "targetUnits": "USD",
               "rsrStaked": "22830030147282651155249484",
-              "rsrLocked": "38745759270658121795495064",
+              "rsrLocked": "38903483928478973742585064",
               "collaterals": [
                 {
                   "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
@@ -199,13 +199,13 @@
           },
           {
             "id": "0x641b0453487c9d14c5df96d45a481ef1dc84e31f",
-            "lastPriceUSD": "1.049708699218753789",
+            "lastPriceUSD": "1.041580227062089731",
             "name": "Maat",
             "symbol": "MAAT",
-            "totalSupply": "19691608573097829902765",
-            "holderCount": "-66",
-            "transferCount": "1250",
-            "cumulativeVolume": "51955145730470724831407",
+            "totalSupply": "19690489200081914377737",
+            "holderCount": "-83",
+            "transferCount": "1357",
+            "cumulativeVolume": "52403181507129603891824",
             "rToken": {
               "backing": "1000000000000000000",
               "targetUnits": "USD,ETH",
@@ -268,18 +268,18 @@
           },
           {
             "id": "0xc9a3e2b3064c1c0546d3d0edc0a748e9f93cf18d",
-            "lastPriceUSD": "0.999858759858759916",
+            "lastPriceUSD": "1.000003834888552932",
             "name": "Vaya",
             "symbol": "Vaya",
-            "totalSupply": "1512703252989259318377",
-            "holderCount": "0",
-            "transferCount": "1207",
-            "cumulativeVolume": "85040053583913996195334",
+            "totalSupply": "1504795464170738177923",
+            "holderCount": "-2",
+            "transferCount": "1278",
+            "cumulativeVolume": "85067746302321262887857",
             "rToken": {
               "backing": "1000000000000000000",
               "targetUnits": "USD",
-              "rsrStaked": "72035000000000000000000",
-              "rsrLocked": "198045000000000000000000",
+              "rsrStaked": "339979492927521698794625",
+              "rsrLocked": "588798692310702000576000",
               "collaterals": [
                 {
                   "id": "0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d",
@@ -333,13 +333,13 @@
           },
           {
             "id": "0x8f0987ddb485219c767770e2080e5cc01ddc772a",
-            "lastPriceUSD": "0.535723509714666279",
+            "lastPriceUSD": "0.411019046712040494",
             "name": "Base Yield Index",
             "symbol": "BSDX",
             "totalSupply": "879211319378612035853",
-            "holderCount": "-648",
-            "transferCount": "2169",
-            "cumulativeVolume": "1755655004967375378426790",
+            "holderCount": "-651",
+            "transferCount": "2173",
+            "cumulativeVolume": "1755655004967375378426791",
             "rToken": {
               "backing": "1000000000000000000",
               "targetUnits": "ETH_BTC_AERODROME_cpAMM,ETH_DEGEN_AERODROME_cpAMM,ETH_WELL_AERODROME_cpAMM,MOG_ETH_AERODROME_cpAMM,ETH_AERO_AERODROME_cpAMM",
@@ -406,18 +406,18 @@
           },
           {
             "id": "0xcb327b99ff831bf8223cced12b1338ff3aa322ff",
-            "lastPriceUSD": "2685.677786391172237371",
+            "lastPriceUSD": "1797.415267174854360926",
             "name": "Based ETH",
             "symbol": "bsdETH",
-            "totalSupply": "549155870879595508920",
-            "holderCount": "12478",
-            "transferCount": "771807",
-            "cumulativeVolume": "823185664875286271119677",
+            "totalSupply": "136724581117648590393",
+            "holderCount": "12420",
+            "transferCount": "785474",
+            "cumulativeVolume": "831907810186522331737473",
             "rToken": {
               "backing": "1000000000000000000",
               "targetUnits": "ETH",
-              "rsrStaked": "68309224712875078008099130",
-              "rsrLocked": "74260712420229759348731177",
+              "rsrStaked": "62886825531154959799581049",
+              "rsrLocked": "70418010918986835546472567",
               "collaterals": [
                 {
                   "id": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
@@ -467,652 +467,6 @@
       }
     },
     {
-      "op": "getHistoricalBaskets",
-      "query": "query getHistoricalBaskets($id: String!) { rtoken(id: $id) { historicalBaskets(orderBy: timestamp, orderDirection: desc) { timestamp collaterals { id symbol } collateralDistribution rTokenDist rsrDist } } }",
-      "variables": {
-        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
-      },
-      "data": {
-        "rtoken": {
-          "historicalBaskets": [
-            {
-              "timestamp": "1774474801",
-              "collaterals": [
-                {
-                  "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
-                  "symbol": "wcUSDCv3"
-                },
-                {
-                  "id": "0x6f6f81e5e66f503184f2202d83a79650c3285759",
-                  "symbol": "saBasUSDC"
-                },
-                {
-                  "id": "0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d",
-                  "symbol": "wsAMM-eUSD/USDC"
-                }
-              ],
-              "collateralDistribution": "{\"0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d\":{\"dist\":\"0.499043864038059643\",\"target\":\"USD\"},\"0x6f6f81e5e66f503184f2202d83a79650c3285759\":{\"dist\":\"0.250478186187855325\",\"target\":\"USD\"},\"0x53f1df4e5591ae35bf738742981669c3767241fa\":{\"dist\":\"0.25047794977408503\",\"target\":\"USD\"}}",
-              "rTokenDist": 0,
-              "rsrDist": 10000
-            },
-            {
-              "timestamp": "1773156999",
-              "collaterals": [
-                {
-                  "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
-                  "symbol": "wcUSDCv3"
-                },
-                {
-                  "id": "0x6f6f81e5e66f503184f2202d83a79650c3285759",
-                  "symbol": "saBasUSDC"
-                },
-                {
-                  "id": "0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d",
-                  "symbol": "wsAMM-eUSD/USDC"
-                }
-              ],
-              "collateralDistribution": "{\"0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d\":{\"dist\":\"0.499043864038059643\",\"target\":\"USD\"},\"0x6f6f81e5e66f503184f2202d83a79650c3285759\":{\"dist\":\"0.250478186187855325\",\"target\":\"USD\"},\"0x53f1df4e5591ae35bf738742981669c3767241fa\":{\"dist\":\"0.25047794977408503\",\"target\":\"USD\"}}",
-              "rTokenDist": 8100,
-              "rsrDist": 1900
-            },
-            {
-              "timestamp": "1732755993",
-              "collaterals": [
-                {
-                  "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
-                  "symbol": "wcUSDCv3"
-                },
-                {
-                  "id": "0x6f6f81e5e66f503184f2202d83a79650c3285759",
-                  "symbol": "saBasUSDC"
-                },
-                {
-                  "id": "0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d",
-                  "symbol": "wsAMM-eUSD/USDC"
-                }
-              ],
-              "collateralDistribution": "{\"0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d\":{\"dist\":\"0.499043864038059643\",\"target\":\"USD\"},\"0x6f6f81e5e66f503184f2202d83a79650c3285759\":{\"dist\":\"0.250478186187855325\",\"target\":\"USD\"},\"0x53f1df4e5591ae35bf738742981669c3767241fa\":{\"dist\":\"0.25047794977408503\",\"target\":\"USD\"}}",
-              "rTokenDist": 8100,
-              "rsrDist": 1600
-            },
-            {
-              "timestamp": "1718671253",
-              "collaterals": [
-                {
-                  "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
-                  "symbol": "wcUSDCv3"
-                },
-                {
-                  "id": "0x6f6f81e5e66f503184f2202d83a79650c3285759",
-                  "symbol": "saBasUSDC"
-                }
-              ],
-              "collateralDistribution": "{\"0x6f6f81e5e66f503184f2202d83a79650c3285759\":{\"dist\":\"0.500000071718929019\",\"target\":\"USD\"},\"0x53f1df4e5591ae35bf738742981669c3767241fa\":{\"dist\":\"0.49999992828107098\",\"target\":\"USD\"}}",
-              "rTokenDist": 8100,
-              "rsrDist": 1600
-            },
-            {
-              "timestamp": "1712940397",
-              "collaterals": [
-                {
-                  "id": "0x184460704886f9f2a7f3a0c2887680867954dc6e",
-                  "symbol": "saBasUSDC"
-                },
-                {
-                  "id": "0xa694f7177c6c839c951c74c797283b35d0a486c8",
-                  "symbol": "wcUSDCv3"
-                }
-              ],
-              "collateralDistribution": "{\"0x184460704886f9f2a7f3a0c2887680867954dc6e\":{\"dist\":\"0.500000121426788026\",\"target\":\"USD\"},\"0xa694f7177c6c839c951c74c797283b35d0a486c8\":{\"dist\":\"0.499999878573211973\",\"target\":\"USD\"}}",
-              "rTokenDist": 8100,
-              "rsrDist": 1600
-            },
-            {
-              "timestamp": "1711385543",
-              "collaterals": [
-                {
-                  "id": "0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d",
-                  "symbol": "wsgUSDbC"
-                },
-                {
-                  "id": "0xa8d818c719c1034e731feba2088f4f011d44acb3",
-                  "symbol": "wcUSDCv3"
-                }
-              ],
-              "collateralDistribution": "{\"0xa8d818c719c1034e731feba2088f4f011d44acb3\":{\"dist\":\"0.500000028927900711\",\"target\":\"USD\"},\"0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d\":{\"dist\":\"0.499999971072099288\",\"target\":\"USD\"}}",
-              "rTokenDist": 8100,
-              "rsrDist": 1600
-            },
-            {
-              "timestamp": "1702417791",
-              "collaterals": [
-                {
-                  "id": "0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d",
-                  "symbol": "wsgUSDbC"
-                },
-                {
-                  "id": "0xa8d818c719c1034e731feba2088f4f011d44acb3",
-                  "symbol": "wcUSDCv3"
-                }
-              ],
-              "collateralDistribution": "{\"0xa8d818c719c1034e731feba2088f4f011d44acb3\":{\"dist\":\"0.500000028927900711\",\"target\":\"USD\"},\"0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d\":{\"dist\":\"0.499999971072099288\",\"target\":\"USD\"}}",
-              "rTokenDist": 8100,
-              "rsrDist": 1600
-            },
-            {
-              "timestamp": "1697138413",
-              "collaterals": [
-                {
-                  "id": "0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d",
-                  "symbol": "wsgUSDbC"
-                },
-                {
-                  "id": "0xbc0033679aef41fb9feb553fdf55a8bb2fc5b29e",
-                  "symbol": "wcUSDCv3"
-                }
-              ],
-              "collateralDistribution": "{\"0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d\":{\"dist\":\"0.500000133053769298\",\"target\":\"USD\"},\"0xbc0033679aef41fb9feb553fdf55a8bb2fc5b29e\":{\"dist\":\"0.499999866946230701\",\"target\":\"USD\"}}",
-              "rTokenDist": 8100,
-              "rsrDist": 1600
-            }
-          ]
-        }
-      }
-    },
-    {
-      "op": "getRTokenOwner",
-      "query": "query getRTokenOwner($id: String!) { rtoken(id: $id) { owners pausers freezers longFreezers } governance(id: $id) { guardians governanceFrameworks(orderBy: name, orderDirection: desc) { id name proposalThreshold contractAddress quorumDenominator quorumNumerator quorumVotes executionDelay timelockAddress votingDelay votingPeriod } } }",
-      "variables": {
-        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
-      },
-      "data": {
-        "rtoken": {
-          "owners": [],
-          "pausers": [],
-          "freezers": [],
-          "longFreezers": []
-        },
-        "governance": {
-          "guardians": [
-            "0x6f1d6b86d4ad705385e751e6e88b0fdfdbadf298"
-          ],
-          "governanceFrameworks": [
-            {
-              "id": "0xffef97179f58a582def73e6d2e4bcd2bdc8ca128",
-              "name": "Governor Anastasius",
-              "proposalThreshold": "10167609405081689701602",
-              "contractAddress": "0xffef97179f58a582def73e6d2e4bcd2bdc8ca128",
-              "quorumDenominator": "100",
-              "quorumNumerator": "0",
-              "quorumVotes": "3756049228166335167168513",
-              "executionDelay": "259200",
-              "timelockAddress": "0x4284d76a03f9b398ff7aec58c9dec94b289070cf",
-              "votingDelay": "172800",
-              "votingPeriod": "259200"
-            },
-            {
-              "id": "0xc8e63d3501a246fa1ddbabe4ad0b50e9d32aa8bb",
-              "name": "Governor Alexios",
-              "proposalThreshold": "10000",
-              "contractAddress": "0xc8e63d3501a246fa1ddbabe4ad0b50e9d32aa8bb",
-              "quorumDenominator": "100",
-              "quorumNumerator": "10",
-              "quorumVotes": "10228010384689829084720561",
-              "executionDelay": "259200",
-              "timelockAddress": "0xf093d7f00f3dce6d415be564f41cb4bc032fb367",
-              "votingDelay": "86400",
-              "votingPeriod": "129600"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "op": "getTokenDailyPrice",
-      "query": "query getTokenDailyPrice($id: String!, $fromTime: Int!) { token(id: $id) { snapshots: dailyTokenSnapshot( first: 1000 where: { timestamp_gte: $fromTime } ) { timestamp supply: dailyTotalSupply } } }",
-      "variables": {
-        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
-        "fromTime": 1789395437
-      },
-      "data": {
-        "token": {
-          "snapshots": [
-            {
-              "timestamp": "1789427157",
-              "supply": "53894084503913538639962"
-            },
-            {
-              "timestamp": "1789482311",
-              "supply": "53894084503913538639962"
-            },
-            {
-              "timestamp": "1789596749",
-              "supply": "53894084503913538639962"
-            },
-            {
-              "timestamp": "1789689281",
-              "supply": "51962721703248222575677"
-            },
-            {
-              "timestamp": "1789774473",
-              "supply": "51962721703248222575677"
-            },
-            {
-              "timestamp": "1789844021",
-              "supply": "51890272905348452465275"
-            },
-            {
-              "timestamp": "1789921369",
-              "supply": "51890272905348452465275"
-            },
-            {
-              "timestamp": "1790025871",
-              "supply": "51890272905348452465275"
-            },
-            {
-              "timestamp": "1790099561",
-              "supply": "51890272905348452465275"
-            },
-            {
-              "timestamp": "1790207513",
-              "supply": "51891298609127975423910"
-            },
-            {
-              "timestamp": "1790260089",
-              "supply": "51891298609127424753624"
-            },
-            {
-              "timestamp": "1790334661",
-              "supply": "51891298609127424753624"
-            },
-            {
-              "timestamp": "1790462999",
-              "supply": "51794414264753600534199"
-            },
-            {
-              "timestamp": "1790551001",
-              "supply": "51741570491948054260402"
-            },
-            {
-              "timestamp": "1790632303",
-              "supply": "51693121052681273031494"
-            },
-            {
-              "timestamp": "1790703243",
-              "supply": "51645040932911240905384"
-            },
-            {
-              "timestamp": "1790810571",
-              "supply": "51588744331764089087329"
-            },
-            {
-              "timestamp": "1790889937",
-              "supply": "51540299331786423061113"
-            },
-            {
-              "timestamp": "1790964379",
-              "supply": "51540299331786423061113"
-            },
-            {
-              "timestamp": "1791016537",
-              "supply": "51540299331786423061113"
-            },
-            {
-              "timestamp": "1791096385",
-              "supply": "51540299331786423061113"
-            },
-            {
-              "timestamp": "1791237017",
-              "supply": "51540299331786423061113"
-            },
-            {
-              "timestamp": "1791325785",
-              "supply": "51540299331786423061113"
-            },
-            {
-              "timestamp": "1791391771",
-              "supply": "51540299331786423061113"
-            },
-            {
-              "timestamp": "1791492319",
-              "supply": "51499798019819652965277"
-            },
-            {
-              "timestamp": "1791589111",
-              "supply": "51451316578535823139867"
-            },
-            {
-              "timestamp": "1791634155",
-              "supply": "51451522411416288035987"
-            },
-            {
-              "timestamp": "1791732651",
-              "supply": "51451522411416288035987"
-            },
-            {
-              "timestamp": "1791844641",
-              "supply": "51451522411415964020545"
-            },
-            {
-              "timestamp": "1791929623",
-              "supply": "51088521824184379651998"
-            },
-            {
-              "timestamp": "1791977273",
-              "supply": "51088521824184379651998"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "op": "getTokenDailyPrice",
-      "query": "query getTokenDailyPrice($id: String!, $fromTime: Int!) { token(id: $id) { snapshots: dailyTokenSnapshot( first: 1000 where: { timestamp_gte: $fromTime } ) { timestamp priceUSD basketRate } } }",
-      "variables": {
-        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
-        "fromTime": 1789395437
-      },
-      "data": {
-        "token": {
-          "snapshots": [
-            {
-              "timestamp": "1789427157",
-              "priceUSD": "1.137341316703853335",
-              "basketRate": "1.137497421923807623429376940836905"
-            },
-            {
-              "timestamp": "1789482311",
-              "priceUSD": "1.137424388606811088",
-              "basketRate": "1.137497421923807623429376940836905"
-            },
-            {
-              "timestamp": "1789596749",
-              "priceUSD": "1.137490065219548867",
-              "basketRate": "1.137497421923807623429376940836905"
-            },
-            {
-              "timestamp": "1789689281",
-              "priceUSD": "1.137179507021162455",
-              "basketRate": "1.137497421924080764780587217953093"
-            },
-            {
-              "timestamp": "1789774473",
-              "priceUSD": "1.137411232051114804",
-              "basketRate": "1.137497421924080764780587217953093"
-            },
-            {
-              "timestamp": "1789844021",
-              "priceUSD": "1.137076975860298212",
-              "basketRate": "1.137497421924132121568856091338464"
-            },
-            {
-              "timestamp": "1789921369",
-              "priceUSD": "1.137110512460004426",
-              "basketRate": "1.137497421924132121568856091338464"
-            },
-            {
-              "timestamp": "1790025871",
-              "priceUSD": "1.137260144401680296",
-              "basketRate": "1.137497421924132121568856091338464"
-            },
-            {
-              "timestamp": "1790099561",
-              "priceUSD": "1.137058983180960328",
-              "basketRate": "1.137497421924132121568856091338464"
-            },
-            {
-              "timestamp": "1790207513",
-              "priceUSD": "1.136765337868994403",
-              "basketRate": "1.137497421924263766230497386714611"
-            },
-            {
-              "timestamp": "1790260089",
-              "priceUSD": "1.136940832367694277",
-              "basketRate": "1.137497421924275837349306217580329"
-            },
-            {
-              "timestamp": "1790334661",
-              "priceUSD": "1.137340772594685651",
-              "basketRate": "1.137497421924275837349306217580329"
-            },
-            {
-              "timestamp": "1790462999",
-              "priceUSD": "1.137389677872708078",
-              "basketRate": "1.13749742192430793433368242339899"
-            },
-            {
-              "timestamp": "1790551001",
-              "priceUSD": "1.137444935015901004",
-              "basketRate": "1.13749742192433098812700951043969"
-            },
-            {
-              "timestamp": "1790632303",
-              "priceUSD": "1.137255550978585423",
-              "basketRate": "1.137497421924343413017046030302794"
-            },
-            {
-              "timestamp": "1790703243",
-              "priceUSD": "1.136831477802818069",
-              "basketRate": "1.137497421924353359575485957000107"
-            },
-            {
-              "timestamp": "1790810571",
-              "priceUSD": "1.137311079456645191",
-              "basketRate": "1.137497421924366961719697143317421"
-            },
-            {
-              "timestamp": "1790889937",
-              "priceUSD": "1.136759413990974481",
-              "basketRate": "1.13749742192437600628687909670424"
-            },
-            {
-              "timestamp": "1790964379",
-              "priceUSD": "1.137386305710320367",
-              "basketRate": "1.13749742192437600628687909670424"
-            },
-            {
-              "timestamp": "1791016537",
-              "priceUSD": "1.137427895710041357",
-              "basketRate": "1.13749742192437600628687909670424"
-            },
-            {
-              "timestamp": "1791096385",
-              "priceUSD": "1.137004527616094627",
-              "basketRate": "1.13749742192437600628687909670424"
-            },
-            {
-              "timestamp": "1791237017",
-              "priceUSD": "1.137543108812672644",
-              "basketRate": "1.13749742192437600628687909670424"
-            },
-            {
-              "timestamp": "1791325785",
-              "priceUSD": "1.137479842003526539",
-              "basketRate": "1.13749742192437600628687909670424"
-            },
-            {
-              "timestamp": "1791391771",
-              "priceUSD": "1.137517194532685141",
-              "basketRate": "1.13749742192437600628687909670424"
-            },
-            {
-              "timestamp": "1791492319",
-              "priceUSD": "1.137081559917821028",
-              "basketRate": "1.137497421924423409674008017986131"
-            },
-            {
-              "timestamp": "1791589111",
-              "priceUSD": "1.137134151636003193",
-              "basketRate": "1.137497421924428418644728331195251"
-            },
-            {
-              "timestamp": "1791634155",
-              "priceUSD": "1.137144985769345766",
-              "basketRate": "1.137497421924429746737135926860103"
-            },
-            {
-              "timestamp": "1791732651",
-              "priceUSD": "1.137320622407353641",
-              "basketRate": "1.137497421924429746737135926860103"
-            },
-            {
-              "timestamp": "1791844641",
-              "priceUSD": "1.137186141230061477",
-              "basketRate": "1.137497421924436910115645732193359"
-            },
-            {
-              "timestamp": "1791929623",
-              "priceUSD": "1.135704506132236235",
-              "basketRate": "1.137497421924441657988651170563364"
-            },
-            {
-              "timestamp": "1791977273",
-              "priceUSD": "1.135745843096594741",
-              "basketRate": "1.137497421924441657988651170563364"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "op": "getTokenDailyPrice",
-      "query": "query getTokenDailyPrice($id: String!, $fromTime: Int!) { rtoken(id: $id) { snapshots: dailySnapshots( first: 365 where: { timestamp_gte: $fromTime } ) { timestamp rsrStaked } } }",
-      "variables": {
-        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
-        "fromTime": 1789395437
-      },
-      "data": {
-        "rtoken": {
-          "snapshots": [
-            {
-              "timestamp": "1789427157",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1789482311",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1789596749",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1789689281",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1789774473",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1789844021",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1789921369",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790025871",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790099561",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790207513",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790260089",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790334661",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790462999",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790551001",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790632303",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790703243",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790810571",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790889937",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1790964379",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791016537",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791096385",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791237017",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791325785",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791391771",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791492319",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791589111",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791634155",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791732651",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791844641",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791929623",
-              "rsrStaked": "22830030147282651155249484"
-            },
-            {
-              "timestamp": "1791977273",
-              "rsrStaked": "22830030147282651155249484"
-            }
-          ]
-        }
-      }
-    },
-    {
       "op": "GetRecentTransactions",
       "query": "query GetRecentTransactions($tokenId: String!) { entries( orderBy: timestamp where: { token: $tokenId, type_not: \"TRANSFER\" } orderDirection: desc first: 200 ) { id type amount amountUSD hash from { id } to { id } token { symbol } timestamp } }",
       "variables": {
@@ -1120,6 +474,1128 @@
       },
       "data": {
         "entries": [
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x1a6ac130ece67739466d08991238ad9598bcc9743f6f1a4a4a604eb3a46ee6c3-0x59-BURN",
+            "type": "BURN",
+            "amount": "385588",
+            "amountUSD": "0.000000000000438544875187473330733576",
+            "hash": "0x1a6ac130ece67739466d08991238ad9598bcc9743f6f1a4a4a604eb3a46ee6c3",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795728661"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xf57290d90eb5236f23b4ef92a7ab518b541d7202199be2fe3255e1b35465e85a-0xc0-BURN",
+            "type": "BURN",
+            "amount": "372070",
+            "amountUSD": "0.00000000000042316974275681059461126",
+            "hash": "0xf57290d90eb5236f23b4ef92a7ab518b541d7202199be2fe3255e1b35465e85a",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795708885"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x35b54fb65768cc36ba2ffc30dff8dd1856f08aef75fc2ca65686b15a958a47de-0xa8-BURN",
+            "type": "BURN",
+            "amount": "107321",
+            "amountUSD": "0.000000000000122060364884037062445978",
+            "hash": "0x35b54fb65768cc36ba2ffc30dff8dd1856f08aef75fc2ca65686b15a958a47de",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795690218"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x4ada9f8ce0c4ea56de3659a75658803ffb7b6e0eb529df63fb932256b7a066e5-0x5c-BURN",
+            "type": "BURN",
+            "amount": "51537",
+            "amountUSD": "0.000000000000058615042954152634887945",
+            "hash": "0x4ada9f8ce0c4ea56de3659a75658803ffb7b6e0eb529df63fb932256b7a066e5",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795684907"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xd2175db4c2ffc839891ceb98863b338ffe81ae4aeb8d3dfdfd11fb737be1a47c-0x94-BURN",
+            "type": "BURN",
+            "amount": "43229",
+            "amountUSD": "0.000000000000049166030064017330952407",
+            "hash": "0xd2175db4c2ffc839891ceb98863b338ffe81ae4aeb8d3dfdfd11fb737be1a47c",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795682368"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x9540cbf046a11e4912084071c4e253f434f8c805a2c24f0c93d1e940cefd50fe-0x7a-BURN",
+            "type": "BURN",
+            "amount": "74329",
+            "amountUSD": "0.000000000000084537274714389511493707",
+            "hash": "0x9540cbf046a11e4912084071c4e253f434f8c805a2c24f0c93d1e940cefd50fe",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795680244"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x747dabbf5b44c3113f32bcdb3f7bae60bc35f66d3ab2993ddcebb4b39693ea92-0x6e-BURN",
+            "type": "BURN",
+            "amount": "43331",
+            "amountUSD": "0.000000000000049282038634487778825718",
+            "hash": "0x747dabbf5b44c3113f32bcdb3f7bae60bc35f66d3ab2993ddcebb4b39693ea92",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795676604"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x607e9e4a43f19c6ca996bed2575d21b4373e679aa858ba36ef00193160613fdf-0x6d-BURN",
+            "type": "BURN",
+            "amount": "51827",
+            "amountUSD": "0.000000000000058944871167182231697074",
+            "hash": "0x607e9e4a43f19c6ca996bed2575d21b4373e679aa858ba36ef00193160613fdf",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795674489"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xff8d09861a8b1c6c20af98c10c11408af5b9f9dc0aab2b0a9e9f0780621273ff-0x72-BURN",
+            "type": "BURN",
+            "amount": "160598",
+            "amountUSD": "0.000000000000182654377442397438518276",
+            "hash": "0xff8d09861a8b1c6c20af98c10c11408af5b9f9dc0aab2b0a9e9f0780621273ff",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795671966"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x62cacdcb67cd720380ae945aa0fce403d333923e7345230abf54b1f412928e51-0x4f-BURN",
+            "type": "BURN",
+            "amount": "44056",
+            "amountUSD": "0.000000000000050106609376220510361648",
+            "hash": "0x62cacdcb67cd720380ae945aa0fce403d333923e7345230abf54b1f412928e51",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795664194"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x04bb52789aef18c66152e14bfc28ff534f41c2bbd0285f8b483f8c75f06f4d24-0x5f-BURN",
+            "type": "BURN",
+            "amount": "64906",
+            "amountUSD": "0.000000000000073820128630934860397336",
+            "hash": "0x04bb52789aef18c66152e14bfc28ff534f41c2bbd0285f8b483f8c75f06f4d24",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795662074"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x011d2564eac471e7293d62c5edec4f26c843b9d284a5b40d12ea6fa011c1264d-0x55-BURN",
+            "type": "BURN",
+            "amount": "69099",
+            "amountUSD": "0.000000000000078588991283840753067444",
+            "hash": "0x011d2564eac471e7293d62c5edec4f26c843b9d284a5b40d12ea6fa011c1264d",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795658960"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xcc9a67a09462bae786416fc5e2c5518e21ed322749c21c103e8f201b6f61b29c-0x58-BURN",
+            "type": "BURN",
+            "amount": "69930",
+            "amountUSD": "0.00000000000007953412002484674186279",
+            "hash": "0xcc9a67a09462bae786416fc5e2c5518e21ed322749c21c103e8f201b6f61b29c",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795655657"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xcf5b995c922bc848af12104f5d3f04057d29622cf03b47342f2d7930cecda695-0x39-BURN",
+            "type": "BURN",
+            "amount": "460763",
+            "amountUSD": "0.000000000000524043754397375365664589",
+            "hash": "0xcf5b995c922bc848af12104f5d3f04057d29622cf03b47342f2d7930cecda695",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795652327"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x9dc3c77fc80d28e24935737f3f311d488877bf4738d8e37e7647b2ab8a463346-0x5b-BURN",
+            "type": "BURN",
+            "amount": "96115",
+            "amountUSD": "0.000000000000109312518905464440387795",
+            "hash": "0x9dc3c77fc80d28e24935737f3f311d488877bf4738d8e37e7647b2ab8a463346",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795630698"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xc6d67269cee571bc007a48bb45377de6c10be31d646836198043c17fa8d06980-0x6b-BURN",
+            "type": "BURN",
+            "amount": "1674045",
+            "amountUSD": "0.000000000001903907565937482984532215",
+            "hash": "0xc6d67269cee571bc007a48bb45377de6c10be31d646836198043c17fa8d06980",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795626253"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xe2f29f398c3a418f918d0cd5be60720d091f3c7caa5a6f3c1aa32e399a282d62-0x51-BURN",
+            "type": "BURN",
+            "amount": "245300",
+            "amountUSD": "0.0000000000002789913305462220113",
+            "hash": "0xe2f29f398c3a418f918d0cd5be60720d091f3c7caa5a6f3c1aa32e399a282d62",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795552259"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x445509eb07d047fa91b207a4fe750d0084201b8f02723077966806653fd98ad7-0xe4-MINT",
+            "type": "MINT",
+            "amount": "44956772329062312",
+            "amountUSD": "0.05113203491527531154492878712575483",
+            "hash": "0x445509eb07d047fa91b207a4fe750d0084201b8f02723077966806653fd98ad7",
+            "from": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "to": {
+              "id": "0xa1e1a94977ec3159db546bf01d7a8d17dd3ebbed"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795541925"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x445509eb07d047fa91b207a4fe750d0084201b8f02723077966806653fd98ad7-0xe0-BURN",
+            "type": "BURN",
+            "amount": "48696",
+            "amountUSD": "0.000000000000055384882927296669455856",
+            "hash": "0x445509eb07d047fa91b207a4fe750d0084201b8f02723077966806653fd98ad7",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795541925"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x41cda9bd98e39b1745b58e4ef34fe4ab1fbf861d83f2c97e82967544028566e0-0x6d-REDEEM",
+            "type": "REDEEM",
+            "amount": "30016138323079582471",
+            "amountUSD": "34.13915530953888715055821465161112",
+            "hash": "0x41cda9bd98e39b1745b58e4ef34fe4ab1fbf861d83f2c97e82967544028566e0",
+            "from": {
+              "id": "0xd0f46966163b8df334d5f76744065e7578bbde49"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795539888"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x41cda9bd98e39b1745b58e4ef34fe4ab1fbf861d83f2c97e82967544028566e0-0x6a-BURN",
+            "type": "BURN",
+            "amount": "2318732",
+            "amountUSD": "0.000000000002637233045009373684916952",
+            "hash": "0x41cda9bd98e39b1745b58e4ef34fe4ab1fbf861d83f2c97e82967544028566e0",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795539888"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x1af7d482156f981a53ddcc026db387fed318ce07b66a9655f38c46b4e2d8a4a8-0x3b-BURN",
+            "type": "BURN",
+            "amount": "14467330",
+            "amountUSD": "0.00000000001645887208657862929388064",
+            "hash": "0x1af7d482156f981a53ddcc026db387fed318ce07b66a9655f38c46b4e2d8a4a8",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795448018"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xb62f63328bc89699552a49831b85e7c2f1ac368866da1b295333c61210bc2209-0x3e-BURN",
+            "type": "BURN",
+            "amount": "132728",
+            "amountUSD": "0.000000000000150924904628386585286496",
+            "hash": "0xb62f63328bc89699552a49831b85e7c2f1ac368866da1b295333c61210bc2209",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795025178"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xbbb151593ca09026f82a779a73fcab5be69684e21c4de95be15d30971c91d2ae-0x5e-BURN",
+            "type": "BURN",
+            "amount": "5583354",
+            "amountUSD": "0.000000000006348844310044511188856418",
+            "hash": "0xbbb151593ca09026f82a779a73fcab5be69684e21c4de95be15d30971c91d2ae",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1795022109"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xb87e7303490feb3fc08fa3718d3248219a62cbb4fbfa8368f9aa78906696d845-0x3c-BURN",
+            "type": "BURN",
+            "amount": "872343",
+            "amountUSD": "0.000000000000992145777418765967028147",
+            "hash": "0xb87e7303490feb3fc08fa3718d3248219a62cbb4fbfa8368f9aa78906696d845",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794901908"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xd205fc762878c2c072ed7ff3b755c77b2dcbc96d96b53c15c02ab9d38ae611b7-0x38-MINT",
+            "type": "MINT",
+            "amount": "1795255165686757870",
+            "amountUSD": "2.041805610895420598392038929267496",
+            "hash": "0xd205fc762878c2c072ed7ff3b755c77b2dcbc96d96b53c15c02ab9d38ae611b7",
+            "from": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "to": {
+              "id": "0xa1e1a94977ec3159db546bf01d7a8d17dd3ebbed"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794884538"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xd205fc762878c2c072ed7ff3b755c77b2dcbc96d96b53c15c02ab9d38ae611b7-0x34-BURN",
+            "type": "BURN",
+            "amount": "2076297",
+            "amountUSD": "0.000000000002361509031734210615742702",
+            "hash": "0xd205fc762878c2c072ed7ff3b755c77b2dcbc96d96b53c15c02ab9d38ae611b7",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794884538"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x19a18fdbd84a0fef47a3afcdf8eb3107c7404fb29dd423c9826a1450481eaa1e-0x3d-REDEEM",
+            "type": "REDEEM",
+            "amount": "1198632032289020995733",
+            "amountUSD": "1363.179228475055379311936731524695",
+            "hash": "0x19a18fdbd84a0fef47a3afcdf8eb3107c7404fb29dd423c9826a1450481eaa1e",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794844535"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x19a18fdbd84a0fef47a3afcdf8eb3107c7404fb29dd423c9826a1450481eaa1e-0x3a-BURN",
+            "type": "BURN",
+            "amount": "9219036",
+            "amountUSD": "0.0000000000104846174999714057818113",
+            "hash": "0x19a18fdbd84a0fef47a3afcdf8eb3107c7404fb29dd423c9826a1450481eaa1e",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794844535"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xe351dc02f25c853009f3d5e419f37be1e423141cd11842b85e9f6fedb0e32ff7-0x7-BURN",
+            "type": "BURN",
+            "amount": "14257256",
+            "amountUSD": "0.000000000016215266838175199296639592",
+            "hash": "0xe351dc02f25c853009f3d5e419f37be1e423141cd11842b85e9f6fedb0e32ff7",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794686202"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x04c0ce39147981c900214cce8994746707adcb62790742ce2df557385fcbac56-0xad-MINT",
+            "type": "MINT",
+            "amount": "190906973725378336",
+            "amountUSD": "0.2170710679342137376421860271831571",
+            "hash": "0x04c0ce39147981c900214cce8994746707adcb62790742ce2df557385fcbac56",
+            "from": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "to": {
+              "id": "0xa1e1a94977ec3159db546bf01d7a8d17dd3ebbed"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794486876"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x04c0ce39147981c900214cce8994746707adcb62790742ce2df557385fcbac56-0xa9-BURN",
+            "type": "BURN",
+            "amount": "5294219",
+            "amountUSD": "0.000000000006019799846267811273672821",
+            "hash": "0x04c0ce39147981c900214cce8994746707adcb62790742ce2df557385fcbac56",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794486876"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xddb1d928458a2dfee54466f49c0cfdf67a5c41ef5b1655b28e8f24d7a9f78a21-0x205-REDEEM",
+            "type": "REDEEM",
+            "amount": "127462222790321013489",
+            "amountUSD": "144.9311162152770687276614106056334",
+            "hash": "0xddb1d928458a2dfee54466f49c0cfdf67a5c41ef5b1655b28e8f24d7a9f78a21",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794423094"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xddb1d928458a2dfee54466f49c0cfdf67a5c41ef5b1655b28e8f24d7a9f78a21-0x202-BURN",
+            "type": "BURN",
+            "amount": "2828593",
+            "amountUSD": "0.000000000003216256015581185269070287",
+            "hash": "0xddb1d928458a2dfee54466f49c0cfdf67a5c41ef5b1655b28e8f24d7a9f78a21",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794423094"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xc2ad1a6396fb6b8dded8d3fa0fdbdd786c21f0f7a4e88e0bfb3d6037c74c9e65-0x41-BURN",
+            "type": "BURN",
+            "amount": "60281950",
+            "amountUSD": "0.0000000000685633288805953308045821",
+            "hash": "0xc2ad1a6396fb6b8dded8d3fa0fdbdd786c21f0f7a4e88e0bfb3d6037c74c9e65",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1794390836"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x758dac9ec98bbd6bfb06d59eb84d7df6d30f48253a56481726172020e5551a0d-0x5b5-BURN",
+            "type": "BURN",
+            "amount": "20836121",
+            "amountUSD": "0.000000000023694335192577025955159929",
+            "hash": "0x758dac9ec98bbd6bfb06d59eb84d7df6d30f48253a56481726172020e5551a0d",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793890905"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xc2e97cab7b3adbf10114f4f08ef32f3eae5912d64cfe989e42acb6e19bd2178b-0xf8-BURN",
+            "type": "BURN",
+            "amount": "967216",
+            "amountUSD": "0.000000000001099864792466854289847776",
+            "hash": "0xc2e97cab7b3adbf10114f4f08ef32f3eae5912d64cfe989e42acb6e19bd2178b",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793768387"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x7775a4140fabba5dc45e0db896b03f482a8d6b4fd2699fb460e4f7b42bc6e946-0x182-MINT",
+            "type": "MINT",
+            "amount": "132364041121896992",
+            "amountUSD": "0.1505171012665313664898540800168277",
+            "hash": "0x7775a4140fabba5dc45e0db896b03f482a8d6b4fd2699fb460e4f7b42bc6e946",
+            "from": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "to": {
+              "id": "0xa1e1a94977ec3159db546bf01d7a8d17dd3ebbed"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793763097"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x7775a4140fabba5dc45e0db896b03f482a8d6b4fd2699fb460e4f7b42bc6e946-0x17f-BURN",
+            "type": "BURN",
+            "amount": "30797733",
+            "amountUSD": "0.000000000035024520432044261965634796",
+            "hash": "0x7775a4140fabba5dc45e0db896b03f482a8d6b4fd2699fb460e4f7b42bc6e946",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793763097"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xbda11e013689660efb81bdcc843664d86e1ae0fa6188e302bab78fa76db9f9eb-0x3bc-REDEEM",
+            "type": "REDEEM",
+            "amount": "88375058122060318497",
+            "amountUSD": "100.5004529042413332426239359560243",
+            "hash": "0xbda11e013689660efb81bdcc843664d86e1ae0fa6188e302bab78fa76db9f9eb",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793609511"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xbda11e013689660efb81bdcc843664d86e1ae0fa6188e302bab78fa76db9f9eb-0x3b9-BURN",
+            "type": "BURN",
+            "amount": "4958489",
+            "amountUSD": "0.000000000005638812588190023521902729",
+            "hash": "0xbda11e013689660efb81bdcc843664d86e1ae0fa6188e302bab78fa76db9f9eb",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793609511"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8b8058326f8b489d0005521e63be34a62c3668b82c0a5fa3dd2be64410565174-0x81-MINT",
+            "type": "MINT",
+            "amount": "844542758816024420",
+            "amountUSD": "0.9603997747868944534897640715866424",
+            "hash": "0x8b8058326f8b489d0005521e63be34a62c3668b82c0a5fa3dd2be64410565174",
+            "from": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "to": {
+              "id": "0xa1e1a94977ec3159db546bf01d7a8d17dd3ebbed"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793587127"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8b8058326f8b489d0005521e63be34a62c3668b82c0a5fa3dd2be64410565174-0x7e-BURN",
+            "type": "BURN",
+            "amount": "12376262",
+            "amountUSD": "0.000000000014074570353233707706431434",
+            "hash": "0x8b8058326f8b489d0005521e63be34a62c3668b82c0a5fa3dd2be64410565174",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793587127"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xa8ae6ca428f268c40ae9d7c14d039badc3a8074202d2c0be034d66b5d2483787-0x131-REDEEM",
+            "type": "REDEEM",
+            "amount": "48524794771236961269",
+            "amountUSD": "55.19158861193659673977119266597325",
+            "hash": "0xa8ae6ca428f268c40ae9d7c14d039badc3a8074202d2c0be034d66b5d2483787",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793533641"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xa8ae6ca428f268c40ae9d7c14d039badc3a8074202d2c0be034d66b5d2483787-0x12e-BURN",
+            "type": "BURN",
+            "amount": "84192343",
+            "amountUSD": "0.000000000095759480921810997654790769",
+            "hash": "0xa8ae6ca428f268c40ae9d7c14d039badc3a8074202d2c0be034d66b5d2483787",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793533641"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xfd122e006ba971b4c863efd466973263d0f40f7608c12636a02026b5b101f232-0x106-REDEEM",
+            "type": "REDEEM",
+            "amount": "3390447963845388235",
+            "amountUSD": "3.855966435267474412385364500561786",
+            "hash": "0xfd122e006ba971b4c863efd466973263d0f40f7608c12636a02026b5b101f232",
+            "from": {
+              "id": "0x3a82073427672fd9956389a750c60325de417b61"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793237269"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xfd122e006ba971b4c863efd466973263d0f40f7608c12636a02026b5b101f232-0x103-BURN",
+            "type": "BURN",
+            "amount": "198415",
+            "amountUSD": "0.000000000000225657962727100362433695",
+            "hash": "0xfd122e006ba971b4c863efd466973263d0f40f7608c12636a02026b5b101f232",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793237269"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x2b3ae8cafa55d37af9ca51676565d15bd66c415dc0250ca06078c02e76fbe7ad-0x2c-REDEEM",
+            "type": "REDEEM",
+            "amount": "1000000000000000000",
+            "amountUSD": "1.137302939430488433",
+            "hash": "0x2b3ae8cafa55d37af9ca51676565d15bd66c415dc0250ca06078c02e76fbe7ad",
+            "from": {
+              "id": "0x3a82073427672fd9956389a750c60325de417b61"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793236677"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x2b3ae8cafa55d37af9ca51676565d15bd66c415dc0250ca06078c02e76fbe7ad-0x29-BURN",
+            "type": "BURN",
+            "amount": "19446",
+            "amountUSD": "0.000000000000022115992960165278068118",
+            "hash": "0x2b3ae8cafa55d37af9ca51676565d15bd66c415dc0250ca06078c02e76fbe7ad",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793236677"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x0f45adb4352b4682777055c35e7095a7bf6366e4e5f3df93ee11a14abe7b09d1-0x12a-REDEEM",
+            "type": "REDEEM",
+            "amount": "1",
+            "amountUSD": "0.000000000000000001137302939430488433",
+            "hash": "0x0f45adb4352b4682777055c35e7095a7bf6366e4e5f3df93ee11a14abe7b09d1",
+            "from": {
+              "id": "0x3a82073427672fd9956389a750c60325de417b61"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793236619"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x0f45adb4352b4682777055c35e7095a7bf6366e4e5f3df93ee11a14abe7b09d1-0x127-BURN",
+            "type": "BURN",
+            "amount": "163638236",
+            "amountUSD": "0.000000000186106246806019971794524188",
+            "hash": "0x0f45adb4352b4682777055c35e7095a7bf6366e4e5f3df93ee11a14abe7b09d1",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1793236619"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xee31a369ecd35312537547991626a3326d13f2c437c59896d338da99acc88783-0x2d3-REDEEM",
+            "type": "REDEEM",
+            "amount": "88413480179285743757",
+            "amountUSD": "100.4949885740887487797828601940489",
+            "hash": "0xee31a369ecd35312537547991626a3326d13f2c437c59896d338da99acc88783",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792848987"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xee31a369ecd35312537547991626a3326d13f2c437c59896d338da99acc88783-0x2d0-BURN",
+            "type": "BURN",
+            "amount": "2700586",
+            "amountUSD": "0.000000000003069615161206252717205252",
+            "hash": "0xee31a369ecd35312537547991626a3326d13f2c437c59896d338da99acc88783",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792848987"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xcb15e2c94545ba7552faa0d49dbe35e10a8641bebb61ba8381b72c972334be82-0x112-REDEEM",
+            "type": "REDEEM",
+            "amount": "121647895939224946767",
+            "amountUSD": "138.2786231797687641829044799859569",
+            "hash": "0xcb15e2c94545ba7552faa0d49dbe35e10a8641bebb61ba8381b72c972334be82",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792843837"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xcb15e2c94545ba7552faa0d49dbe35e10a8641bebb61ba8381b72c972334be82-0x10f-BURN",
+            "type": "BURN",
+            "amount": "40966542",
+            "amountUSD": "0.000000000046567159920515947528315926",
+            "hash": "0xcb15e2c94545ba7552faa0d49dbe35e10a8641bebb61ba8381b72c972334be82",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792843837"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x35bb950b7d4d5f7392dd3f2f4691e4780f8a599f533de84d69108fb12361802a-0x2c-REDEEM",
+            "type": "REDEEM",
+            "amount": "64587131269419206579",
+            "amountUSD": "73.43370960890862714417819195733258",
+            "hash": "0x35bb950b7d4d5f7392dd3f2f4691e4780f8a599f533de84d69108fb12361802a",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792769227"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x35bb950b7d4d5f7392dd3f2f4691e4780f8a599f533de84d69108fb12361802a-0x29-BURN",
+            "type": "BURN",
+            "amount": "2334789",
+            "amountUSD": "0.000000000002654587904034275771781897",
+            "hash": "0x35bb950b7d4d5f7392dd3f2f4691e4780f8a599f533de84d69108fb12361802a",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792769227"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x12392fc0e3f8d4fc920b362877b7760e53b80ee4e8c3ac1d36adc048f670bb9c-0x23f-REDEEM",
+            "type": "REDEEM",
+            "amount": "48542045121928416653",
+            "amountUSD": "55.19090838113594808521367088187852",
+            "hash": "0x12392fc0e3f8d4fc920b362877b7760e53b80ee4e8c3ac1d36adc048f670bb9c",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792765161"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x12392fc0e3f8d4fc920b362877b7760e53b80ee4e8c3ac1d36adc048f670bb9c-0x23c-BURN",
+            "type": "BURN",
+            "amount": "37461713",
+            "amountUSD": "0.000000000042592889623626814829625811",
+            "hash": "0x12392fc0e3f8d4fc920b362877b7760e53b80ee4e8c3ac1d36adc048f670bb9c",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792765161"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x312d704303e4bc00491a9e936805f059b56f95af5a26716cdc0c5bc73df38fe4-0x104-REDEEM",
+            "type": "REDEEM",
+            "amount": "56459255005397104598",
+            "amountUSD": "64.13245416344470080744521101802166",
+            "hash": "0x312d704303e4bc00491a9e936805f059b56f95af5a26716cdc0c5bc73df38fe4",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792702387"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x312d704303e4bc00491a9e936805f059b56f95af5a26716cdc0c5bc73df38fe4-0x101-BURN",
+            "type": "BURN",
+            "amount": "6484611",
+            "amountUSD": "0.000000000007365914015080693082974677",
+            "hash": "0x312d704303e4bc00491a9e936805f059b56f95af5a26716cdc0c5bc73df38fe4",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792702387"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xabaa085fe92ea086b9e12a43ab6d7fd91508e5d9c9d3e22a0a27a2f68f8a428c-0x1d1-REDEEM",
+            "type": "REDEEM",
+            "amount": "131307998373590781414",
+            "amountUSD": "149.1632604548643183646529184402726",
+            "hash": "0xabaa085fe92ea086b9e12a43ab6d7fd91508e5d9c9d3e22a0a27a2f68f8a428c",
+            "from": {
+              "id": "0xb26fd0fe37d5711ee2959b0be9e9c8bc965eeeea"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792691965"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xabaa085fe92ea086b9e12a43ab6d7fd91508e5d9c9d3e22a0a27a2f68f8a428c-0x1ce-BURN",
+            "type": "BURN",
+            "amount": "61107863",
+            "amountUSD": "0.000000000069417310425946020474154298",
+            "hash": "0xabaa085fe92ea086b9e12a43ab6d7fd91508e5d9c9d3e22a0a27a2f68f8a428c",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792691965"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xb07eb0d5d82002ca5141b1e7d111c02efcba993a64d3dda9d2a442e10fc8f652-0x43b-BURN",
+            "type": "BURN",
+            "amount": "442085184",
+            "amountUSD": "0.000000000502855749353273552592454656",
+            "hash": "0xb07eb0d5d82002ca5141b1e7d111c02efcba993a64d3dda9d2a442e10fc8f652",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792599423"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x3e087538589b3f71688fafdd68a0ed40fd99ecbc84fc758d11de8b906b5ecbbb-0xb7-MINT",
+            "type": "MINT",
+            "amount": "543685352826013156",
+            "amountUSD": "0.6181512252091135410095324286378741",
+            "hash": "0x3e087538589b3f71688fafdd68a0ed40fd99ecbc84fc758d11de8b906b5ecbbb",
+            "from": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "to": {
+              "id": "0xa1e1a94977ec3159db546bf01d7a8d17dd3ebbed"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792122171"
+          },
+          {
+            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x3e087538589b3f71688fafdd68a0ed40fd99ecbc84fc758d11de8b906b5ecbbb-0xb4-BURN",
+            "type": "BURN",
+            "amount": "284862188",
+            "amountUSD": "0.000000000323912037213598822343669704",
+            "hash": "0x3e087538589b3f71688fafdd68a0ed40fd99ecbc84fc758d11de8b906b5ecbbb",
+            "from": {
+              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
+            },
+            "to": {
+              "id": "0x0000000000000000000000000000000000000000"
+            },
+            "token": {
+              "symbol": "hyUSD"
+            },
+            "timestamp": "1792122171"
+          },
           {
             "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xea7706ef8d43485dcbc4f47bfbc23e2fefa1b065bc55fb43f5e482c62fa15aca-0x2b9-REDEEM",
             "type": "REDEEM",
@@ -3393,1128 +3869,586 @@
               "symbol": "hyUSD"
             },
             "timestamp": "1780501765"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x6f29c4fb09170dea7cf8bbc7a563e2acd9966275dd091aeb97b5ac8ad58e691f-0x359-BURN",
-            "type": "BURN",
-            "amount": "241324114731751",
-            "amountUSD": "0.00027431478951858786865331608009352",
-            "hash": "0x6f29c4fb09170dea7cf8bbc7a563e2acd9966275dd091aeb97b5ac8ad58e691f",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1780501765"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xb6eda703e1d5afa53cf2e6f3442e0a6bcfb66ad442c5edd722ad0d7a65501a31-0x2a3-REDEEM",
-            "type": "REDEEM",
-            "amount": "88439153301959112878",
-            "amountUSD": "100.5431682602512912312431778379188",
-            "hash": "0xb6eda703e1d5afa53cf2e6f3442e0a6bcfb66ad442c5edd722ad0d7a65501a31",
-            "from": {
-              "id": "0xf38274900789a082dc526bda85f05bdbb1d53bdb"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1780221829"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xb6eda703e1d5afa53cf2e6f3442e0a6bcfb66ad442c5edd722ad0d7a65501a31-0x2a0-BURN",
-            "type": "BURN",
-            "amount": "303575878079851",
-            "amountUSD": "0.000345124070617485816134030952164168",
-            "hash": "0xb6eda703e1d5afa53cf2e6f3442e0a6bcfb66ad442c5edd722ad0d7a65501a31",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1780221829"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xa453453e23a71626d13d3c1e13ed61ee21fb5b6e9fae56fa50e27afda8599887-0x1d6-REDEEM",
-            "type": "REDEEM",
-            "amount": "22053134956296638287",
-            "amountUSD": "25.07008240453229898000492898723965",
-            "hash": "0xa453453e23a71626d13d3c1e13ed61ee21fb5b6e9fae56fa50e27afda8599887",
-            "from": {
-              "id": "0xf38274900789a082dc526bda85f05bdbb1d53bdb"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1779963051"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xa453453e23a71626d13d3c1e13ed61ee21fb5b6e9fae56fa50e27afda8599887-0x1d3-BURN",
-            "type": "BURN",
-            "amount": "2756767180561102",
-            "amountUSD": "0.003133902754585190908792632614485662",
-            "hash": "0xa453453e23a71626d13d3c1e13ed61ee21fb5b6e9fae56fa50e27afda8599887",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1779963051"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x35523ea505f69738f161670ce1cf99386d90e690ffd7ada01ad3ee3dcaf01c0d-0x186-REDEEM",
-            "type": "REDEEM",
-            "amount": "88575545947088510110",
-            "amountUSD": "100.7234065057277979720384455088642",
-            "hash": "0x35523ea505f69738f161670ce1cf99386d90e690ffd7ada01ad3ee3dcaf01c0d",
-            "from": {
-              "id": "0xf38274900789a082dc526bda85f05bdbb1d53bdb"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778913257"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x35523ea505f69738f161670ce1cf99386d90e690ffd7ada01ad3ee3dcaf01c0d-0x183-BURN",
-            "type": "BURN",
-            "amount": "118238958819175",
-            "amountUSD": "0.000134455064167168556392735622291875",
-            "hash": "0x35523ea505f69738f161670ce1cf99386d90e690ffd7ada01ad3ee3dcaf01c0d",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778913257"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x5733729ee98a78eeb2bf36073081d713f5040dc67e6e8ff81264687eec1d8caa-0x144-REDEEM",
-            "type": "REDEEM",
-            "amount": "88701476318721964376",
-            "amountUSD": "100.8714500023901754670323059868867",
-            "hash": "0x5733729ee98a78eeb2bf36073081d713f5040dc67e6e8ff81264687eec1d8caa",
-            "from": {
-              "id": "0xf38274900789a082dc526bda85f05bdbb1d53bdb"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778887455"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x5733729ee98a78eeb2bf36073081d713f5040dc67e6e8ff81264687eec1d8caa-0x141-BURN",
-            "type": "BURN",
-            "amount": "98505191326698",
-            "amountUSD": "0.000112020249202883408478482916514002",
-            "hash": "0x5733729ee98a78eeb2bf36073081d713f5040dc67e6e8ff81264687eec1d8caa",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778887455"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8b8426aad5071407fe1844f8e01434eaf365302652963f8d9bdda16420c67526-0xa8-REDEEM",
-            "type": "REDEEM",
-            "amount": "44169108354668447466",
-            "amountUSD": "50.22937911153626867923851914313439",
-            "hash": "0x8b8426aad5071407fe1844f8e01434eaf365302652963f8d9bdda16420c67526",
-            "from": {
-              "id": "0xf38274900789a082dc526bda85f05bdbb1d53bdb"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778866527"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8b8426aad5071407fe1844f8e01434eaf365302652963f8d9bdda16420c67526-0xa5-BURN",
-            "type": "BURN",
-            "amount": "129555097727753",
-            "amountUSD": "0.000147330846422024956446106859192176",
-            "hash": "0x8b8426aad5071407fe1844f8e01434eaf365302652963f8d9bdda16420c67526",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778866527"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xe7182b4ddc62d7202c5b3594085e18f70b77d446ff4c8472c1e393f479325a37-0x229-REDEEM",
-            "type": "REDEEM",
-            "amount": "88618577311605926607",
-            "amountUSD": "100.80957686175554682836528612214",
-            "hash": "0xe7182b4ddc62d7202c5b3594085e18f70b77d446ff4c8472c1e393f479325a37",
-            "from": {
-              "id": "0xf38274900789a082dc526bda85f05bdbb1d53bdb"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778839745"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xe7182b4ddc62d7202c5b3594085e18f70b77d446ff4c8472c1e393f479325a37-0x226-BURN",
-            "type": "BURN",
-            "amount": "3288813079321189",
-            "amountUSD": "0.003741245514899004405793923227058093",
-            "hash": "0xe7182b4ddc62d7202c5b3594085e18f70b77d446ff4c8472c1e393f479325a37",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778839745"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xa169efe49d54500e3ab78101675de5c7e9d560255653a0d47fa0698648289dd1-0x149-REDEEM",
-            "type": "REDEEM",
-            "amount": "107839411904084752257",
-            "amountUSD": "122.6987362113780940477361337488869",
-            "hash": "0xa169efe49d54500e3ab78101675de5c7e9d560255653a0d47fa0698648289dd1",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778342849"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xa169efe49d54500e3ab78101675de5c7e9d560255653a0d47fa0698648289dd1-0x146-BURN",
-            "type": "BURN",
-            "amount": "9625649450605812",
-            "amountUSD": "0.01095197944749124581165830241475411",
-            "hash": "0xa169efe49d54500e3ab78101675de5c7e9d560255653a0d47fa0698648289dd1",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1778342849"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x67cf9d0f3cad6431640ee00a79ec98da8776b2d79156fe266386a7a1c0d80faf-0xfb-REDEEM",
-            "type": "REDEEM",
-            "amount": "107848325908856554894",
-            "amountUSD": "122.6381389452412453670632066221059",
-            "hash": "0x67cf9d0f3cad6431640ee00a79ec98da8776b2d79156fe266386a7a1c0d80faf",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1777627267"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x67cf9d0f3cad6431640ee00a79ec98da8776b2d79156fe266386a7a1c0d80faf-0xf8-BURN",
-            "type": "BURN",
-            "amount": "275984035143",
-            "amountUSD": "0.000000313831189898480507180607307434",
-            "hash": "0x67cf9d0f3cad6431640ee00a79ec98da8776b2d79156fe266386a7a1c0d80faf",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1777627267"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xbebc825d59d4bed159475ea3b0d2b780aba4fbe3091d7da92fa43cee96daf9ba-0x182-REDEEM",
-            "type": "REDEEM",
-            "amount": "1684790773237030265801",
-            "amountUSD": "1915.835069303895932480555473360967",
-            "hash": "0xbebc825d59d4bed159475ea3b0d2b780aba4fbe3091d7da92fa43cee96daf9ba",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1777627253"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xbebc825d59d4bed159475ea3b0d2b780aba4fbe3091d7da92fa43cee96daf9ba-0x17f-BURN",
-            "type": "BURN",
-            "amount": "7222137539743293",
-            "amountUSD": "0.008212547571940992506376220026817134",
-            "hash": "0xbebc825d59d4bed159475ea3b0d2b780aba4fbe3091d7da92fa43cee96daf9ba",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1777627253"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8c51fa1a3d64315827939ec2f88ef9e403cdfd3a4286a2eb43d1006875880b1d-0x16f-REDEEM",
-            "type": "REDEEM",
-            "amount": "144846589707300103354",
-            "amountUSD": "164.8340889321650341736287052022121",
-            "hash": "0x8c51fa1a3d64315827939ec2f88ef9e403cdfd3a4286a2eb43d1006875880b1d",
-            "from": {
-              "id": "0xc57775a3e13c7941eccfbaf740392c650b51453d"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1777321367"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8c51fa1a3d64315827939ec2f88ef9e403cdfd3a4286a2eb43d1006875880b1d-0x16c-BURN",
-            "type": "BURN",
-            "amount": "11827370221966260",
-            "amountUSD": "0.01345943869952895209531349136022454",
-            "hash": "0x8c51fa1a3d64315827939ec2f88ef9e403cdfd3a4286a2eb43d1006875880b1d",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1777321367"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xc348e306294277aa116e7af7cb546c8c3a5ba835321d98929729e8c9d526cc66-0x17b-WITHDRAW",
-            "type": "WITHDRAW",
-            "amount": "6455211366445586341524",
-            "amountUSD": "12.4172445844947298865555664",
-            "hash": "0xc348e306294277aa116e7af7cb546c8c3a5ba835321d98929729e8c9d526cc66",
-            "from": {
-              "id": "0xc6f42a3f3444b589fdd9e622467140df9c9819c8"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1777258253"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x969c78613ce2c0edbc19a4a584def14cccb12c6d41c83fd60c14af5aabef1f08-0x66-REDEEM",
-            "type": "REDEEM",
-            "amount": "180832345656908513675",
-            "amountUSD": "205.5552839161905948663591619639662",
-            "hash": "0x969c78613ce2c0edbc19a4a584def14cccb12c6d41c83fd60c14af5aabef1f08",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776976777"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x969c78613ce2c0edbc19a4a584def14cccb12c6d41c83fd60c14af5aabef1f08-0x63-BURN",
-            "type": "BURN",
-            "amount": "18935277691411130",
-            "amountUSD": "0.02152406068588330320628951331386066",
-            "hash": "0x969c78613ce2c0edbc19a4a584def14cccb12c6d41c83fd60c14af5aabef1f08",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776976777"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xc473d4e1887c9eb30e264bbeb6744539e3e0f47b4150750772d01f6b5f7b3feb-0xec-WITHDRAW",
-            "type": "WITHDRAW",
-            "amount": "83509533704959331927344",
-            "amountUSD": "147.9204370515944646429044272",
-            "hash": "0xc473d4e1887c9eb30e264bbeb6744539e3e0f47b4150750772d01f6b5f7b3feb",
-            "from": {
-              "id": "0x6366c9d49dc2df3518e33d1463e607b9b2c01148"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776724863"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x7441a461abe8034fc6d46e3a5d5fd2152debe55bae0d8a254a585ffbfa8acd05-0x2a3-REDEEM",
-            "type": "REDEEM",
-            "amount": "140256846817461533660",
-            "amountUSD": "159.4310104414863692106219832138935",
-            "hash": "0x7441a461abe8034fc6d46e3a5d5fd2152debe55bae0d8a254a585ffbfa8acd05",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776610087"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x7441a461abe8034fc6d46e3a5d5fd2152debe55bae0d8a254a585ffbfa8acd05-0x2a0-BURN",
-            "type": "BURN",
-            "amount": "3517439851602674",
-            "amountUSD": "0.003998300278616770733104057005894738",
-            "hash": "0x7441a461abe8034fc6d46e3a5d5fd2152debe55bae0d8a254a585ffbfa8acd05",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776610087"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xe8a437abe4a6b5ae3bbda590b0623ff5a10f52589a775b020d203f047c4dc976-0x18d-REDEEM",
-            "type": "REDEEM",
-            "amount": "107910211200819290930",
-            "amountUSD": "122.6811247631094687716954082484069",
-            "hash": "0xe8a437abe4a6b5ae3bbda590b0623ff5a10f52589a775b020d203f047c4dc976",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776556173"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xe8a437abe4a6b5ae3bbda590b0623ff5a10f52589a775b020d203f047c4dc976-0x18a-BURN",
-            "type": "BURN",
-            "amount": "8541033107934405",
-            "amountUSD": "0.009710142688631805120539923079052915",
-            "hash": "0xe8a437abe4a6b5ae3bbda590b0623ff5a10f52589a775b020d203f047c4dc976",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776556173"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x637c3d52c513c68e584599b7e5109c3ce6f37fd32c6c52382440d06a31e94c5c-0x328-REDEEM",
-            "type": "REDEEM",
-            "amount": "108096996590205647623",
-            "amountUSD": "122.9100683595466308635941502246361",
-            "hash": "0x637c3d52c513c68e584599b7e5109c3ce6f37fd32c6c52382440d06a31e94c5c",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776437649"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x637c3d52c513c68e584599b7e5109c3ce6f37fd32c6c52382440d06a31e94c5c-0x325-BURN",
-            "type": "BURN",
-            "amount": "154133673081",
-            "amountUSD": "0.0000001752553807457980319306471133",
-            "hash": "0x637c3d52c513c68e584599b7e5109c3ce6f37fd32c6c52382440d06a31e94c5c",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776437649"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x5620146ae38b9b09a81586291236071d72c06726ea43e69d7855f7896cb77c7d-0x46f-REDEEM",
-            "type": "REDEEM",
-            "amount": "2170934952883444249610",
-            "amountUSD": "2468.429020970689398192141969308004",
-            "hash": "0x5620146ae38b9b09a81586291236071d72c06726ea43e69d7855f7896cb77c7d",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776437647"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x5620146ae38b9b09a81586291236071d72c06726ea43e69d7855f7896cb77c7d-0x46c-BURN",
-            "type": "BURN",
-            "amount": "29131890253348284",
-            "amountUSD": "0.0331239787915280129606779816624812",
-            "hash": "0x5620146ae38b9b09a81586291236071d72c06726ea43e69d7855f7896cb77c7d",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776437647"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x9a83a80d6084ec06f869e6cae042ce7714448032a63b296442a9e5bbc671abb9-0x1ce-REDEEM",
-            "type": "REDEEM",
-            "amount": "108378810698045587684",
-            "amountUSD": "123.2386254733341868669931716533263",
-            "hash": "0x9a83a80d6084ec06f869e6cae042ce7714448032a63b296442a9e5bbc671abb9",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776123595"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x9a83a80d6084ec06f869e6cae042ce7714448032a63b296442a9e5bbc671abb9-0x1cb-BURN",
-            "type": "BURN",
-            "amount": "75849141594237136",
-            "amountUSD": "0.08624881462714417912682775387840984",
-            "hash": "0x9a83a80d6084ec06f869e6cae042ce7714448032a63b296442a9e5bbc671abb9",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1776123595"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xd98230a3c8d34c175864d0b389fe45a4e0f5a32c28009fa46b7047c44690ead6-0x293-UNSTAKE",
-            "type": "UNSTAKE",
-            "amount": "6455211366445586341524",
-            "amountUSD": "9.91443003349644715021988112",
-            "hash": "0xd98230a3c8d34c175864d0b389fe45a4e0f5a32c28009fa46b7047c44690ead6",
-            "from": {
-              "id": "0xc6f42a3f3444b589fdd9e622467140df9c9819c8"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1775804277"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8aa88b0b88e8209b564a251ee70c0abcc6379a05aa0075c06e3715b824e5d965-0x1d2-REDEEM",
-            "type": "REDEEM",
-            "amount": "279791460859983298537",
-            "amountUSD": "318.1011120733643086783929510444863",
-            "hash": "0x8aa88b0b88e8209b564a251ee70c0abcc6379a05aa0075c06e3715b824e5d965",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1775617045"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8aa88b0b88e8209b564a251ee70c0abcc6379a05aa0075c06e3715b824e5d965-0x1cf-BURN",
-            "type": "BURN",
-            "amount": "58514126876160182",
-            "amountUSD": "0.066526007527525083354914891452828",
-            "hash": "0x8aa88b0b88e8209b564a251ee70c0abcc6379a05aa0075c06e3715b824e5d965",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1775617045"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xeb7003f7121b8507c6e883e37d47df430d006b35a2bd6a59c0b18df001d1cbf5-0x60-UNSTAKE",
-            "type": "UNSTAKE",
-            "amount": "83509533704959331927344",
-            "amountUSD": "124.55363442560979397631430256",
-            "hash": "0xeb7003f7121b8507c6e883e37d47df430d006b35a2bd6a59c0b18df001d1cbf5",
-            "from": {
-              "id": "0x6366c9d49dc2df3518e33d1463e607b9b2c01148"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1775439747"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x41d3064f7643451205dac03f90829e3f918bc1829bf7d02633e82b76b7e5bed1-0x84-REDEEM",
-            "type": "REDEEM",
-            "amount": "108025274595969977092",
-            "amountUSD": "122.8948558680150326475003447580135",
-            "hash": "0x41d3064f7643451205dac03f90829e3f918bc1829bf7d02633e82b76b7e5bed1",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1775361839"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x41d3064f7643451205dac03f90829e3f918bc1829bf7d02633e82b76b7e5bed1-0x81-BURN",
-            "type": "BURN",
-            "amount": "236207505323782831",
-            "amountUSD": "0.2687212546349096466401174748373669",
-            "hash": "0x41d3064f7643451205dac03f90829e3f918bc1829bf7d02633e82b76b7e5bed1",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1775361839"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x1846ba82546acff66d4b39846f2cbff8e38d3f9fe9a6966084333e4d13efbf9e-0x328-UNSTAKE",
-            "type": "UNSTAKE",
-            "amount": "29942131178307944919",
-            "amountUSD": "0.04221002116468427611121268",
-            "hash": "0x1846ba82546acff66d4b39846f2cbff8e38d3f9fe9a6966084333e4d13efbf9e",
-            "from": {
-              "id": "0x8074ed7aea09a7f371af44dabd4de6c42839929b"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1775293587"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x0c5409cc29cea3d6ac68c6ddbc95743835743edb4649887e1efcf1cbb59d589b-0x27c-UNSTAKE",
-            "type": "UNSTAKE",
-            "amount": "8734013995407486679819114",
-            "amountUSD": "13208.97340609446655509123524904",
-            "hash": "0x0c5409cc29cea3d6ac68c6ddbc95743835743edb4649887e1efcf1cbb59d589b",
-            "from": {
-              "id": "0xcfdc66b13cecd2143f4be3d112e7846f18015733"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1774987831"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x8bbc48a14da998fbb069c568162a3d38802a7c622a336db8655894ed18a3d841-0x3e3-WITHDRAW",
-            "type": "WITHDRAW",
-            "amount": "314131816536920937334221",
-            "amountUSD": "498.06856039194962298090076434",
-            "hash": "0x8bbc48a14da998fbb069c568162a3d38802a7c622a336db8655894ed18a3d841",
-            "from": {
-              "id": "0xc164411ccb8468e0c9f6a0fc0b06e69f5845ac30"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1774748025"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x2785e1afd7d985a2eec63520a4662cade4a55d3ee1ca98cf479b6d40949e635a-0x1dc-REDEEM",
-            "type": "REDEEM",
-            "amount": "108038958459185192975",
-            "amountUSD": "122.8157750659927538036232322043572",
-            "hash": "0x2785e1afd7d985a2eec63520a4662cade4a55d3ee1ca98cf479b6d40949e635a",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1774746761"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x2785e1afd7d985a2eec63520a4662cade4a55d3ee1ca98cf479b6d40949e635a-0x1d9-BURN",
-            "type": "BURN",
-            "amount": "225132348371106891",
-            "amountUSD": "0.2559243836848916717239775303419922",
-            "hash": "0x2785e1afd7d985a2eec63520a4662cade4a55d3ee1ca98cf479b6d40949e635a",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1774746761"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xc3fa2f5e988dc192fd370f93790590a8c4d08e69012383bcca137c1b0008ed5d-0x25b-WITHDRAW",
-            "type": "WITHDRAW",
-            "amount": "1231486597181036357196156",
-            "amountUSD": "1961.65963038161643410490081552",
-            "hash": "0xc3fa2f5e988dc192fd370f93790590a8c4d08e69012383bcca137c1b0008ed5d",
-            "from": {
-              "id": "0x14500fcf81e1dfead42eb38f46eed7eb070f363b"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1774403429"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xc3fa2f5e988dc192fd370f93790590a8c4d08e69012383bcca137c1b0008ed5d-0x258-BURN",
-            "type": "BURN",
-            "amount": "570037025417412373",
-            "amountUSD": "0.648483399022326719915473790744295",
-            "hash": "0xc3fa2f5e988dc192fd370f93790590a8c4d08e69012383bcca137c1b0008ed5d",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1774403429"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x6244b27cc1e1313fe125219bac414df93730f1f2f30851f4de4318d25135385d-0x2ff-WITHDRAW",
-            "type": "WITHDRAW",
-            "amount": "121676409757914506647612",
-            "amountUSD": "190.42358127113620290351278",
-            "hash": "0x6244b27cc1e1313fe125219bac414df93730f1f2f30851f4de4318d25135385d",
-            "from": {
-              "id": "0xcbd327fe829015636e8e473ccf29f7dbc87c6034"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1774179873"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x667e516fc2c377c5535bab3c78af3fe445322ad91ed60143648e53faf656a443-0x17f-WITHDRAW",
-            "type": "WITHDRAW",
-            "amount": "1843582884869750687881844",
-            "amountUSD": "3301.98599760366436454453433308",
-            "hash": "0x667e516fc2c377c5535bab3c78af3fe445322ad91ed60143648e53faf656a443",
-            "from": {
-              "id": "0x510c8741f1f752b533011033c142847d3b5a4d53"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1774025421"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x6ed074c37dc6c435cf22709f3f4229314f852a007aac22ac4757a848dd2eb5f3-0x34d-REDEEM",
-            "type": "REDEEM",
-            "amount": "107874010235081673413",
-            "amountUSD": "122.6614455576913259124454319994414",
-            "hash": "0x6ed074c37dc6c435cf22709f3f4229314f852a007aac22ac4757a848dd2eb5f3",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1773879167"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x6ed074c37dc6c435cf22709f3f4229314f852a007aac22ac4757a848dd2eb5f3-0x34a-BURN",
-            "type": "BURN",
-            "amount": "544299669465333995",
-            "amountUSD": "0.6189126011696092470540983545966894",
-            "hash": "0x6ed074c37dc6c435cf22709f3f4229314f852a007aac22ac4757a848dd2eb5f3",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1773879167"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x9cea1a56706d6b503e6268cca80f929f7a67b503d7c4577a47ae7d366366bc8a-0x2af-REDEEM",
-            "type": "REDEEM",
-            "amount": "27318591640009208498",
-            "amountUSD": "31.07261573979788268163625206802819",
-            "hash": "0x9cea1a56706d6b503e6268cca80f929f7a67b503d7c4577a47ae7d366366bc8a",
-            "from": {
-              "id": "0xc57775a3e13c7941eccfbaf740392c650b51453d"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1773566313"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x9cea1a56706d6b503e6268cca80f929f7a67b503d7c4577a47ae7d366366bc8a-0x2ac-BURN",
-            "type": "BURN",
-            "amount": "5317733649260422743",
-            "amountUSD": "6.048477771748212552540296436824282",
-            "hash": "0x9cea1a56706d6b503e6268cca80f929f7a67b503d7c4577a47ae7d366366bc8a",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1773566313"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x4b8f5eec09700a62f3cefd15d08d57a6409acf943ecc130f453a5b94301c0d7b-0x6a-UNSTAKE",
-            "type": "UNSTAKE",
-            "amount": "314131816536920937334222",
-            "amountUSD": "472.03645675553498490401537274",
-            "hash": "0x4b8f5eec09700a62f3cefd15d08d57a6409acf943ecc130f453a5b94301c0d7b",
-            "from": {
-              "id": "0xc164411ccb8468e0c9f6a0fc0b06e69f5845ac30"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772814561"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x148adf3fe321a20a0093d91dc85b4a38579c808822e73631a8ae0bdf498764f9-0x260-UNSTAKE",
-            "type": "UNSTAKE",
-            "amount": "121676409757914506647612",
-            "amountUSD": "194.91709108349598563400909116",
-            "hash": "0x148adf3fe321a20a0093d91dc85b4a38579c808822e73631a8ae0bdf498764f9",
-            "from": {
-              "id": "0xcbd327fe829015636e8e473ccf29f7dbc87c6034"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772703137"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xdccf91a1906acd9059bdb732c708c2bfb03a1001a5184ab2e7c3a134d908997d-0x15f-WITHDRAW",
-            "type": "WITHDRAW",
-            "amount": "758279164747776273651383",
-            "amountUSD": "1266.09113858771456635297768127",
-            "hash": "0xdccf91a1906acd9059bdb732c708c2bfb03a1001a5184ab2e7c3a134d908997d",
-            "from": {
-              "id": "0xda14865a0d9ac1009741302910ae830180265fe1"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772674311"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x4e46c76e241458a8f6437e20466febd258b28e11c51cdb52c23baedd75bcf502-0x139-UNSTAKE",
-            "type": "UNSTAKE",
-            "amount": "1843582884869750687881844",
-            "amountUSD": "3078.21190703817402604943610836",
-            "hash": "0x4e46c76e241458a8f6437e20466febd258b28e11c51cdb52c23baedd75bcf502",
-            "from": {
-              "id": "0x510c8741f1f752b533011033c142847d3b5a4d53"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772655323"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xe8aa2f826d6db169ee3e0cf9c197f11f1b417e1588a5daacb74e4767199946ec-0x1eb-REDEEM",
-            "type": "REDEEM",
-            "amount": "107916672024070254308",
-            "amountUSD": "122.7188455875588912378025531405014",
-            "hash": "0xe8aa2f826d6db169ee3e0cf9c197f11f1b417e1588a5daacb74e4767199946ec",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772369059"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xe8aa2f826d6db169ee3e0cf9c197f11f1b417e1588a5daacb74e4767199946ec-0x1e8-BURN",
-            "type": "BURN",
-            "amount": "3215477782709648807",
-            "amountUSD": "3.65652233436700318453335360897473",
-            "hash": "0xe8aa2f826d6db169ee3e0cf9c197f11f1b417e1588a5daacb74e4767199946ec",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772369059"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0xadd9b945e47f5dd4b2404ebd64a31e23b0c2a626f8559cbeb98a0c8cfcc98ac8-0x189-UNSTAKE",
-            "type": "UNSTAKE",
-            "amount": "22406029292507188541922",
-            "amountUSD": "34.00518253665230990630418096",
-            "hash": "0xadd9b945e47f5dd4b2404ebd64a31e23b0c2a626f8559cbeb98a0c8cfcc98ac8",
-            "from": {
-              "id": "0x4ae2383d824f90ddbc3f45064038d3ef7b5d97d8"
-            },
-            "to": null,
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772068423"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x49264de7c7a7bc17e4a6ed48781b67cf417e169856d848e367413cbfda48226f-0x249-MINT",
-            "type": "MINT",
-            "amount": "211115763801366946767",
-            "amountUSD": "240.0982527764532198024559501475867",
-            "hash": "0x49264de7c7a7bc17e4a6ed48781b67cf417e169856d848e367413cbfda48226f",
-            "from": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "to": {
-              "id": "0xc57775a3e13c7941eccfbaf740392c650b51453d"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772044043"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x49264de7c7a7bc17e4a6ed48781b67cf417e169856d848e367413cbfda48226f-0x245-BURN",
-            "type": "BURN",
-            "amount": "366957534581772360",
-            "amountUSD": "0.4173343634307424469827927094260219",
-            "hash": "0x49264de7c7a7bc17e4a6ed48781b67cf417e169856d848e367413cbfda48226f",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772044043"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x565feeb1400d5881396f05eadf7cc04f7829f7b685158286b8898def192b2ee3-0x1e9-REDEEM",
-            "type": "REDEEM",
-            "amount": "2241501330354311538728",
-            "amountUSD": "2548.895691057682565754971462469311",
-            "hash": "0x565feeb1400d5881396f05eadf7cc04f7829f7b685158286b8898def192b2ee3",
-            "from": {
-              "id": "0xea546012d7a57c637bb74c3a72068414fe68b2f0"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772013613"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x565feeb1400d5881396f05eadf7cc04f7829f7b685158286b8898def192b2ee3-0x1e6-BURN",
-            "type": "BURN",
-            "amount": "2839074030739580565",
-            "amountUSD": "3.228418143477977646198469043359116",
-            "hash": "0x565feeb1400d5881396f05eadf7cc04f7829f7b685158286b8898def192b2ee3",
-            "from": {
-              "id": "0x8532b667150f53f209f71fdf4ca2173805d16680"
-            },
-            "to": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1772013613"
-          },
-          {
-            "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e-0x1a1c82bc7f6effe2e88c604964bf58d8374b95eadd665ab0658d03f173cb7174-0x3b4-MINT",
-            "type": "MINT",
-            "amount": "2748035636316383488",
-            "amountUSD": "3.123255145317693154018630271712211",
-            "hash": "0x1a1c82bc7f6effe2e88c604964bf58d8374b95eadd665ab0658d03f173cb7174",
-            "from": {
-              "id": "0x0000000000000000000000000000000000000000"
-            },
-            "to": {
-              "id": "0xc57775a3e13c7941eccfbaf740392c650b51453d"
-            },
-            "token": {
-              "symbol": "hyUSD"
-            },
-            "timestamp": "1771808385"
           }
         ]
       }
     },
     {
-      "op": "getRTokenDistribution",
-      "query": "query getRTokenDistribution($id: String!) { rtoken(id: $id) { revenueDistribution { id rTokenDist rsrDist destination } } }",
+      "op": "getRTokenOwner",
+      "query": "query getRTokenOwner($id: String!) { rtoken(id: $id) { owners pausers freezers longFreezers } governance(id: $id) { guardians governanceFrameworks(orderBy: name, orderDirection: desc) { id name proposalThreshold contractAddress quorumDenominator quorumNumerator quorumVotes executionDelay timelockAddress votingDelay votingPeriod } } }",
       "variables": {
         "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
       },
       "data": {
         "rtoken": {
-          "revenueDistribution": [
+          "owners": [],
+          "pausers": [],
+          "freezers": [],
+          "longFreezers": []
+        },
+        "governance": {
+          "guardians": [
+            "0x6f1d6b86d4ad705385e751e6e88b0fdfdbadf298"
+          ],
+          "governanceFrameworks": [
             {
-              "id": "0x0000000000000000000000000000000000000001-0xcc7ff230365bd730ee4b352cc2492cedac49383e",
-              "rTokenDist": 0,
-              "rsrDist": 0,
-              "destination": "0x0000000000000000000000000000000000000001"
+              "id": "0xffef97179f58a582def73e6d2e4bcd2bdc8ca128",
+              "name": "Governor Anastasius",
+              "proposalThreshold": "10167609405081689701602",
+              "contractAddress": "0xffef97179f58a582def73e6d2e4bcd2bdc8ca128",
+              "quorumDenominator": "100",
+              "quorumNumerator": "0",
+              "quorumVotes": "3756049228166335167168513",
+              "executionDelay": "259200",
+              "timelockAddress": "0x4284d76a03f9b398ff7aec58c9dec94b289070cf",
+              "votingDelay": "172800",
+              "votingPeriod": "259200"
             },
             {
-              "id": "0x0000000000000000000000000000000000000002-0xcc7ff230365bd730ee4b352cc2492cedac49383e",
-              "rTokenDist": 0,
-              "rsrDist": 10000,
-              "destination": "0x0000000000000000000000000000000000000002"
+              "id": "0xc8e63d3501a246fa1ddbabe4ad0b50e9d32aa8bb",
+              "name": "Governor Alexios",
+              "proposalThreshold": "10000",
+              "contractAddress": "0xc8e63d3501a246fa1ddbabe4ad0b50e9d32aa8bb",
+              "quorumDenominator": "100",
+              "quorumNumerator": "10",
+              "quorumVotes": "10228010384689829084720561",
+              "executionDelay": "259200",
+              "timelockAddress": "0xf093d7f00f3dce6d415be564f41cb4bc032fb367",
+              "votingDelay": "86400",
+              "votingPeriod": "129600"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "getTokenDailyPrice",
+      "query": "query getTokenDailyPrice($id: String!, $fromTime: Int!) { token(id: $id) { snapshots: dailyTokenSnapshot( first: 1000 where: { timestamp_gte: $fromTime } ) { timestamp priceUSD basketRate } } }",
+      "variables": {
+        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
+        "fromTime": 1793475274
+      },
+      "data": {
+        "token": {
+          "snapshots": [
+            {
+              "timestamp": "1793572483",
+              "priceUSD": "1.137223044666774807",
+              "basketRate": "1.137497421924466795141924989214499"
             },
             {
-              "id": "0x0d58fbb8fee6c3647130f059443ef6bca523dcdb-0xcc7ff230365bd730ee4b352cc2492cedac49383e",
+              "timestamp": "1793645337",
+              "priceUSD": "1.137190536589831471",
+              "basketRate": "1.137497421924467185405496802060837"
+            },
+            {
+              "timestamp": "1793708349",
+              "priceUSD": "1.13702061387450095",
+              "basketRate": "1.137497421924467185405496802060837"
+            },
+            {
+              "timestamp": "1793829361",
+              "priceUSD": "1.137175926007390049",
+              "basketRate": "1.137497421924467901785753257425471"
+            },
+            {
+              "timestamp": "1793890905",
+              "priceUSD": "1.137136683149201742",
+              "basketRate": "1.137497421924468371691986169356845"
+            },
+            {
+              "timestamp": "1794084063",
+              "priceUSD": "1.13719892793487815",
+              "basketRate": "1.137497421924468371691986169356845"
+            },
+            {
+              "timestamp": "1794177396",
+              "priceUSD": "1.137386238598522245",
+              "basketRate": "1.137497421924468371691986169356845"
+            },
+            {
+              "timestamp": "1794264674",
+              "priceUSD": "1.13661228906870943",
+              "basketRate": "1.137497421924468371691986169356845"
+            },
+            {
+              "timestamp": "1794325209",
+              "priceUSD": "1.137377421941316278",
+              "basketRate": "1.137497421924468371691986169356845"
+            },
+            {
+              "timestamp": "1794423497",
+              "priceUSD": "1.137051536075068159",
+              "basketRate": "1.137497421924469794991357124821552"
+            },
+            {
+              "timestamp": "1794509926",
+              "priceUSD": "1.137180152686611801",
+              "basketRate": "1.137497421924469914691646321904944"
+            },
+            {
+              "timestamp": "1794583544",
+              "priceUSD": "1.137546797046243353",
+              "basketRate": "1.137497421924469914691646321904944"
+            },
+            {
+              "timestamp": "1794692763",
+              "priceUSD": "1.136920603614129255",
+              "basketRate": "1.137497421924470237041544090297506"
+            },
+            {
+              "timestamp": "1794853676",
+              "priceUSD": "1.137289349574254693",
+              "basketRate": "1.137497421924470445479652269260308"
+            },
+            {
+              "timestamp": "1794924026",
+              "priceUSD": "1.137377641014480243",
+              "basketRate": "1.137497421924470513773399043841062"
+            },
+            {
+              "timestamp": "1795025178",
+              "priceUSD": "1.137099215149678932",
+              "basketRate": "1.137497421924470646160703670644499"
+            },
+            {
+              "timestamp": "1795194864",
+              "priceUSD": "1.137335236695336717",
+              "basketRate": "1.137497421924470646160703670644499"
+            },
+            {
+              "timestamp": "1795295794",
+              "priceUSD": "1.137632416220143392",
+              "basketRate": "1.137497421924470646160703670644499"
+            },
+            {
+              "timestamp": "1795386124",
+              "priceUSD": "1.137657887570037408",
+              "basketRate": "1.137497421924470646160703670644499"
+            },
+            {
+              "timestamp": "1795448018",
+              "priceUSD": "1.137337940855573524",
+              "basketRate": "1.137497421924470981231268411754399"
+            },
+            {
+              "timestamp": "1795563421",
+              "priceUSD": "1.137350273016155479",
+              "basketRate": "1.137497421924471041747541800962229"
+            },
+            {
+              "timestamp": "1795630698",
+              "priceUSD": "1.137309669723398433",
+              "basketRate": "1.137497421924471082770362403558328"
+            },
+            {
+              "timestamp": "1795732802",
+              "priceUSD": "1.137266848660626689",
+              "basketRate": "1.137497421924471129086826955473931"
+            },
+            {
+              "timestamp": "1795815337",
+              "priceUSD": "1.137329999096800115",
+              "basketRate": "1.137497421924471129086826955473931"
+            },
+            {
+              "timestamp": "1795894644",
+              "priceUSD": "1.137370511346771799",
+              "basketRate": "1.137497421924471129086826955473931"
+            },
+            {
+              "timestamp": "1795948974",
+              "priceUSD": "1.137445809031807288",
+              "basketRate": "1.137497421924471129086826955473931"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "getTokenDailyPrice",
+      "query": "query getTokenDailyPrice($id: String!, $fromTime: Int!) { token(id: $id) { snapshots: dailyTokenSnapshot( first: 1000 where: { timestamp_gte: $fromTime } ) { timestamp supply: dailyTotalSupply } } }",
+      "variables": {
+        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
+        "fromTime": 1793475274
+      },
+      "data": {
+        "token": {
+          "snapshots": [
+            {
+              "timestamp": "1793572483",
+              "supply": "50525192460912151063965"
+            },
+            {
+              "timestamp": "1793645337",
+              "supply": "50437661945548889435137"
+            },
+            {
+              "timestamp": "1793708349",
+              "supply": "50437661945548889435137"
+            },
+            {
+              "timestamp": "1793829361",
+              "supply": "50437794309589979567180"
+            },
+            {
+              "timestamp": "1793890905",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1794084063",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1794177396",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1794264674",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1794325209",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1794423497",
+              "supply": "50310332086799574607027"
+            },
+            {
+              "timestamp": "1794509926",
+              "supply": "50310522993773294691144"
+            },
+            {
+              "timestamp": "1794583544",
+              "supply": "50310522993773294691144"
+            },
+            {
+              "timestamp": "1794692763",
+              "supply": "50310522993773280433888"
+            },
+            {
+              "timestamp": "1794853676",
+              "supply": "49111890961484250219119"
+            },
+            {
+              "timestamp": "1794924026",
+              "supply": "49113686216649934028349"
+            },
+            {
+              "timestamp": "1795025178",
+              "supply": "49113686216649928312267"
+            },
+            {
+              "timestamp": "1795194864",
+              "supply": "49113686216649928312267"
+            },
+            {
+              "timestamp": "1795295794",
+              "supply": "49113686216649928312267"
+            },
+            {
+              "timestamp": "1795386124",
+              "supply": "49113686216649928312267"
+            },
+            {
+              "timestamp": "1795448018",
+              "supply": "49113686216649913844937"
+            },
+            {
+              "timestamp": "1795563421",
+              "supply": "49083715035099160712050"
+            },
+            {
+              "timestamp": "1795630698",
+              "supply": "49083715035099158941890"
+            },
+            {
+              "timestamp": "1795732802",
+              "supply": "49083715035099156943306"
+            },
+            {
+              "timestamp": "1795815337",
+              "supply": "49083715035099156943306"
+            },
+            {
+              "timestamp": "1795894644",
+              "supply": "49083715035099156943306"
+            },
+            {
+              "timestamp": "1795948974",
+              "supply": "49083715035099156943306"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "getHistoricalBaskets",
+      "query": "query getHistoricalBaskets($id: String!) { rtoken(id: $id) { historicalBaskets(orderBy: timestamp, orderDirection: desc) { timestamp collaterals { id symbol } collateralDistribution rTokenDist rsrDist } } }",
+      "variables": {
+        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
+      },
+      "data": {
+        "rtoken": {
+          "historicalBaskets": [
+            {
+              "timestamp": "1774474801",
+              "collaterals": [
+                {
+                  "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
+                  "symbol": "wcUSDCv3"
+                },
+                {
+                  "id": "0x6f6f81e5e66f503184f2202d83a79650c3285759",
+                  "symbol": "saBasUSDC"
+                },
+                {
+                  "id": "0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d",
+                  "symbol": "wsAMM-eUSD/USDC"
+                }
+              ],
+              "collateralDistribution": "{\"0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d\":{\"dist\":\"0.499043864038059643\",\"target\":\"USD\"},\"0x6f6f81e5e66f503184f2202d83a79650c3285759\":{\"dist\":\"0.250478186187855325\",\"target\":\"USD\"},\"0x53f1df4e5591ae35bf738742981669c3767241fa\":{\"dist\":\"0.25047794977408503\",\"target\":\"USD\"}}",
               "rTokenDist": 0,
-              "rsrDist": 0,
-              "destination": "0x0d58fbb8fee6c3647130f059443ef6bca523dcdb"
+              "rsrDist": 10000
+            },
+            {
+              "timestamp": "1773156999",
+              "collaterals": [
+                {
+                  "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
+                  "symbol": "wcUSDCv3"
+                },
+                {
+                  "id": "0x6f6f81e5e66f503184f2202d83a79650c3285759",
+                  "symbol": "saBasUSDC"
+                },
+                {
+                  "id": "0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d",
+                  "symbol": "wsAMM-eUSD/USDC"
+                }
+              ],
+              "collateralDistribution": "{\"0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d\":{\"dist\":\"0.499043864038059643\",\"target\":\"USD\"},\"0x6f6f81e5e66f503184f2202d83a79650c3285759\":{\"dist\":\"0.250478186187855325\",\"target\":\"USD\"},\"0x53f1df4e5591ae35bf738742981669c3767241fa\":{\"dist\":\"0.25047794977408503\",\"target\":\"USD\"}}",
+              "rTokenDist": 8100,
+              "rsrDist": 1900
+            },
+            {
+              "timestamp": "1732755993",
+              "collaterals": [
+                {
+                  "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
+                  "symbol": "wcUSDCv3"
+                },
+                {
+                  "id": "0x6f6f81e5e66f503184f2202d83a79650c3285759",
+                  "symbol": "saBasUSDC"
+                },
+                {
+                  "id": "0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d",
+                  "symbol": "wsAMM-eUSD/USDC"
+                }
+              ],
+              "collateralDistribution": "{\"0xdb5b8cead52f77de0f6b5255f73f348aaf2cbb8d\":{\"dist\":\"0.499043864038059643\",\"target\":\"USD\"},\"0x6f6f81e5e66f503184f2202d83a79650c3285759\":{\"dist\":\"0.250478186187855325\",\"target\":\"USD\"},\"0x53f1df4e5591ae35bf738742981669c3767241fa\":{\"dist\":\"0.25047794977408503\",\"target\":\"USD\"}}",
+              "rTokenDist": 8100,
+              "rsrDist": 1600
+            },
+            {
+              "timestamp": "1718671253",
+              "collaterals": [
+                {
+                  "id": "0x53f1df4e5591ae35bf738742981669c3767241fa",
+                  "symbol": "wcUSDCv3"
+                },
+                {
+                  "id": "0x6f6f81e5e66f503184f2202d83a79650c3285759",
+                  "symbol": "saBasUSDC"
+                }
+              ],
+              "collateralDistribution": "{\"0x6f6f81e5e66f503184f2202d83a79650c3285759\":{\"dist\":\"0.500000071718929019\",\"target\":\"USD\"},\"0x53f1df4e5591ae35bf738742981669c3767241fa\":{\"dist\":\"0.49999992828107098\",\"target\":\"USD\"}}",
+              "rTokenDist": 8100,
+              "rsrDist": 1600
+            },
+            {
+              "timestamp": "1712940397",
+              "collaterals": [
+                {
+                  "id": "0x184460704886f9f2a7f3a0c2887680867954dc6e",
+                  "symbol": "saBasUSDC"
+                },
+                {
+                  "id": "0xa694f7177c6c839c951c74c797283b35d0a486c8",
+                  "symbol": "wcUSDCv3"
+                }
+              ],
+              "collateralDistribution": "{\"0x184460704886f9f2a7f3a0c2887680867954dc6e\":{\"dist\":\"0.500000121426788026\",\"target\":\"USD\"},\"0xa694f7177c6c839c951c74c797283b35d0a486c8\":{\"dist\":\"0.499999878573211973\",\"target\":\"USD\"}}",
+              "rTokenDist": 8100,
+              "rsrDist": 1600
+            },
+            {
+              "timestamp": "1711385543",
+              "collaterals": [
+                {
+                  "id": "0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d",
+                  "symbol": "wsgUSDbC"
+                },
+                {
+                  "id": "0xa8d818c719c1034e731feba2088f4f011d44acb3",
+                  "symbol": "wcUSDCv3"
+                }
+              ],
+              "collateralDistribution": "{\"0xa8d818c719c1034e731feba2088f4f011d44acb3\":{\"dist\":\"0.500000028927900711\",\"target\":\"USD\"},\"0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d\":{\"dist\":\"0.499999971072099288\",\"target\":\"USD\"}}",
+              "rTokenDist": 8100,
+              "rsrDist": 1600
+            },
+            {
+              "timestamp": "1702417791",
+              "collaterals": [
+                {
+                  "id": "0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d",
+                  "symbol": "wsgUSDbC"
+                },
+                {
+                  "id": "0xa8d818c719c1034e731feba2088f4f011d44acb3",
+                  "symbol": "wcUSDCv3"
+                }
+              ],
+              "collateralDistribution": "{\"0xa8d818c719c1034e731feba2088f4f011d44acb3\":{\"dist\":\"0.500000028927900711\",\"target\":\"USD\"},\"0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d\":{\"dist\":\"0.499999971072099288\",\"target\":\"USD\"}}",
+              "rTokenDist": 8100,
+              "rsrDist": 1600
+            },
+            {
+              "timestamp": "1697138413",
+              "collaterals": [
+                {
+                  "id": "0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d",
+                  "symbol": "wsgUSDbC"
+                },
+                {
+                  "id": "0xbc0033679aef41fb9feb553fdf55a8bb2fc5b29e",
+                  "symbol": "wcUSDCv3"
+                }
+              ],
+              "collateralDistribution": "{\"0x073f98792ef4c00bb5f11b1f64f13cb25cde0d8d\":{\"dist\":\"0.500000133053769298\",\"target\":\"USD\"},\"0xbc0033679aef41fb9feb553fdf55a8bb2fc5b29e\":{\"dist\":\"0.499999866946230701\",\"target\":\"USD\"}}",
+              "rTokenDist": 8100,
+              "rsrDist": 1600
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "getTokenDailyPrice",
+      "query": "query getTokenDailyPrice($id: String!, $fromTime: Int!) { rtoken(id: $id) { snapshots: dailySnapshots( first: 365 where: { timestamp_gte: $fromTime } ) { timestamp rsrStaked } } }",
+      "variables": {
+        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
+        "fromTime": 1793475274
+      },
+      "data": {
+        "rtoken": {
+          "snapshots": [
+            {
+              "timestamp": "1793572483",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793645337",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793708349",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793829361",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793890905",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794084063",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794177396",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794264674",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794325209",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794423497",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794509926",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794583544",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794692763",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794853676",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794924026",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795025178",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795194864",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795295794",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795386124",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795448018",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795563421",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795630698",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795732802",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795815337",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795894644",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795948974",
+              "rsrStaked": "22830030147282651155249484"
             }
           ]
         }
@@ -4530,7 +4464,175 @@
         "rtoken": {
           "snapshots": [
             {
-              "timestamp": "1791977273",
+              "timestamp": "1795948974",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795894644",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795815337",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795732802",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795630698",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795563421",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795448018",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795386124",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795295794",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795194864",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1795025178",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794924026",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794853676",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794692763",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794583544",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794509926",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794423497",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794325209",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794264674",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794177396",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1794084063",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793890905",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793829361",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793708349",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793645337",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793572483",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793443245",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793340719",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793293875",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793160819",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1793065723",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792965027",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792857335",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792781597",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792708947",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792621073",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792539747",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792397093",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792326667",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792265091",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792152655",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1792075411",
+              "rsrStaked": "22830030147282651155249484"
+            },
+            {
+              "timestamp": "1791997885",
               "rsrStaked": "22830030147282651155249484"
             },
             {
@@ -5820,181 +5922,181 @@
             {
               "timestamp": "1764185049",
               "rsrStaked": "69448521306666638601592677"
-            },
-            {
-              "timestamp": "1764096759",
-              "rsrStaked": "69448521306666638601592677"
-            },
-            {
-              "timestamp": "1764010707",
-              "rsrStaked": "69446434134568803847773046"
-            },
-            {
-              "timestamp": "1763937005",
-              "rsrStaked": "69446434134568803847773046"
-            },
-            {
-              "timestamp": "1763847713",
-              "rsrStaked": "69446434134568803847773046"
-            },
-            {
-              "timestamp": "1763763179",
-              "rsrStaked": "69446434134568803847773046"
-            },
-            {
-              "timestamp": "1763682335",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1763593909",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1763509281",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1763415859",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1763335145",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1763237369",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1763164419",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1763074983",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762985607",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762898335",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762797605",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762731751",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762644603",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762559397",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762472209",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762378933",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762295515",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762209239",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762127207",
-              "rsrStaked": "69409704753291556092650304"
-            },
-            {
-              "timestamp": "1762032603",
-              "rsrStaked": "70463000987783224242731161"
-            },
-            {
-              "timestamp": "1761950001",
-              "rsrStaked": "70463000987783224242731161"
-            },
-            {
-              "timestamp": "1761857253",
-              "rsrStaked": "70463000987783224242731161"
-            },
-            {
-              "timestamp": "1761770705",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1761692939",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1761604203",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1761512977",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1761433227",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1761336931",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1761249517",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1761177237",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1761084005",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1760992203",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1760904149",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1760824775",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1760739795",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1760653803",
-              "rsrStaked": "70265041490150266850823160"
-            },
-            {
-              "timestamp": "1760562003",
-              "rsrStaked": "70265041490150266850823160"
             }
           ]
         },
         "token": {
           "snapshots": [
             {
-              "timestamp": "1791977273",
+              "timestamp": "1795948974",
+              "supply": "49083715035099156943306"
+            },
+            {
+              "timestamp": "1795894644",
+              "supply": "49083715035099156943306"
+            },
+            {
+              "timestamp": "1795815337",
+              "supply": "49083715035099156943306"
+            },
+            {
+              "timestamp": "1795732802",
+              "supply": "49083715035099156943306"
+            },
+            {
+              "timestamp": "1795630698",
+              "supply": "49083715035099158941890"
+            },
+            {
+              "timestamp": "1795563421",
+              "supply": "49083715035099160712050"
+            },
+            {
+              "timestamp": "1795448018",
+              "supply": "49113686216649913844937"
+            },
+            {
+              "timestamp": "1795386124",
+              "supply": "49113686216649928312267"
+            },
+            {
+              "timestamp": "1795295794",
+              "supply": "49113686216649928312267"
+            },
+            {
+              "timestamp": "1795194864",
+              "supply": "49113686216649928312267"
+            },
+            {
+              "timestamp": "1795025178",
+              "supply": "49113686216649928312267"
+            },
+            {
+              "timestamp": "1794924026",
+              "supply": "49113686216649934028349"
+            },
+            {
+              "timestamp": "1794853676",
+              "supply": "49111890961484250219119"
+            },
+            {
+              "timestamp": "1794692763",
+              "supply": "50310522993773280433888"
+            },
+            {
+              "timestamp": "1794583544",
+              "supply": "50310522993773294691144"
+            },
+            {
+              "timestamp": "1794509926",
+              "supply": "50310522993773294691144"
+            },
+            {
+              "timestamp": "1794423497",
+              "supply": "50310332086799574607027"
+            },
+            {
+              "timestamp": "1794325209",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1794264674",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1794177396",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1794084063",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1793890905",
+              "supply": "50437794309589958731059"
+            },
+            {
+              "timestamp": "1793829361",
+              "supply": "50437794309589979567180"
+            },
+            {
+              "timestamp": "1793708349",
+              "supply": "50437661945548889435137"
+            },
+            {
+              "timestamp": "1793645337",
+              "supply": "50437661945548889435137"
+            },
+            {
+              "timestamp": "1793572483",
+              "supply": "50525192460912151063965"
+            },
+            {
+              "timestamp": "1793443245",
+              "supply": "50573717255683472217577"
+            },
+            {
+              "timestamp": "1793340719",
+              "supply": "50573717255683472217577"
+            },
+            {
+              "timestamp": "1793293875",
+              "supply": "50573717255683472217577"
+            },
+            {
+              "timestamp": "1793160819",
+              "supply": "50578107703647481461910"
+            },
+            {
+              "timestamp": "1793065723",
+              "supply": "50578107703647481461910"
+            },
+            {
+              "timestamp": "1792965027",
+              "supply": "50578107703647481461910"
+            },
+            {
+              "timestamp": "1792857335",
+              "supply": "50578107703647481461910"
+            },
+            {
+              "timestamp": "1792781597",
+              "supply": "50788169079766035819562"
+            },
+            {
+              "timestamp": "1792708947",
+              "supply": "50901298256157423239296"
+            },
+            {
+              "timestamp": "1792621073",
+              "supply": "51089065509536478717782"
+            },
+            {
+              "timestamp": "1792539747",
+              "supply": "51089065509536920802966"
+            },
+            {
+              "timestamp": "1792397093",
+              "supply": "51089065509536920802966"
+            },
+            {
+              "timestamp": "1792326667",
+              "supply": "51089065509536920802966"
+            },
+            {
+              "timestamp": "1792265091",
+              "supply": "51089065509536920802966"
+            },
+            {
+              "timestamp": "1792152655",
+              "supply": "51089065509536920802966"
+            },
+            {
+              "timestamp": "1792075411",
+              "supply": "51088521824184379651998"
+            },
+            {
+              "timestamp": "1791997885",
               "supply": "51088521824184379651998"
             },
             {
@@ -7284,174 +7386,37 @@
             {
               "timestamp": "1764185049",
               "supply": "884577375812923603565352"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "op": "getRTokenDistribution",
+      "query": "query getRTokenDistribution($id: String!) { rtoken(id: $id) { revenueDistribution { id rTokenDist rsrDist destination } } }",
+      "variables": {
+        "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e"
+      },
+      "data": {
+        "rtoken": {
+          "revenueDistribution": [
+            {
+              "id": "0x0000000000000000000000000000000000000001-0xcc7ff230365bd730ee4b352cc2492cedac49383e",
+              "rTokenDist": 0,
+              "rsrDist": 0,
+              "destination": "0x0000000000000000000000000000000000000001"
             },
             {
-              "timestamp": "1764094827",
-              "supply": "884577375812923603565352"
+              "id": "0x0000000000000000000000000000000000000002-0xcc7ff230365bd730ee4b352cc2492cedac49383e",
+              "rTokenDist": 0,
+              "rsrDist": 10000,
+              "destination": "0x0000000000000000000000000000000000000002"
             },
             {
-              "timestamp": "1764010707",
-              "supply": "884577375812923603565352"
-            },
-            {
-              "timestamp": "1763937005",
-              "supply": "884577375812923603565352"
-            },
-            {
-              "timestamp": "1763847713",
-              "supply": "884577375812923603565352"
-            },
-            {
-              "timestamp": "1763763179",
-              "supply": "884577375812923603565352"
-            },
-            {
-              "timestamp": "1763682335",
-              "supply": "884577375812923603565352"
-            },
-            {
-              "timestamp": "1763593909",
-              "supply": "884577375812923603565352"
-            },
-            {
-              "timestamp": "1763509281",
-              "supply": "884577375812923603565352"
-            },
-            {
-              "timestamp": "1763415859",
-              "supply": "884144628199815794424985"
-            },
-            {
-              "timestamp": "1763335145",
-              "supply": "888479444021763835081222"
-            },
-            {
-              "timestamp": "1763237369",
-              "supply": "888479444021763835081222"
-            },
-            {
-              "timestamp": "1763164419",
-              "supply": "888479444021763835081222"
-            },
-            {
-              "timestamp": "1763074983",
-              "supply": "888762687458434424972317"
-            },
-            {
-              "timestamp": "1762985607",
-              "supply": "888762687458434424972317"
-            },
-            {
-              "timestamp": "1762898335",
-              "supply": "890342220587983814059616"
-            },
-            {
-              "timestamp": "1762797605",
-              "supply": "890342220587983814059616"
-            },
-            {
-              "timestamp": "1762731751",
-              "supply": "890342220587983814059616"
-            },
-            {
-              "timestamp": "1762644603",
-              "supply": "890342220587983814059616"
-            },
-            {
-              "timestamp": "1762559397",
-              "supply": "890342220587983814059616"
-            },
-            {
-              "timestamp": "1762472209",
-              "supply": "890342220587983814059616"
-            },
-            {
-              "timestamp": "1762378933",
-              "supply": "1058476489727294905521419"
-            },
-            {
-              "timestamp": "1762295515",
-              "supply": "1059303052495469097794279"
-            },
-            {
-              "timestamp": "1762209239",
-              "supply": "1088112411742260994287008"
-            },
-            {
-              "timestamp": "1762127207",
-              "supply": "1088112411742260994287008"
-            },
-            {
-              "timestamp": "1762032603",
-              "supply": "1088485907737714691840697"
-            },
-            {
-              "timestamp": "1761950001",
-              "supply": "1088485907737714691840697"
-            },
-            {
-              "timestamp": "1761853323",
-              "supply": "1090265068111076387362040"
-            },
-            {
-              "timestamp": "1761770705",
-              "supply": "1091842024238913531794774"
-            },
-            {
-              "timestamp": "1761692939",
-              "supply": "1094884494217957354249385"
-            },
-            {
-              "timestamp": "1761604203",
-              "supply": "1347649562157337265653319"
-            },
-            {
-              "timestamp": "1761512977",
-              "supply": "1354032629971056998814923"
-            },
-            {
-              "timestamp": "1761433227",
-              "supply": "1356113255166581774048272"
-            },
-            {
-              "timestamp": "1761336931",
-              "supply": "1356963978176481563233083"
-            },
-            {
-              "timestamp": "1761249517",
-              "supply": "1358386574588155640012552"
-            },
-            {
-              "timestamp": "1761177237",
-              "supply": "1414153561026073844375953"
-            },
-            {
-              "timestamp": "1761084005",
-              "supply": "1416617400428017539844823"
-            },
-            {
-              "timestamp": "1760992203",
-              "supply": "1422680740048038233023005"
-            },
-            {
-              "timestamp": "1760904149",
-              "supply": "1422455401646559044605384"
-            },
-            {
-              "timestamp": "1760824775",
-              "supply": "1422455401646559044605384"
-            },
-            {
-              "timestamp": "1760739795",
-              "supply": "2698579081207002068447946"
-            },
-            {
-              "timestamp": "1760653803",
-              "supply": "2565038839419579927503865"
-            },
-            {
-              "timestamp": "1760562003",
-              "supply": "2565958847118911431818740"
+              "id": "0x0d58fbb8fee6c3647130f059443ef6bca523dcdb-0xcc7ff230365bd730ee4b352cc2492cedac49383e",
+              "rTokenDist": 0,
+              "rsrDist": 0,
+              "destination": "0x0d58fbb8fee6c3647130f059443ef6bca523dcdb"
             }
           ]
         }
@@ -7462,199 +7427,11 @@
       "query": "query getRTokenExchangeRate($id: String!, $fromTime: Int!) { rtoken(id: $id) { snapshots: dailySnapshots( first: 365 where: { timestamp_gte: $fromTime } ) { timestamp rsrExchangeRate } } }",
       "variables": {
         "id": "0xcc7ff230365bd730ee4b352cc2492cedac49383e",
-        "fromTime": 1760883492
+        "fromTime": 1764963329
       },
       "data": {
         "rtoken": {
           "snapshots": [
-            {
-              "timestamp": "1760904149",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1760992203",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761084005",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761177237",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761249517",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761336931",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761433227",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761512977",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761604203",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761692939",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761770705",
-              "rsrExchangeRate": "1.071347711822476352"
-            },
-            {
-              "timestamp": "1761857253",
-              "rsrExchangeRate": "1.075145347630241752"
-            },
-            {
-              "timestamp": "1761950001",
-              "rsrExchangeRate": "1.075145347630241752"
-            },
-            {
-              "timestamp": "1762032603",
-              "rsrExchangeRate": "1.075145347630241752"
-            },
-            {
-              "timestamp": "1762127207",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762209239",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762295515",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762378933",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762472209",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762559397",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762644603",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762731751",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762797605",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762898335",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1762985607",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763074983",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763164419",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763237369",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763335145",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763415859",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763509281",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763593909",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763682335",
-              "rsrExchangeRate": "1.075375021118020165"
-            },
-            {
-              "timestamp": "1763763179",
-              "rsrExchangeRate": "1.075944059466937474"
-            },
-            {
-              "timestamp": "1763847713",
-              "rsrExchangeRate": "1.075944059466937474"
-            },
-            {
-              "timestamp": "1763937005",
-              "rsrExchangeRate": "1.075944059466937474"
-            },
-            {
-              "timestamp": "1764010707",
-              "rsrExchangeRate": "1.075944059466937474"
-            },
-            {
-              "timestamp": "1764096759",
-              "rsrExchangeRate": "1.075976411832097199"
-            },
-            {
-              "timestamp": "1764185049",
-              "rsrExchangeRate": "1.075976411832097199"
-            },
-            {
-              "timestamp": "1764273603",
-              "rsrExchangeRate": "1.075976411832097199"
-            },
-            {
-              "timestamp": "1764370893",
-              "rsrExchangeRate": "1.075993036037041106"
-            },
-            {
-              "timestamp": "1764457505",
-              "rsrExchangeRate": "1.075993036037041106"
-            },
-            {
-              "timestamp": "1764518405",
-              "rsrExchangeRate": "1.075993036037041106"
-            },
-            {
-              "timestamp": "1764618275",
-              "rsrExchangeRate": "1.076007639046857361"
-            },
-            {
-              "timestamp": "1764719655",
-              "rsrExchangeRate": "1.076010985690980075"
-            },
-            {
-              "timestamp": "1764794327",
-              "rsrExchangeRate": "1.076035594225780935"
-            },
-            {
-              "timestamp": "1764885143",
-              "rsrExchangeRate": "1.076828539365032412"
-            },
             {
               "timestamp": "1764977403",
               "rsrExchangeRate": "1.076828539365032412"
@@ -8908,8 +8685,176 @@
               "rsrExchangeRate": "1.320447136929292515"
             },
             {
-              "timestamp": "1791977273",
+              "timestamp": "1791997885",
               "rsrExchangeRate": "1.320447136929292515"
+            },
+            {
+              "timestamp": "1792075411",
+              "rsrExchangeRate": "1.320447136929292515"
+            },
+            {
+              "timestamp": "1792152655",
+              "rsrExchangeRate": "1.330434413091418046"
+            },
+            {
+              "timestamp": "1792265091",
+              "rsrExchangeRate": "1.330434413091418046"
+            },
+            {
+              "timestamp": "1792326667",
+              "rsrExchangeRate": "1.330434413091418046"
+            },
+            {
+              "timestamp": "1792397093",
+              "rsrExchangeRate": "1.330434413091418046"
+            },
+            {
+              "timestamp": "1792539747",
+              "rsrExchangeRate": "1.330434413091418046"
+            },
+            {
+              "timestamp": "1792621073",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1792708947",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1792781597",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1792857335",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1792965027",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1793065723",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1793160819",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1793293875",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1793340719",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1793443245",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1793572483",
+              "rsrExchangeRate": "1.344275019405268732"
+            },
+            {
+              "timestamp": "1793645337",
+              "rsrExchangeRate": "1.358404374206773616"
+            },
+            {
+              "timestamp": "1793708349",
+              "rsrExchangeRate": "1.358404374206773616"
+            },
+            {
+              "timestamp": "1793829361",
+              "rsrExchangeRate": "1.359946979065851952"
+            },
+            {
+              "timestamp": "1793890905",
+              "rsrExchangeRate": "1.360879457400317535"
+            },
+            {
+              "timestamp": "1794084063",
+              "rsrExchangeRate": "1.360879457400317535"
+            },
+            {
+              "timestamp": "1794177396",
+              "rsrExchangeRate": "1.360879457400317535"
+            },
+            {
+              "timestamp": "1794264674",
+              "rsrExchangeRate": "1.360879457400317535"
+            },
+            {
+              "timestamp": "1794325209",
+              "rsrExchangeRate": "1.360879457400317535"
+            },
+            {
+              "timestamp": "1794423497",
+              "rsrExchangeRate": "1.363670527312361097"
+            },
+            {
+              "timestamp": "1794509926",
+              "rsrExchangeRate": "1.364118114975835619"
+            },
+            {
+              "timestamp": "1794583544",
+              "rsrExchangeRate": "1.364118114975835619"
+            },
+            {
+              "timestamp": "1794692763",
+              "rsrExchangeRate": "1.364934053080406493"
+            },
+            {
+              "timestamp": "1794853676",
+              "rsrExchangeRate": "1.364934053080406493"
+            },
+            {
+              "timestamp": "1794924026",
+              "rsrExchangeRate": "1.365644829359790295"
+            },
+            {
+              "timestamp": "1795025178",
+              "rsrExchangeRate": "1.366096858043217846"
+            },
+            {
+              "timestamp": "1795194864",
+              "rsrExchangeRate": "1.366096858043217846"
+            },
+            {
+              "timestamp": "1795295794",
+              "rsrExchangeRate": "1.366096858043217846"
+            },
+            {
+              "timestamp": "1795386124",
+              "rsrExchangeRate": "1.366096858043217846"
+            },
+            {
+              "timestamp": "1795448018",
+              "rsrExchangeRate": "1.367204081467791459"
+            },
+            {
+              "timestamp": "1795563421",
+              "rsrExchangeRate": "1.367447402595475015"
+            },
+            {
+              "timestamp": "1795630698",
+              "rsrExchangeRate": "1.367655955563564909"
+            },
+            {
+              "timestamp": "1795732802",
+              "rsrExchangeRate": "1.367901815802098104"
+            },
+            {
+              "timestamp": "1795815337",
+              "rsrExchangeRate": "1.367901815802098104"
+            },
+            {
+              "timestamp": "1795894644",
+              "rsrExchangeRate": "1.367901815802098104"
+            },
+            {
+              "timestamp": "1795948974",
+              "rsrExchangeRate": "1.367901815802098104"
             }
           ]
         }
