@@ -1,6 +1,6 @@
 import { BaseError, UserRejectedRequestError, zeroAddress } from 'viem'
 import { describe, expect, it } from 'vitest'
-import { isRetired, isUserRejection } from '../migration-state'
+import { isMigrationClosed, isRetired, isUserRejection } from '../migration-state'
 
 const OWNER = '0xf9D78078CB30f0073A0010193bDB3Df8083bA721'
 
@@ -25,5 +25,22 @@ describe('isUserRejection', () => {
     expect(isUserRejection(new BaseError('Execution reverted', { cause: new Error('revert') }))).toBe(false)
     expect(isUserRejection(new Error('HTTP request failed'))).toBe(false)
     expect(isUserRejection(undefined)).toBe(false)
+  })
+})
+
+describe('isMigrationClosed', () => {
+  const HASH = `0x${'a'.repeat(64)}` as const
+
+  it('closes a dismissed record and a lock finished by the old three-step wizard', () => {
+    expect(isMigrationClosed({ acknowledged: true })).toBe(true)
+    expect(isMigrationClosed({ redeem: { hash: HASH }, completed: true })).toBe(true)
+    expect(isMigrationClosed({ redeem: { hash: HASH }, deposit: { hash: HASH } })).toBe(true)
+  })
+
+  it('keeps an open redemption, a pending one and a redeem whose old-wizard lock never finished', () => {
+    expect(isMigrationClosed({})).toBe(false)
+    expect(isMigrationClosed({ redeem: { hash: HASH } })).toBe(false)
+    expect(isMigrationClosed({ pending: { step: 'redeem', hash: HASH } })).toBe(false)
+    expect(isMigrationClosed({ redeem: { hash: HASH }, approve: { hash: HASH } })).toBe(false)
   })
 })

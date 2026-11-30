@@ -2,7 +2,7 @@ import { useCallback, useMemo } from 'react'
 import { erc20Abi, parseAbi, type Address } from 'viem'
 import { useReadContracts } from '@/hooks/use-read-contracts'
 import { readMigrationRecord, type MigrationRecord } from './migration-record'
-import { isRetired } from './migration-state'
+import { isMigrationClosed, isRetired } from './migration-state'
 import { useMigrationRecordsVersion } from './use-migration-record'
 
 export const legacyVaultAbi = parseAbi([
@@ -116,7 +116,7 @@ export const useVoteLockMigrations = (
         const record = readMigrationRecord({ ...candidate, account })
         // Keep the receipt or in-flight redemption visible when the old shares are gone.
         const hasRedemption = !!record.redeem || record.pending?.step === 'redeem'
-        if (record.acknowledged || (shares === 0n && !hasRedemption)) return []
+        if (isMigrationClosed(record) || (shares === 0n && !hasRedemption)) return []
         return [
           {
             ...candidate,
