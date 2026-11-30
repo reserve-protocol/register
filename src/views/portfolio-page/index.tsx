@@ -6,6 +6,7 @@ import { Trans } from '@lingui/react/macro'
 import { useSetAtom } from 'jotai'
 import { Binoculars, Eye, Landmark, X } from 'lucide-react'
 import { MigrationCard } from '@/components/vote-lock/migration/migration-card'
+import { migrationRecordKey } from '@/components/vote-lock/migration/migration-record'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { isAddress } from 'viem'
@@ -31,7 +32,7 @@ import VotingPower from './components/voting-power'
 import { usePortfolio } from './hooks/use-portfolio'
 import { usePortfolioNow } from './hooks/use-portfolio-now'
 import { hasReserveActivity } from './utils'
-import { usePortfolioVoteLockMigrations } from './hooks/use-portfolio-vote-lock-migrations'
+import { migrationKey, usePortfolioVoteLockMigrations } from './hooks/use-portfolio-vote-lock-migrations'
 
 const ConnectPrompt = () => (
   <div data-testid="portfolio-connect-prompt" className="container mx-auto flex min-h-[calc(100vh-96px)] items-center justify-center px-4 py-10">
@@ -140,7 +141,9 @@ const PortfolioPage = () => {
   const [migrationOpen, setMigrationOpen] = useState(false)
   const [selectedMigration, setSelectedMigration] = useState<string>()
   const shownMigration =
-    (selectedMigration && byKey.get(selectedMigration)) || migrations[0]
+    migrations.find(
+      (migration) => migrationKey(migration.chainId, migration.oldVoteLock) === selectedMigration
+    ) ?? migrations[0]
   const rowMigrations = useMemo(
     () => ({
       byKey,
@@ -181,7 +184,7 @@ const PortfolioPage = () => {
     )
   if (isLoading || !data)
     return <PortfolioSkeleton isImpersonating={!!impersonatedAddress} />
-  if (!hasReserveActivity(data)) {
+  if (!hasReserveActivity(data) && (!shownMigration || impersonatedAddress)) {
     if (!impersonatedAddress) return <EmptyPortfolioPrompt />
     // Keep the impersonation banner (and its exit control) even when the
     // impersonated wallet has no activity.
@@ -212,6 +215,7 @@ const PortfolioPage = () => {
       )}
       {!impersonatedAddress && shownMigration && (
         <MigrationCard
+          key={migrationRecordKey(shownMigration)}
           migration={shownMigration}
           page="portfolio"
           layout="banner"

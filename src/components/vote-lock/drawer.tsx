@@ -1,4 +1,5 @@
 import { ReactNode } from 'react'
+import type { Address } from 'viem'
 import {
   Drawer,
   DrawerContent,
@@ -20,6 +21,8 @@ export interface VoteLockDrawerProps {
   onOpenChange?: (open: boolean) => void
   onClose?: () => void
   initialTab?: VoteLockTab
+  /** Connected wallet's old delegate, used only for unset delegation on lock into an optimistic vault. */
+  fallbackDelegate?: Address
   children?: ReactNode
 }
 
@@ -37,6 +40,7 @@ export const VoteLockDrawer = ({
   onOpenChange: controlledOnOpenChange,
   onClose,
   initialTab,
+  fallbackDelegate,
   onRefresh,
   children,
 }: VoteLockDrawerInnerProps) => {
@@ -92,6 +96,7 @@ export const VoteLockDrawer = ({
           stToken={stToken}
           currentTab={currentTab}
           isOptimisticGovernance={isOptimisticGovernance}
+          fallbackDelegate={fallbackDelegate}
           onRefresh={onRefresh}
         />
       </DrawerContent>

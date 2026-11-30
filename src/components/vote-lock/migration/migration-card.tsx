@@ -1,11 +1,16 @@
 import TokenLogo from '@/components/token-logo'
 import { Button } from '@/components/ui/button'
+import { lockCheckboxAtom, stakingInputAtom, type StTokenExtended } from '../atoms'
+import { ExternalVoteLockDrawer } from '../external-vote-lock-drawer'
+import { useReadContracts } from '@/hooks/use-read-contracts'
 import { trackClick } from '@/hooks/useTrackPage'
 import { useWalletModal } from '@/hooks/use-wallet-modal'
 import { cn } from '@/lib/utils'
 import { Trans, useLingui } from '@lingui/react/macro'
+import { useResetAtom } from 'jotai/utils'
 import { ArrowRight, TriangleAlert } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
+import { erc20Abi } from 'viem'
 import { MigrationModal } from './migration-modal'
 import { useMigrationFlow } from './use-migration-flow'
 import type { VoteLockMigration } from './use-vote-lock-migrations'
@@ -86,6 +91,9 @@ export const MigrationCard = ({
   onOpenChange?: (open: boolean) => void
 }) => {
   const [internalOpen, setInternalOpen] = useState(false)
+  const [lockOpen, setLockOpen] = useState(false)
+  const resetInput = useResetAtom(stakingInputAtom)
+  const resetCheckbox = useResetAtom(lockCheckboxAtom)
   const open = controlledOpen ?? internalOpen
   const setOpen = onOpenChange ?? setInternalOpen
   const flow = useMigrationFlow(migration)
@@ -94,11 +102,46 @@ export const MigrationCard = ({
   const track = (cta: string) =>
     trackClick(page, cta, migration.oldVoteLock, migration.oldSymbol, migration.chainId)
 
-  if (flow.record.acknowledged && !open) return null
-
   const isComplete = flow.step === 'done'
   const isPending = flow.isConfirming
-  const isRecovering = !isComplete && !!flow.record.redeem
+  const { chainId, newVoteLock, underlying } = migration
+  const { data } = useReadContracts({
+    contracts: [
+      { address: newVoteLock, chainId, abi: erc20Abi, functionName: 'decimals' },
+      { address: underlying, chainId, abi: erc20Abi, functionName: 'decimals' },
+    ],
+    query: { enabled: isComplete && !flow.record.acknowledged },
+  })
+  const [vaultDecimals, underlyingDecimals] = data?.map(({ result }) => result) ?? []
+  const stToken: StTokenExtended | undefined =
+    vaultDecimals !== undefined && underlyingDecimals !== undefined ? {
+      id: newVoteLock,
+      chainId: chainId as StTokenExtended['chainId'],
+      token: { address: newVoteLock, name: vault, symbol: vault, decimals: vaultDecimals },
+      underlying: { address: underlying, name: symbol, symbol, decimals: underlyingDecimals },
+      governance: { isOptimistic: true },
+    } : undefined
+
+  if (flow.record.acknowledged && !open && !lockOpen) return null
+
+  const lockAction = (
+    <Button
+      data-testid="vote-lock-migration-lock"
+      variant="link"
+      className="min-h-11 w-full"
+      disabled={!stToken || flow.isLoadingDelegate}
+      onClick={() => {
+        if (!stToken) return
+        trackClick(page, 'vote_lock_migration_lock_open', newVoteLock, vault, chainId)
+        resetInput()
+        resetCheckbox()
+        setOpen(false)
+        setLockOpen(true)
+      }}
+    >
+      <Trans>Lock in {vault}</Trans>
+    </Button>
+  )
 
   const card = isComplete ? (
     <Shell
@@ -113,23 +156,20 @@ export const MigrationCard = ({
           chain={migration.chainId}
         />
       }
-      title={<Trans>Your {symbol} is locked in {vault}</Trans>}
-      description={
-        migration.shared ? (
-          <Trans>Your position is in the shared vlRSR vault.</Trans>
-        ) : (
-          <Trans>Your position is in the {vault} vault.</Trans>
-        )
-      }
+      title={<Trans>Redemption complete</Trans>}
+      description={<Trans>{symbol} was returned to your wallet.</Trans>}
       action={
-        <Button
-          data-testid="vote-lock-migration-dismiss"
-          variant="outline"
-          className="h-12 w-full rounded-xl"
-          onClick={flow.acknowledge}
-        >
-          <Trans>Done</Trans>
-        </Button>
+        <>
+          {lockAction}
+          <Button
+            data-testid="vote-lock-migration-dismiss"
+            variant="outline"
+            className="h-12 w-full rounded-xl"
+            onClick={flow.acknowledge}
+          >
+            <Trans>Done</Trans>
+          </Button>
+        </>
       }
     />
   ) : (
@@ -138,35 +178,28 @@ export const MigrationCard = ({
       className={className}
       badge={
         <WarningBadge>
-          {isRecovering ? <Trans>Migration in progress</Trans> : <Trans>Action needed</Trans>}
+          <Trans>Action needed</Trans>
         </WarningBadge>
       }
       title={
         isPending ? (
           <Trans>Your {symbol} transaction is confirming</Trans>
-        ) : isRecovering ? (
-          <Trans>Finish re-locking your {symbol}</Trans>
         ) : (
-          <Trans>Re-lock your {symbol} in {vault}</Trans>
+          <Trans>Redeem your old vote-lock</Trans>
         )
       }
       description={
         isPending ? (
           <Trans>Your transaction was submitted. Check its status before taking another action.</Trans>
-        ) : isRecovering ? (
-          <Trans>
-            Your old vote-lock has been redeemed. Your {symbol} is in your wallet but cannot vote or earn
-            rewards yet. Lock it in {vault} to finish.
-          </Trans>
         ) : context === 'vault' ? (
           <Trans>
             This wallet still holds an old {migration.oldSymbol} vote-lock. You can't vote or earn rewards
-            with it anymore. Redeem its shares, then lock the {symbol} you receive in {vault}.
+            with it anymore. Redeem its shares to return {symbol} to your wallet.
           </Trans>
         ) : (
           <Trans>
             This wallet still holds an old vote-lock for this DTF. You can't vote or earn rewards with it
-            anymore. Redeem its shares, then lock the {symbol} you receive in {vault}.
+            anymore. Redeem its shares to return {symbol} to your wallet.
           </Trans>
         )
       }
@@ -179,10 +212,8 @@ export const MigrationCard = ({
         >
           {isPending ? (
             <Trans>View progress</Trans>
-          ) : isRecovering ? (
-            <Trans>Continue migration</Trans>
           ) : (
-            <Trans>Start migration</Trans>
+            <Trans>Redeem old vote-lock</Trans>
           )}
         </CtaButton>
       }
@@ -192,7 +223,22 @@ export const MigrationCard = ({
   return (
     <>
       {card}
-      <MigrationModal migration={migration} flow={flow} open={open} onOpenChange={setOpen} onTrack={track} />
+      <MigrationModal
+        migration={migration}
+        flow={flow}
+        open={open}
+        onOpenChange={setOpen}
+        onTrack={track}
+        lockAction={lockAction}
+      />
+      {lockOpen && stToken && (
+        <ExternalVoteLockDrawer
+          stToken={stToken}
+          fallbackDelegate={flow.delegatee}
+          open={lockOpen}
+          onOpenChange={setLockOpen}
+        />
+      )}
     </>
   )
 }
@@ -216,7 +262,7 @@ export const MigrationConnectPrompt = ({
           <Trans>Vote-lock upgrade</Trans>
         </WarningBadge>
       }
-      title={<Trans>Old vote-locks need to move to {vault}</Trans>}
+      title={<Trans>Redeem retired vote-locks</Trans>}
       description={
         <Trans>
           Old vote-locks for this DTF no longer vote or earn rewards. If you already moved yours or only locked

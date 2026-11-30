@@ -44,13 +44,12 @@ export const usePortfolioVoteLockMigrations = () => {
   }, [isOwn, wallet, voteLocks, recordsVersion])
 
   const { migrations } = useVoteLockMigrations(candidates, isOwn ? wallet : undefined)
-  const active = migrations.filter((m) => !m.record.acknowledged)
   const byKey = useMemo(
     () =>
       new Map<string, VoteLockMigration>(
-        active.map((m) => [migrationKey(m.chainId, m.oldVoteLock), m])
+        migrations.filter((m) => !m.record.redeem).map((m) => [migrationKey(m.chainId, m.oldVoteLock), m])
       ),
-    [active]
+    [migrations]
   )
-  return { migrations: active, byKey }
+  return { migrations, byKey }
 }

@@ -3,6 +3,7 @@ import {
   MigrationConnectPrompt,
 } from '@/components/vote-lock/migration/migration-card'
 import { useVoteLockMigrations } from '@/components/vote-lock/migration/use-vote-lock-migrations'
+import { migrationRecordKey } from '@/components/vote-lock/migration/migration-record'
 import { walletAtom } from '@/state/atoms'
 import { indexDTFAtom } from '@/state/dtf/atoms'
 import { useAtomValue } from 'jotai'
@@ -32,8 +33,8 @@ export const useDtfVoteLockMigration = () => {
 
   return {
     migration,
-    // Shown in place of the regular vote-lock action until the holder dismisses the completion.
-    isActive: !!migration && !migration.record.acknowledged,
+    // A receipt can keep the optional handoff visible without hiding normal vote-locking.
+    isActive: !!migration && !migration.record.redeem && !migration.record.acknowledged,
     showConnectPrompt: !account && hasRetiredVoteLock,
     retiredNewSymbol,
   }
@@ -50,7 +51,7 @@ const DtfVoteLockMigration = ({
 }) => {
   const { migration, showConnectPrompt, retiredNewSymbol } = useDtfVoteLockMigration()
 
-  if (migration) return <MigrationCard migration={migration} page={page} className={className} />
+  if (migration) return <MigrationCard key={migrationRecordKey(migration)} migration={migration} page={page} className={className} />
   if (allowConnectPrompt && showConnectPrompt) {
     return (
       <MigrationConnectPrompt page={page} vault={retiredNewSymbol || undefined} className={className} />

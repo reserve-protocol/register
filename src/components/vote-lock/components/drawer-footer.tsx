@@ -3,6 +3,7 @@ import { DrawerFooter } from '@/components/ui/drawer'
 import { Trans } from '@lingui/react/macro'
 import { useAtom, useAtomValue } from 'jotai'
 import { Asterisk, OctagonAlert } from 'lucide-react'
+import type { Address } from 'viem'
 import {
   lockCheckboxAtom,
   stTokenAtom,
@@ -89,11 +90,13 @@ const VoteLockDrawerFooter = ({
   stToken,
   currentTab,
   isOptimisticGovernance,
+  fallbackDelegate,
   onRefresh,
 }: {
   stToken: StTokenExtended
   currentTab: VoteLockTab
   isOptimisticGovernance: boolean
+  fallbackDelegate?: Address
   onRefresh?: () => void
 }) => {
   const activeStToken = useAtomValue(stTokenAtom)
@@ -110,6 +113,7 @@ const VoteLockDrawerFooter = ({
           <SubmitLockButton
             stToken={stToken}
             isVaultReady={isVaultReady}
+            fallbackDelegate={isOptimisticGovernance ? fallbackDelegate : undefined}
             onSuccess={onRefresh}
           />
         </>

@@ -118,7 +118,7 @@ test.skip(
   'run prepare-optimistic-governance.mjs first'
 )
 
-test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance, retires its old vault and moves a holder to its new vault from the Register UI`, async ({
+test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance, retires its old vault and lets a holder redeem without re-locking`, async ({
   page,
 }) => {
   test.setTimeout(600_000)
@@ -502,22 +502,11 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
   const oldDelegate = await read<Address>(manifest.oldVault, 'delegates', [
     manifest.proposer,
   ])
-  const isSet = (address: Address) => address.toLowerCase() !== zeroAddress
   const [vaultDelegate, vaultOptimisticDelegate] = await Promise.all([
     read<Address>(manifest.newVault, 'delegates', [manifest.proposer]),
     read<Address>(manifest.newVault, 'optimisticDelegates', [manifest.proposer]),
   ])
-  // An existing new-vault delegation wins; otherwise the old vault's delegate (self when none) carries over.
-  const expectedDelegate = isSet(vaultDelegate)
-    ? vaultDelegate
-    : isSet(oldDelegate)
-      ? oldDelegate
-      : manifest.proposer
-  const expectedOptimisticDelegate = isSet(vaultOptimisticDelegate)
-    ? vaultOptimisticDelegate
-    : expectedDelegate
   if (delegateMode === 'other') expect(getAddress(oldDelegate)).toBe(THIRD_PARTY)
-  if (delegateMode === 'other-fresh') expect(getAddress(expectedDelegate)).toBe(THIRD_PARTY)
   await syncBrowserClock(page)
   const card = page.getByTestId('vote-lock-migration-card')
   const cta = page.getByTestId('vote-lock-migration-cta')
@@ -574,38 +563,19 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
   await expect(next).toBeEnabled({ timeout: 120_000 })
   await capture('modal-redeem', page, modal)
   await next.click()
-  await expect(next).not.toHaveAttribute('data-step', 'redeem', { timeout: 120_000 })
-
-  // A reload after the redeem resumes from the recorded receipt, not from the (now empty) old position.
-  await page.reload()
-  await expect(card).toContainText('Finish re-locking', { timeout: 120_000 })
-  await capture('card-recovering')
-  await cta.click()
-  for (const expected of ['approve', 'deposit']) {
-    await expect(next).toHaveAttribute('data-step', expected, {
-      timeout: 120_000,
-    })
-    await expect(next).toBeEnabled({ timeout: 120_000 })
-    await capture(`modal-${expected}`, page, modal)
-    if (expected === 'deposit') {
-      const shown = getAddress(expectedDelegate)
-      await expect(modal).toContainText(
-        shown === getAddress(manifest.proposer)
-          ? 'delegated to you'
-          : `${shown.slice(0, 6)}...${shown.slice(-4)}`
-      )
-    }
-    await next.click()
-  }
-  await expect(page.getByTestId('vote-lock-migration-done')).toBeVisible({
-    timeout: 120_000,
-  })
+  await expect(modal).toContainText('Redemption complete', { timeout: 120_000 })
+  await expect(next).toHaveCount(0)
   await capture('modal-done', page, modal)
-
-  // Closing the finished flow keeps an acknowledgment until the holder dismisses it.
-  await page.keyboard.press('Escape')
+  await modal.getByTestId('vote-lock-migration-lock').click()
   await expect(modal).toBeHidden()
-  await expect(card).toContainText(`locked in ${newSymbol}`)
+  await expect(page.getByTestId('vote-lock-input')).toHaveValue('')
+  await expect(page.getByTestId('vote-lock-submit')).toBeDisabled()
+  await page.keyboard.press('Escape')
+
+  // A saved redemption keeps the optional link, not the Governance gate.
+  await page.reload()
+  await expect(card).toContainText('Redemption complete', { timeout: 120_000 })
+  await expect(page.getByTestId('vote-lock-open-btn')).toBeVisible({ timeout: 120_000 })
   await capture('card-complete')
   await page.getByTestId('vote-lock-migration-dismiss').click()
   await expect(card).toHaveCount(0)
@@ -618,22 +588,19 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
     (await read<bigint>(manifest.newVault, 'balanceOf', [
       manifest.proposer,
     ])) - newSharesBefore
-  expect(newShares).toBeGreaterThan(0n)
+  expect(newShares).toBe(0n)
   expect(
     (
       await read<Address>(manifest.newVault, 'delegates', [
         manifest.proposer,
       ])
     ).toLowerCase()
-  ).toBe(expectedDelegate.toLowerCase())
-  expect(
-    await read<bigint>(manifest.newVault, 'getVotes', [expectedDelegate])
-  ).toBeGreaterThanOrEqual(newShares)
+  ).toBe(vaultDelegate.toLowerCase())
   expect(
     getAddress(
       await read<Address>(manifest.newVault, 'optimisticDelegates', [manifest.proposer])
     )
-  ).toBe(getAddress(expectedOptimisticDelegate))
+  ).toBe(getAddress(vaultOptimisticDelegate))
 
   writeFileSync(
     `${evidenceDir}/optimistic-governance.json`,
