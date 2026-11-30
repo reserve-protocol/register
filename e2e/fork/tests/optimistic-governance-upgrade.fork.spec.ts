@@ -103,6 +103,7 @@ const readAbi = parseAbi([
   'function feeRecipients(uint256) view returns (address recipient, uint96 portion)',
   'function unstakingDelay() view returns (uint256)',
   'function balanceOf(address) view returns (uint256)',
+  'function allowance(address,address) view returns (uint256)',
   'function getVotes(address) view returns (uint256)',
   'function delegates(address) view returns (address)',
   'function optimisticDelegates(address) view returns (address)',
@@ -603,11 +604,15 @@ test(`${scenario.toUpperCase()}${safeMode ? ' (Safe)' : ''} migrates governance,
     await drawer.getByRole('checkbox').click()
     await capture('drawer-after-redeem', page, page.getByTestId('vote-lock-submit'))
     const lockSubmit = page.getByTestId('vote-lock-submit')
-    if ((await lockSubmit.textContent())?.includes('Approve')) {
+    const allowance = () =>
+      read<bigint>(underlying, 'allowance', [manifest.proposer, manifest.newVault])
+    // The earlier lock may have left enough allowance, so the drawer can skip its approval step.
+    if ((await allowance()) < LOCK_AMOUNT) {
+      await expect(lockSubmit).toBeEnabled({ timeout: 120_000 })
       await lockSubmit.click()
-      await expect(lockSubmit).toContainText(`Vote lock ${underlyingSymbol}`, {
-        timeout: 120_000,
-      })
+      await expect
+        .poll(allowance, { timeout: 120_000 })
+        .toBeGreaterThanOrEqual(LOCK_AMOUNT)
     }
     await expect(lockSubmit).toBeEnabled({ timeout: 120_000 })
     await lockSubmit.click()
