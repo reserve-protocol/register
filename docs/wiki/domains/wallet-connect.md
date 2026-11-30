@@ -68,18 +68,34 @@ variables; do not style kit internals.
 
 Connect-time chain: the kit connects on wagmi's current chain (`useChainId()`:
 the last connected chain, mainnet on a fresh browser), not the wallet's, and
-asks the wallet to switch if it is elsewhere. AppKit behaved the same way (a
-Test Wallet moved to Base while wagmi remembered BSC is switched back to BSC
-at connect on both kits), so this is not new. Fixing it means changing the
-target precedence in the kit's `useWalletConnectors`; it is a follow-up.
+asks the wallet to switch if it is elsewhere. The switch happens in two
+places: inside the wagmi WalletConnect connector's `connect()`, before the
+connection reaches wagmi's store, and again in the kit's `connectWallet` after
+it. Injected wallets keep this behavior. For WalletConnect,
+`src/state/chain/utils/connect-on-wallet-chain.ts` wraps every connector with
+`type === 'walletConnect'` and removes `chainId` from all its connect calls.
+The kit is the only caller that passes one, and an explicit chain is removed
+too. The connector then connects on the wallet's chain, and wagmi records the
+connection. The kit still sends its follow-up switch after that. If the wallet
+rejects or ignores it, the app stays connected on the wallet's chain and shows
+the wrong-network UX. Before this wrapper, a wallet that rejected or ignored
+the first switch left the app disconnected while the wallet showed an
+approved session. Examples are a chain-bound Safe and a mobile wallet without
+that chain. Regression test:
+`src/state/chain/tests/walletconnect-connect-chain.test.tsx`. It reads the
+kit's internal hook by file path. Check it on every kit bump. The project does
+not patch dependencies (`project.md` § Safety Rules), so this fix stays in
+application code.
 
-Safe over WalletConnect is unverified on this kit. The risk follows from the
-paragraph above: a chain-bound Safe on a chain other than wagmi's current one
-is asked to switch at connect and rejects. The RainbowKit-era setup stripped
-`chainId` from WalletConnect connects for this reason (git: `018a47b7e^`,
-`src/state/chain/index.tsx`); it is not restored because it would not cover
-the kit's follow-up switch. `useConnectWithReset` (disconnect-before-open)
-stays.
+Safe over WalletConnect is unverified on this kit with real wallets.
+`useConnectWithReset` (disconnect-before-open) stays.
+
+WalletConnect 2.26.0 has an unhandled rejection at connect (Sentry
+REGISTER-48): `universal-provider` `pair()` stores the session and awaits two
+`persist()` calls before `createProviders()`; a `chainChanged` session event in
+that window reaches `ethereum-provider` `setChainId` → `switchEthereumChain`,
+which calls `request()` with no provider and no `catch`. It is upstream and
+ignored in Sentry.
 
 Manual matrix (needs real wallets; rerun on every kit bump): MetaMask and
 Rabby extensions; WalletConnect QR and the mobile wallet list; Ledger via

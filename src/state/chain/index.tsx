@@ -20,6 +20,7 @@ import { hashFn, structuralSharing } from 'wagmi/query'
 import { dtfSdkChains, registerRpcUrls } from '@/utils/rpc-urls'
 
 import AtomUpdater from './updaters/AtomUpdater'
+import { connectOnWalletChain } from './utils/connect-on-wallet-chain'
 
 const APP_NAME = 'Reserve Register'
 
@@ -45,7 +46,7 @@ const connectors = connectorsForWallets(
     appIcon: `${window.location.origin}/logo192.png`,
     projectId: import.meta.env.VITE_WALLETCONNECT_ID || 'test-project',
   }
-)
+).map(connectOnWalletChain)
 
 export const wagmiConfig = createConfig({
   chains: [mainnet, base, arbitrum, bsc],
