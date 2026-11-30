@@ -12,6 +12,7 @@ export const legacyVaultAbi = parseAbi([
   'function asset() view returns (address)',
   'function symbol() view returns (string)',
   'function delegates(address) view returns (address)',
+  'function previewRedeem(uint256) view returns (uint256)',
 ])
 
 export type MigrationCandidate = {

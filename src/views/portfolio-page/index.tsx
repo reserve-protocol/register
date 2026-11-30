@@ -7,7 +7,7 @@ import { useSetAtom } from 'jotai'
 import { Binoculars, Eye, Landmark, X } from 'lucide-react'
 import { MigrationCard } from '@/components/vote-lock/migration/migration-card'
 import { migrationRecordKey } from '@/components/vote-lock/migration/migration-record'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { isAddress } from 'viem'
 import { useAccount } from 'wagmi'
@@ -138,8 +138,9 @@ const PortfolioPage = () => {
 
   usePortfolioNow()
   const { migrations, byKey } = usePortfolioVoteLockMigrations()
-  const [migrationOpen, setMigrationOpen] = useState(false)
+  const migrationRef = useRef<HTMLElement>(null)
   const [selectedMigration, setSelectedMigration] = useState<string>()
+  const [migrationFocus, setMigrationFocus] = useState(0)
   const shownMigration =
     migrations.find(
       (migration) => migrationKey(migration.chainId, migration.oldVoteLock) === selectedMigration
@@ -149,11 +150,18 @@ const PortfolioPage = () => {
       byKey,
       onMigrate: (key: string) => {
         setSelectedMigration(key)
-        setMigrationOpen(true)
+        setMigrationFocus((count) => count + 1)
       },
     }),
     [byKey]
   )
+
+  useEffect(() => {
+    if (!migrationFocus) return
+    const banner = migrationRef.current
+    banner?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    banner?.querySelector<HTMLButtonElement>('[data-testid="vote-lock-migration-cta"]')?.focus({ preventScroll: true })
+  }, [migrationFocus])
 
   useEffect(() => {
     setPortfolioData(data ?? null)
@@ -215,13 +223,12 @@ const PortfolioPage = () => {
       )}
       {!impersonatedAddress && shownMigration && (
         <MigrationCard
+          ref={migrationRef}
           key={migrationRecordKey(shownMigration)}
           migration={shownMigration}
           page="portfolio"
           layout="banner"
           context="vault"
-          open={migrationOpen}
-          onOpenChange={setMigrationOpen}
         />
       )}
       {/* Top section: Chart + Sidebar */}

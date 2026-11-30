@@ -1,5 +1,6 @@
 import TransactionButton from '@/components/ui/transaction-button'
 import { walletAtom } from '@/state/atoms'
+import { shortenAddress } from '@/utils'
 import { Trans, useLingui } from '@lingui/react/macro'
 import {
   prepareContractCall,
@@ -244,18 +245,19 @@ const SubmitLockButton = ({
   return (
     <>
       {canLock && fallback && (fallbackNormal || fallbackFast) && (
-        <div className="mx-4 mb-2 break-all text-sm text-legend">
-          {fallbackNormal && (
-            <p>
-              <Trans>Normal delegate after locking: {fallback}</Trans>
-            </p>
+        <p
+          data-testid="vote-lock-fallback-delegate"
+          className="mx-4 mb-2 text-sm text-legend"
+          title={fallback}
+        >
+          {fallbackNormal && fallbackFast ? (
+            <Trans>Your votes stay delegated to {shortenAddress(fallback)}</Trans>
+          ) : fallbackNormal ? (
+            <Trans>Your normal votes stay delegated to {shortenAddress(fallback)}</Trans>
+          ) : (
+            <Trans>Your fast votes stay delegated to {shortenAddress(fallback)}</Trans>
           )}
-          {fallbackFast && (
-            <p>
-              <Trans>Fast delegate after locking: {fallback}</Trans>
-            </p>
-          )}
-        </div>
+        </p>
       )}
       <TransactionButton
         chain={stToken.chainId}

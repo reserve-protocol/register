@@ -29,6 +29,14 @@ export const useMigrationFlow = ({
     chainId,
     query: { enabled: !record.delegate && !record.acknowledged },
   })
+  const { data: estimate } = useReadContract({
+    address: oldVoteLock,
+    abi: legacyVaultAbi,
+    functionName: 'previewRedeem',
+    args: [shares],
+    chainId,
+    query: { enabled: !done && shares > 0n },
+  })
   const { data: oldShares } = useReadContract({
     address: oldVoteLock,
     abi: legacyVaultAbi,
@@ -138,6 +146,9 @@ export const useMigrationFlow = ({
   return {
     record,
     step: done ? 'done' as const : 'redeem' as const,
+    shares,
+    estimate,
+    redeemed: record.redeem?.assets,
     delegatee: record.delegate ?? oldDelegate,
     isLoadingDelegate,
     isSigning,

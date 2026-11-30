@@ -139,12 +139,9 @@ describe('drawer-scoped vault target', () => {
       </Provider>
     )
 
-    expect(
-      screen.getByText(`Normal delegate after locking: ${DELEGATE}`)
-    ).toBeVisible()
-    expect(
-      screen.getByText(`Fast delegate after locking: ${DELEGATE}`)
-    ).toBeVisible()
+    expect(screen.getByTestId('vote-lock-fallback-delegate')).toHaveTextContent(
+      'Your votes stay delegated to 0xb209...5015'
+    )
     expect(screen.getByRole('button', { name: 'Vote lock RSR' })).toBeDisabled()
     await act(async () => {
       store.set(stakingInputAtom, '1')
@@ -273,6 +270,30 @@ describe('drawer-scoped vault target', () => {
       })
     }
   )
+
+  it.each([
+    ['both seats', zeroAddress, zeroAddress, 'Your votes stay delegated to 0xb209...5015'],
+    ['the normal seat', zeroAddress, SAFE, 'Your normal votes stay delegated to 0xb209...5015'],
+    ['the fast seat', SAFE, zeroAddress, 'Your fast votes stay delegated to 0xb209...5015'],
+  ] as const)('names the carried-over delegate for %s', (_, delegate, optimisticDelegate, text) => {
+    const store = createStore()
+    store.set(walletAtom, SAFE)
+    store.set(stTokenAtom, currentVault)
+    store.set(voteLockStateAtom, { ...state, delegate, optimisticDelegate })
+
+    render(
+      <Provider store={store}>
+        <VoteLockDrawerFooter
+          stToken={currentVault}
+          currentTab="lock"
+          isOptimisticGovernance
+          fallbackDelegate={DELEGATE}
+        />
+      </Provider>
+    )
+
+    expect(screen.getByTestId('vote-lock-fallback-delegate')).toHaveTextContent(text)
+  })
 
   it.each([
     ['account', { account: DELEGATE }],
