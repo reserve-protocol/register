@@ -68,18 +68,26 @@ variables; do not style kit internals.
 
 Connect-time chain: the kit connects on wagmi's current chain (`useChainId()`:
 the last connected chain, mainnet on a fresh browser), not the wallet's, and
-asks the wallet to switch if it is elsewhere. AppKit behaved the same way (a
-Test Wallet moved to Base while wagmi remembered BSC is switched back to BSC
-at connect on both kits), so this is not new. Fixing it means changing the
-target precedence in the kit's `useWalletConnectors`; it is a follow-up.
+asks the wallet to switch if it is elsewhere. Injected wallets keep this.
+WalletConnect does not: `patches/solariskit@1.12.1.patch` makes the kit's
+`useWalletConnectors` send no chain for `type === 'walletConnect'`, so neither
+the wagmi connector nor the kit asks for a switch, and the wallet connects on
+its own chain. The app's wrong-network UX handles a mismatch. Before the patch,
+a wallet that rejected or ignored the switch (a chain-bound Safe, or a mobile
+wallet without that chain) left the app disconnected while the wallet showed
+an approved session. Regression test:
+`src/state/chain/tests/walletconnect-connect-chain.test.tsx`. On a kit bump,
+re-apply the patch or drop it if upstream changed the target precedence.
 
-Safe over WalletConnect is unverified on this kit. The risk follows from the
-paragraph above: a chain-bound Safe on a chain other than wagmi's current one
-is asked to switch at connect and rejects. The RainbowKit-era setup stripped
-`chainId` from WalletConnect connects for this reason (git: `018a47b7e^`,
-`src/state/chain/index.tsx`); it is not restored because it would not cover
-the kit's follow-up switch. `useConnectWithReset` (disconnect-before-open)
-stays.
+Safe over WalletConnect is unverified on this kit with real wallets.
+`useConnectWithReset` (disconnect-before-open) stays.
+
+WalletConnect 2.26.0 has an unhandled rejection at connect (Sentry
+REGISTER-48): `universal-provider` `pair()` stores the session and awaits two
+`persist()` calls before `createProviders()`; a `chainChanged` session event in
+that window reaches `ethereum-provider` `setChainId` → `switchEthereumChain`,
+which calls `request()` with no provider and no `catch`. It is upstream and
+ignored in Sentry.
 
 Manual matrix (needs real wallets; rerun on every kit bump): MetaMask and
 Rabby extensions; WalletConnect QR and the mobile wallet list; Ledger via
