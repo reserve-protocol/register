@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-bsc/prod/gn",
-    "capturedAt": "2026-10-14T14:41:29.877Z",
+    "capturedAt": "2026-11-30T20:10:06.178Z",
     "dtf": "0xa0fe4e0aeca5479705ce996615b2eacb6b6a10fb",
     "chainId": 56,
     "query": "GetIndexDTF"
@@ -9,10 +9,11 @@
   "data": {
     "dtf": {
       "id": "0xa0fe4e0aeca5479705ce996615b2eacb6b6a10fb",
+      "version": "5.0.0",
       "proxyAdmin": "0xaec9a8c5f3d46fa570297669738010fab3d447ec",
       "timestamp": "1780691026",
       "deployer": "0x8d2aa07f1a245d72b009c344690edd8e22a9e993",
-      "ownerAddress": "0x57979cc4930aa511f8804cc3805f2f947ef5d8bc",
+      "ownerAddress": "0x823677ea4c1abb3e4f26eee767c550f48425e042",
       "admins": [
         "0x823677ea4c1abb3e4f26eee767c550f48425e042"
       ],
@@ -22,6 +23,9 @@
       "mandate": "The Reserve AI Photonics DTF (PHOTON) aims to be a weighted basket of public, US-listed photonics companies at the center of the AI buildout.\n\nThe basket shall be composed of companies that generate significant revenue from AI data-center photonics demand, weighted by market capitalization with a 20% cap and a $5B minimum market cap, rebalanced quarterly.",
       "auctionDelay": "0",
       "auctionLength": "900",
+      "maxAuctionLength": null,
+      "tradeAllowlistEnabled": null,
+      "tradeTokenAllowlist": [],
       "auctionApprovers": [
         "0x823677ea4c1abb3e4f26eee767c550f48425e042"
       ],
@@ -31,11 +35,14 @@
       "brandManagers": [
         "0x7daaf7bc2ee8bf4c0ac7f37e6b6cfaeb3ed9a868"
       ],
-      "totalRevenue": "327257879817967308963",
-      "protocolRevenue": "109186691153892036833",
-      "governanceRevenue": "218071188664075272130",
+      "totalRevenue": "413607861809017387072",
+      "protocolRevenue": "137970018484242063212",
+      "governanceRevenue": "275637843324775323860",
       "externalRevenue": "0",
+      "selfRevenue": "0",
       "feeRecipients": "0x0c2c5064c32800b26d3e0e8a031f366a892ae793:1000000000000000000",
+      "immutableFeeRecipients": null,
+      "folioFeeForSelf": null,
       "bidsEnabled": true,
       "trustedFillerRegistry": "0x08424d7c52bf9edd4070701591ea3fe6dca6449b",
       "trustedFillerEnabled": true,
@@ -44,13 +51,13 @@
       "ownerGovernance": {
         "id": "0xf6f73c085b22d791705b8173712f37a2feee58e1",
         "name": "Reserve Optimistic Governor",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "votingDelay": "172800",
         "votingPeriod": "259200",
-        "proposalThreshold": "1000000000000000",
+        "proposalThreshold": "10000000000000000",
         "proposalThresholdExact": true,
         "lateQuorumVoteExtension": "172800",
-        "quorumVotes": "11344038738202524499024611",
+        "quorumVotes": "53222496146230904938788567",
         "quorumNumerator": "100000000000000000",
         "quorumDenominator": "1000000000000000000",
         "isOptimistic": true,
@@ -72,7 +79,7 @@
             "0xf770497bc14da0e88f65a5c446484c7cecbea661"
           ],
           "executionDelay": "172800",
-          "type": "TRADING"
+          "type": "OWNER"
         }
       },
       "legacyAdmins": [
@@ -80,16 +87,27 @@
         "0x1f294065be98e6ff9b89f9992637495d775a4105",
         "0x3dde17cfd36e740cb7452cb2f59fc925eacb91ab"
       ],
+      "legacyAdminGovernances": [
+        {
+          "id": "0x1f294065be98e6ff9b89f9992637495d775a4105",
+          "token": {
+            "id": "0x2575953e4644da528d6a61eff1095b2eb757d71f",
+            "governance": {
+              "id": "0xd3055f12570b4959933deb07b0b58b6aeb594447"
+            }
+          }
+        }
+      ],
       "tradingGovernance": {
         "id": "0xf6f73c085b22d791705b8173712f37a2feee58e1",
         "name": "Reserve Optimistic Governor",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "votingDelay": "172800",
         "votingPeriod": "259200",
-        "proposalThreshold": "1000000000000000",
+        "proposalThreshold": "10000000000000000",
         "proposalThresholdExact": true,
         "lateQuorumVoteExtension": "172800",
-        "quorumVotes": "11344038738202524499024611",
+        "quorumVotes": "53222496146230904938788567",
         "quorumNumerator": "100000000000000000",
         "quorumDenominator": "1000000000000000000",
         "isOptimistic": true,
@@ -111,7 +129,7 @@
             "0xf770497bc14da0e88f65a5c446484c7cecbea661"
           ],
           "executionDelay": "172800",
-          "type": "TRADING"
+          "type": "OWNER"
         }
       },
       "legacyAuctionApprovers": [
@@ -123,14 +141,14 @@
         "name": "Reserve AI Photonics DTF (BSC)",
         "symbol": "PHOTON",
         "decimals": 18,
-        "totalSupply": "27954544278724849701335",
-        "currentHolderCount": "2439",
-        "cumulativeHolderCount": "2924",
-        "transferCount": "67430",
-        "mintCount": "2851",
-        "burnCount": "2753",
-        "totalBurned": "76230301585025901921878",
-        "totalMinted": "104184845863750751623213"
+        "totalSupply": "32904957044876417759146",
+        "currentHolderCount": "2398",
+        "cumulativeHolderCount": "2943",
+        "transferCount": "75227",
+        "mintCount": "3729",
+        "burnCount": "3245",
+        "totalBurned": "84805201953927794802056",
+        "totalMinted": "117710158998804212561202"
       },
       "stToken": {
         "id": "0xe744c8157c346b2931807f42552c8cbc0bb6d34f",
@@ -140,21 +158,21 @@
           "name": "Vote-Locked Reserve Rights",
           "symbol": "vlRSR",
           "decimals": 18,
-          "totalSupply": "480670873647115674169100110",
-          "currentHolderCount": "54",
-          "cumulativeHolderCount": "64",
+          "totalSupply": "526572378233851092702646835",
+          "currentHolderCount": "51",
+          "cumulativeHolderCount": "65",
           "transferCount": "1",
-          "mintCount": "158",
-          "burnCount": "17",
-          "totalBurned": "94199259304958630904535414",
-          "totalMinted": "574870132952074305073635524"
+          "mintCount": "167",
+          "burnCount": "24",
+          "totalBurned": "109388798454642709518321819",
+          "totalMinted": "635961176688493802220968654"
         },
-        "currentDelegates": "51",
-        "totalDelegates": "68",
-        "delegatedVotesRaw": "480670872647115674169100110",
-        "currentOptimisticDelegates": "52",
-        "totalOptimisticDelegates": "69",
-        "optimisticDelegatedVotesRaw": "480670872647115674169100110",
+        "currentDelegates": "49",
+        "totalDelegates": "69",
+        "delegatedVotesRaw": "526572377233851092702646835",
+        "currentOptimisticDelegates": "50",
+        "totalOptimisticDelegates": "70",
+        "optimisticDelegatedVotesRaw": "526572377233851092702646835",
         "underlying": {
           "name": "Reserve Rights",
           "symbol": "RSR",
@@ -164,13 +182,13 @@
         "governance": {
           "id": "0xbaf703e7891943d46ee462a4ec74945b09c67b86",
           "name": "Reserve Optimistic Governor",
-          "version": "1.0.0",
+          "version": "1.1.0",
           "votingDelay": "172800",
           "votingPeriod": "259200",
-          "proposalThreshold": "1000000000000000",
+          "proposalThreshold": "10000000000000000",
           "proposalThresholdExact": true,
           "lateQuorumVoteExtension": "172800",
-          "quorumVotes": null,
+          "quorumVotes": "53222496146230904938788567",
           "quorumNumerator": "100000000000000000",
           "quorumDenominator": "1000000000000000000",
           "isOptimistic": true,

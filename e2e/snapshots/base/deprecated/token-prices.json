@@ -1,119 +1,239 @@
 {
   "_meta": {
-    "source": "https://api.reserve.org/current/prices?chainId=8453&tokens=0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825,0x1C4CcA7C5DB003824208aDDA61Bd749e55F463a3,0x731814e491571A2e9eE3c5b1F7f3b962eE8f4870,0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4,0x58Db197E91Bc8Cf1587F75850683e4bd0730e6BF,0x0b3AE50BaBE7FFa4E1A50569ceE6bDEFd4ccAeE0,0x98aC5B33A4Ef1151f138941c979211599c2fF953,0xA4A2E2ca3fBfE21aed83471D28b6f65A233C6e00,0xFAC77f01957ed1B3DD1cbEa992199B8f85B6E886,0xC44141a684f6AA4E36cD9264ab55550B03C88643,0x815269d17c10f0f3df7249370e0c1b9efe781aa8",
-    "capturedAt": "2026-10-14T14:41:22.619Z",
+    "source": "https://api.reserve.org/current/prices?chainId=8453&tokens=0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825,0x1C4CcA7C5DB003824208aDDA61Bd749e55F463a3,0x731814e491571A2e9eE3c5b1F7f3b962eE8f4870,0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4,0x58Db197E91Bc8Cf1587F75850683e4bd0730e6BF,0x0b3AE50BaBE7FFa4E1A50569ceE6bDEFd4ccAeE0,0x98aC5B33A4Ef1151f138941c979211599c2fF953,0xA4A2E2ca3fBfE21aed83471D28b6f65A233C6e00,0xFAC77f01957ed1B3DD1cbEa992199B8f85B6E886,0xC44141a684f6AA4E36cD9264ab55550B03C88643,0x815269d17c10f0f3df7249370e0c1b9efe781aa8,0x64712fbdf19ae8b5b3b6d0478750e3d5e1a17718,0xce1eab31756a48915b7e7bb79c589835aac6242d,0x2d90785e30a9df6cce329c0171cb8ba0f4a5c17b,0xaea742f80922f7c94b8fd91686c9dfbdfe90d9e6,0xab964f7b7b6391bd6c4e8512ef00d01f255d9c0d,0xbf8566956b4e2d8beb90c4c19dbb8c67a9290c36,0xcf67815cce72e682eb4429eca46843bed81ca739,0x1185cb5122edad199bdbc0cbd7a0457e448f23c7,0x504a26cf29674bc77a9341e73f88ccecc864034c,0x73cb479f2ccf77bad90bcda91e3987358437240a,0x76c71f1703fbf19ffdcf3051e1e684cb9934510f,0x79dacb99a8698052a9898e81fdf883c29efb93cb,0x8ac984f596bac8197859434ecbab3e4595d7bb06,0xbdc27118ca76b375c6887b0ff068afb03dfc21a0,0xc796e499cc8f599a2a8280825d8bda92f7a895e0",
+    "capturedAt": "2026-11-30T20:09:57.937Z",
     "dtf": "0x47686106181b3cefe4eaf94c4c10b48ac750370b",
     "chainId": 8453
   },
   "data": [
     {
       "address": "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
-      "price": 0.01932456851431483,
-      "timestamp": 1791988882,
+      "price": 0.01210818505757276,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0x1C4CcA7C5DB003824208aDDA61Bd749e55F463a3",
-      "price": 0.004335576442801094,
-      "timestamp": 1791988882,
+      "price": 0.0021555198361901374,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0x731814e491571A2e9eE3c5b1F7f3b962eE8f4870",
-      "price": 0.0010281283206043863,
-      "timestamp": 1791988882,
+      "price": 0.0005999762232127408,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4",
-      "price": 0.004928008106122127,
-      "timestamp": 1791988882,
+      "price": 0.0021705812254853214,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0x58Db197E91Bc8Cf1587F75850683e4bd0730e6BF",
-      "price": 0.00027517432325115354,
-      "timestamp": 1791988882,
+      "price": 0.00011911382697477673,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0x0b3AE50BaBE7FFa4E1A50569ceE6bDEFd4ccAeE0",
-      "price": 0.0009713568399774352,
-      "timestamp": 1791988882,
+      "price": 0.0006754912943427228,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0x98aC5B33A4Ef1151f138941c979211599c2fF953",
-      "price": 0.00017181672148965392,
-      "timestamp": 1791988882,
+      "price": 0.00008654476864832877,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0xA4A2E2ca3fBfE21aed83471D28b6f65A233C6e00",
-      "price": 0.1828173263698869,
-      "timestamp": 1791988882,
+      "price": 0.12479212795606542,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0xFAC77f01957ed1B3DD1cbEa992199B8f85B6E886",
-      "price": 0.000788175447567388,
-      "timestamp": 1791988882,
+      "price": 0.0003816145175894268,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0xC44141a684f6AA4E36cD9264ab55550B03C88643",
-      "price": 0.0011743784509022487,
-      "timestamp": 1791988882,
+      "price": 0.0003813231869176446,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
-      "address": "0x815269D17C10f0F3dF7249370E0c1B9efe781aa8",
-      "price": 0.0002375429479212195,
-      "timestamp": 1791988882,
+      "address": "0x815269d17c10f0f3df7249370e0c1b9efe781aa8",
+      "price": 0.00010151467538369188,
+      "timestamp": 1796069396,
       "priceSources": [
-        "zapper",
         "alchemy",
-        "defillama"
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x64712fbdf19ae8b5b3b6d0478750e3d5e1a17718",
+      "price": 0.00039687961604950464,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xce1eab31756a48915b7e7bb79c589835aac6242d",
+      "price": 0.00005143385180374308,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x2d90785e30a9df6cce329c0171cb8ba0f4a5c17b",
+      "price": 0.0000981686286918323,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xaea742f80922f7c94b8fd91686c9dfbdfe90d9e6",
+      "price": 0.000013593116847573402,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xab964f7b7b6391bd6c4e8512ef00d01f255d9c0d",
+      "price": 0.0003607490813445044,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xbf8566956b4e2d8beb90c4c19dbb8c67a9290c36",
+      "price": 0.00010622435734452378,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xcf67815cce72e682eb4429eca46843bed81ca739",
+      "price": 0.00014524603409435557,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x1185cb5122edad199bdbc0cbd7a0457e448f23c7",
+      "price": 0.000038404726633839857,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x504a26cf29674bc77a9341e73f88ccecc864034c",
+      "price": 0.000019481683003489044,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x73cb479f2ccf77bad90bcda91e3987358437240a",
+      "price": 0.00000802716165918686,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x76c71f1703fbf19ffdcf3051e1e684cb9934510f",
+      "price": 0.000018397912809378865,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x79dacb99a8698052a9898e81fdf883c29efb93cb",
+      "price": 0.00004383122222167763,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x8ac984f596bac8197859434ecbab3e4595d7bb06",
+      "price": 0.000021951424645585365,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xbdc27118ca76b375c6887b0ff068afb03dfc21a0",
+      "price": 0.000035190321084207535,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xc796e499cc8f599a2a8280825d8bda92f7a895e0",
+      "price": 0.00013081376531503023,
+      "timestamp": 1796069396,
+      "priceSources": [
+        "alchemy",
+        "zapper"
       ]
     }
   ]

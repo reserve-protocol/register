@@ -140,7 +140,10 @@ test('governance page renders snapshot proposal rows offline @smoke', async ({
   const newest = [...allProposals].sort(
     (a, b) => Number(b.creationTime) - Number(a.creationTime)
   )[0]
-  const title = newest.description.split(/\r?\n/)[0].replaceAll('#', '').trim()
+  const title = newest.description
+    .split(/\r?\n/)[0]
+    .replace(/^#+\s*/, '')
+    .trim()
   await expect(proposals.getByTestId('proposal-list-item').first()).toContainText(
     title.slice(0, 40)
   )

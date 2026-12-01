@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-base/prod/gn",
-    "capturedAt": "2026-10-14T14:40:45.236Z",
+    "capturedAt": "2026-11-30T20:09:26.824Z",
     "dtf": "0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8",
     "chainId": 8453,
     "query": "getGovernanceStats"
@@ -231,7 +231,7 @@
       },
       {
         "id": "0xf9edb4491fbd5e1185e05ecba2d69251dd869096",
-        "proposalCount": "10",
+        "proposalCount": "12",
         "proposals": [
           {
             "id": "111337429388977163548785296806473337490511918976677753366781905746718791330309",
@@ -256,17 +256,36 @@
             "id": "1127023768328844770879405357677759086804432550816318101624067444976006130061",
             "description": "# October 2026 Universal wind-down \n [https://forum.reserve.org/t/rfc-migrate-lcap-away-from-universal-assets/1663](https://forum.reserve.org/t/rfc-migrate-lcap-away-from-universal-assets/1663) \n October 2026 Universal wind-down",
             "creationTime": "1791739113",
-            "state": "QUEUED",
+            "state": "EXECUTED",
             "forWeightedVotes": "22635305000000000000000000",
             "abstainWeightedVotes": "0",
             "againstWeightedVotes": "0",
             "executionETA": "1792005793",
-            "executionTime": null,
+            "executionTime": "1792044335",
             "quorumVotes": "8650384897208864492008593",
             "voteStart": "1791746313",
             "voteEnd": "1791832713",
-            "executionBlock": null,
+            "executionBlock": "52627494",
             "creationBlock": "52474883",
+            "proposer": {
+              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+            }
+          },
+          {
+            "id": "114633124229033101070026623406945431796912795392117829748715595780361173435504",
+            "description": "# December 2026 Rebalance \n [December 2026 Rebalance](December 2026 Rebalance) \n Rebalance of LCAP with the indicative weights shared by CF Benchmarks on November 25, 2026. No asset coming in, and no asset coming out.\n\nIndicative weights: BTC 42.55%, ETH 20.90%, XRP 13.99%, HYPE 10.04%, SOL 9.26%, DOGE 1.90%, ADA 1.36%.",
+            "creationTime": "1795803634",
+            "state": "QUEUED",
+            "forWeightedVotes": "14249508230658729260492225",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1796228174",
+            "executionTime": null,
+            "quorumVotes": "8168781093311754111523488",
+            "voteStart": "1795810834",
+            "voteEnd": "1795897234",
+            "executionBlock": null,
+            "creationBlock": "63066294",
             "proposer": {
               "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
             }
@@ -422,15 +441,34 @@
             "proposer": {
               "address": "0xd84e0c72dc2f8363b46d4adfc58bfd82e49222d9"
             }
+          },
+          {
+            "id": "94006460255414512433100013431136570637800414513698732017739964112667604434518",
+            "description": "# LCAP Universal wind-down: eject uXLM leftover \n [https://forum.reserve.org/t/1650](https://forum.reserve.org/t/1650) \n Removes the remaining uXLM (~0.03% of the basket, ~$1,400) left over from the October 2026 Universal wind-down. uXLM is set to 0 with no replacement; all other constituents are unchanged. This completes the migration out of Universal assets for LCAP.",
+            "creationTime": "1793819833",
+            "state": "EXECUTED",
+            "forWeightedVotes": "13623313000000000000000000",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1794141331",
+            "executionTime": "1794315184",
+            "quorumVotes": "8669894793311754111523488",
+            "voteStart": "1793827033",
+            "voteEnd": "1793913433",
+            "executionBlock": "55624043",
+            "creationBlock": "53515243",
+            "proposer": {
+              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+            }
           }
         ]
       }
     ],
     "stakingToken": {
       "id": "0x45a96cd0e4d89a41eebf3cc4204b00b1cf1582fa",
-      "totalDelegates": "79",
+      "totalDelegates": "81",
       "token": {
-        "totalSupply": "86493475972088644920085934"
+        "totalSupply": "81587810933117541115234888"
       },
       "delegates": [
         {
@@ -441,7 +479,7 @@
         {
           "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015",
           "delegatedVotes": "13623313",
-          "numberVotes": 15
+          "numberVotes": 17
         },
         {
           "address": "0x106d88588d6ddd1ef2fb370e1791ee664978647e",
@@ -457,11 +495,6 @@
           "address": "0x49b4564cb533e092d43c628386258f0b78d86c52",
           "delegatedVotes": "9011992",
           "numberVotes": 12
-        },
-        {
-          "address": "0x04f6980cbec49220e8bd380e89e962f9e5cf50fc",
-          "delegatedVotes": "5011137",
-          "numberVotes": 4
         },
         {
           "address": "0x292372c183f4e3a750107b1b4d7354f2cf1d76d0",
@@ -482,6 +515,11 @@
           "address": "0x9458579d65e99c59858fdea120fa59dc618e732c",
           "delegatedVotes": "1819477.290819645604662491",
           "numberVotes": 8
+        },
+        {
+          "address": "0xe02af7f8f9ecaf51cb123e961e6c09c5ed09da6a",
+          "delegatedVotes": "1658879.487701330899992183",
+          "numberVotes": 0
         }
       ]
     }

@@ -1,86 +1,77 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/current/dtf?address=0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8&chainId=8453",
-    "capturedAt": "2026-10-14T14:40:41.507Z",
+    "capturedAt": "2026-11-30T20:09:22.187Z",
     "dtf": "0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8",
     "chainId": 8453
   },
   "data": {
-    "price": 6.819787734743215,
-    "marketCap": 4864226.465457641,
-    "totalSupply": 713251.8862246954,
+    "price": 4.779411922130285,
+    "marketCap": 2888282.006359145,
+    "totalSupply": 604317.446040888,
     "basket": [
       {
         "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
-        "amount": 0.0000352,
-        "amountRaw": "3520",
+        "amount": 0.00003512,
+        "amountRaw": "3512",
         "decimals": 8,
-        "price": 81873.5419076325,
-        "weight": "42.25",
-        "priceSource": "zapper, alchemy, defillama"
+        "price": 57999.73165138575,
+        "weight": "42.63",
+        "priceSource": "chainlink, coinbase, kraken, defillama, alchemy, zapper"
       },
       {
         "address": "0x4200000000000000000000000000000000000006",
-        "amount": 0.000580193733608848,
-        "amountRaw": "580193733608848",
+        "amount": 0.000591120220710122,
+        "amountRaw": "591120220710122",
         "decimals": 18,
-        "price": 2419.6664280333516,
-        "weight": "20.59",
-        "priceSource": "zapper, zapper-decompose, alchemy, defillama"
+        "price": 1620.5480597782241,
+        "weight": "20.04",
+        "priceSource": "chainlink, coinbase, kraken, defillama, alchemy, zapper"
       },
       {
-        "address": "0x2615a94df961278DcbC41Fb0a54fEc5f10a693aE",
-        "amount": 0.653072001346067,
-        "amountRaw": "653072001346066991",
-        "decimals": 18,
-        "price": 1.3315248900183423,
-        "weight": "12.75",
-        "priceSource": "coinbase, alchemy, defillama"
+        "address": "0xcb585250f852C6c6bf90434AB21A00f02833a4af",
+        "amount": 0.667409,
+        "amountRaw": "667409",
+        "decimals": 6,
+        "price": 0.9230054102954016,
+        "weight": "12.89",
+        "priceSource": "defillama, alchemy, zapper"
       },
       {
-        "address": "0x9B8Df6E244526ab5F6e6400d331DB28C8fdDdb55",
-        "amount": 0.007187972629734225,
-        "amountRaw": "7187972629734225",
-        "decimals": 18,
-        "price": 103.6379820154442,
-        "weight": "10.92",
-        "priceSource": "coinbase, alchemy, defillama"
+        "address": "0xcbADA732173e39521CDBE8bf59a6Dc85A9fc7b8c",
+        "amount": 0.453866,
+        "amountRaw": "453866",
+        "decimals": 6,
+        "price": 0.14268627069276119,
+        "weight": "1.35",
+        "priceSource": "defillama, alchemy, zapper"
       },
       {
-        "address": "0x12E96C2BFEA6E835CF8Dd38a5834fa61Cf723736",
-        "amount": 1.6473792126457225,
-        "amountRaw": "1647379212645722454",
-        "decimals": 18,
-        "price": 0.08270306533844715,
-        "weight": "2.00",
-        "priceSource": "coinbase, alchemy, defillama"
+        "address": "0x311935Cd80B76769bF2ecC9D8Ab7635b2139cf82",
+        "amount": 0.007235032,
+        "amountRaw": "7235032",
+        "decimals": 9,
+        "price": 70.28220204549739,
+        "weight": "10.64",
+        "priceSource": "defillama, alchemy, zapper"
       },
       {
-        "address": "0xa3A34A0D9A08CCDDB6Ed422Ac0A28a06731335aA",
-        "amount": 0.45162587357126033,
-        "amountRaw": "451625873571260328",
-        "decimals": 18,
-        "price": 0.22923256158683833,
-        "weight": "1.52",
-        "priceSource": "coinbase, alchemy, defillama"
-      },
-      {
-        "address": "0x378c326A472915d38b2D8D41e1345987835FaB64",
-        "amount": 0.3392681745742153,
-        "amountRaw": "339268174574215324",
-        "decimals": 18,
-        "price": 0.1830815609204968,
-        "weight": "0.91",
-        "priceSource": "coinbase, alchemy, defillama"
+        "address": "0xcbD06E5A2B0C65597161de254AA074E489dEb510",
+        "amount": 1.65568305,
+        "amountRaw": "165568305",
+        "decimals": 8,
+        "price": 0.05751052041871512,
+        "weight": "1.99",
+        "priceSource": "defillama, alchemy, zapper"
       },
       {
         "address": "0x15D0e0c55a3E7eE67152aD7E89acf164253Ff68d",
-        "amount": 0.00774999105034278,
-        "amountRaw": "7749991050342780",
+        "amount": 0.00778831582511247,
+        "amountRaw": "7788315825112470",
         "decimals": 18,
-        "price": 79.68405901505305,
-        "weight": "9.06",
-        "priceSource": "zapper, defillama"
+        "price": 64.20218330851566,
+        "weight": "10.46",
+        "priceSource": "defillama, alchemy, zapper"
       }
     ]
   }

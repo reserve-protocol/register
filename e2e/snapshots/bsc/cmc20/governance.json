@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-bsc/prod/gn",
-    "capturedAt": "2026-10-14T14:40:55.372Z",
+    "capturedAt": "2026-11-30T20:09:38.087Z",
     "dtf": "0x2f8a339b5889ffac4c5a956787cda593b3c36867",
     "chainId": 56,
     "query": "getGovernanceStats"
@@ -10,7 +10,7 @@
     "governances": [
       {
         "id": "0x12940889e849012c633f47ba8925bbee4ee96d45",
-        "proposalCount": "16",
+        "proposalCount": "17",
         "proposals": [
           {
             "id": "100494821337414379311373500756008562824516816764677786702316513256347665638382",
@@ -241,6 +241,25 @@
             }
           },
           {
+            "id": "64326451049692725866768851671278430597017716282737263831675805832793872437098",
+            "description": "# November 2026 Rebalance \n []() \n Monthly rebalance of CMC20 to the CoinMarketCap 20 Index weights as of 2026-11-01.\n\nHBAR dropped out of the index and is removed from the basket. GRAM entered the index but has no tradeable version on BNB Chain, so it is excluded, as are NEAR, Canton and SUI; their weight is redistributed across the remaining constituents.\n\nExpected basket: 17 tokens, BTCB 71.19%, ETH 12.71%, WBNB 4.2%, XRP 3.7%, SOL 2.51%, TRX 1.39%, HYPE 0.99%, ZEC 0.95%, DOGE 0.59%, LINK 0.38%, ADA 0.32%, XLM 0.26%, BCH 0.25%, UNI 0.21%, LTC 0.2%, AVAX 0.17%.",
+            "creationTime": "1793819156",
+            "state": "EXECUTED",
+            "forWeightedVotes": "47032528874005657295990793",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1794264062",
+            "executionTime": "1794316866",
+            "quorumVotes": "7498495581730096127163066",
+            "voteStart": "1793905556",
+            "voteEnd": "1793991956",
+            "executionBlock": "132783376",
+            "creationBlock": "131677849",
+            "proposer": {
+              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+            }
+          },
+          {
             "id": "69988937886725841490977944862836118119711984584085698611272945341911179131316",
             "description": "# Update Wrapped TONCOIN Basket Component \n []() \n Update wrapped TONCOIN basket component",
             "creationTime": "1762997880",
@@ -319,52 +338,13 @@
         ]
       },
       {
-        "id": "0x3d047abc5b95bc9989904c557789c1bcf3057d99",
-        "proposalCount": "2",
-        "proposals": [
-          {
-            "id": "63558739590933716626332014208660253834519398753537422095983522196071635994941",
-            "description": "# Add CMC20 as Revenue Token for vlDAO \n []() \n Add CMC20 as Revenue Token for vlRSR-CMC20 DAO",
-            "creationTime": "1761943847",
-            "state": "PENDING",
-            "forWeightedVotes": "0",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "0",
-            "executionETA": null,
-            "executionTime": null,
-            "quorumVotes": "100000000000000000000",
-            "voteStart": "1762116647",
-            "voteEnd": "1762375847",
-            "executionBlock": null,
-            "creationBlock": "66590583",
-            "proposer": {
-              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
-            }
-          },
-          {
-            "id": "72998511073209140169695856282864906685657971422669560258060551757392694198717",
-            "description": "# Approve CMC20 as Revenue Token to be Claimed by vlDAO \n []() \n Approve CMC20 as a revenue token for vlDAO",
-            "creationTime": "1762458373",
-            "state": "EXECUTED",
-            "forWeightedVotes": "1000000000000000000000",
-            "abstainWeightedVotes": "0",
-            "againstWeightedVotes": "0",
-            "executionETA": "1763151142",
-            "executionTime": "1763152100",
-            "quorumVotes": "100000000000000000000",
-            "voteStart": "1762631173",
-            "voteEnd": "1762890373",
-            "executionBlock": "68201347",
-            "creationBlock": "67276537",
-            "proposer": {
-              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
-            }
-          }
-        ]
+        "id": "0x54ca7ac8e088f64477d657cee3d0835911de27ec",
+        "proposalCount": "0",
+        "proposals": []
       },
       {
         "id": "0x6304135c135da8553d66b0065c8a7c3b0d16c1e8",
-        "proposalCount": "2",
+        "proposalCount": "3",
         "proposals": [
           {
             "id": "27133504208734984643063455458542398905022157547836147200726446663651990309689",
@@ -403,65 +383,147 @@
             "proposer": {
               "address": "0x03d03a026e71979be3b08d44b01eae4c5ff9da99"
             }
+          },
+          {
+            "id": "50075294559087414023940559199866046135824152042002204133769278208381202798316",
+            "description": "Reserve Optimistic Governor upgrade #1",
+            "creationTime": "1794358951",
+            "state": "EXECUTED",
+            "forWeightedVotes": "47108236874005657295990793",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1795018065",
+            "executionTime": "1795027377",
+            "quorumVotes": "7498495581730096127163066",
+            "voteStart": "1794531751",
+            "voteEnd": "1794790951",
+            "executionBlock": "134361317",
+            "creationBlock": "132876876",
+            "proposer": {
+              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+            }
+          }
+        ]
+      },
+      {
+        "id": "0xbaf703e7891943d46ee462a4ec74945b09c67b86",
+        "proposalCount": "3",
+        "proposals": [
+          {
+            "id": "109829854512436672033064324074290153855780348119466190734788552369499850279286",
+            "description": "# vlRSR spam resistance: proposalThreshold 0.1% -> 2% \n [https://forum.reserve.org/t/ip-proposal-spam-protection-upgrade-for-vlrsr-governance/1661](https://forum.reserve.org/t/ip-proposal-spam-protection-upgrade-for-vlrsr-governance/1661) \n Raise vlRSR governance proposal threshold from 0.1% to 2%",
+            "creationTime": "1793749330",
+            "state": "CANCELED",
+            "forWeightedVotes": "0",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": null,
+            "executionTime": null,
+            "quorumVotes": "47228652179617244065983395",
+            "voteStart": "1793922130",
+            "voteEnd": "1794181330",
+            "executionBlock": null,
+            "creationBlock": "131522720",
+            "proposer": {
+              "address": "0x8d2aa07f1a245d72b009c344690edd8e22a9e993"
+            }
+          },
+          {
+            "id": "98655110640090061355123475733820437597067793852905159576479667858487995777451",
+            "description": "# vlRSR spam resistance: proposalThreshold 0.1% -> 1% \n [https://forum.reserve.org/t/rfc-shared-vlrsr-proposal-thresholds/1695](https://forum.reserve.org/t/rfc-shared-vlrsr-proposal-thresholds/1695) \n StakingVault governor's proposalThreshold 0.1% -> 1%",
+            "creationTime": "1794359141",
+            "state": "EXECUTED",
+            "forWeightedVotes": "103008839589238634151937611",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1795018155",
+            "executionTime": "1795022598",
+            "quorumVotes": "53222496146230904938788567",
+            "voteStart": "1794531941",
+            "voteEnd": "1794791141",
+            "executionBlock": "134350700",
+            "creationBlock": "132877298",
+            "proposer": {
+              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+            }
+          },
+          {
+            "id": "99923920669475833231830320102798982296541580436560436701789787622876221308962",
+            "description": "Upgrade vote-lock governance to 1.1.0 #1",
+            "creationTime": "1793064822",
+            "state": "EXECUTED",
+            "forWeightedVotes": "58623603316530697535556314",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1793770193",
+            "executionTime": "1793809189",
+            "quorumVotes": "48049616718687691730662298",
+            "voteStart": "1793237622",
+            "voteEnd": "1793496822",
+            "executionBlock": "131655704",
+            "creationBlock": "130002196",
+            "proposer": {
+              "address": "0x8d2aa07f1a245d72b009c344690edd8e22a9e993"
+            }
           }
         ]
       }
     ],
     "stakingToken": {
-      "id": "0xede6a014caa31e23e9d8c345c022101477a91292",
-      "totalDelegates": "65",
+      "id": "0xe744c8157c346b2931807f42552c8cbc0bb6d34f",
+      "totalDelegates": "69",
       "token": {
-        "totalSupply": "74984955817300961271630665"
+        "totalSupply": "526572378233851092702646835"
       },
       "delegates": [
         {
+          "address": "0x67510e1104112484e73c20bb609070989e4e3f9b",
+          "delegatedVotes": "113630422.818900606192712025",
+          "numberVotes": 0
+        },
+        {
+          "address": "0x6774db46ff94ff6bc70a5f69c438a3630ee52e68",
+          "delegatedVotes": "60747378.494504316800534314",
+          "numberVotes": 0
+        },
+        {
+          "address": "0xc1ee3dd75c2a0582e0a9264c1429a063c9cb045f",
+          "delegatedVotes": "33177412.611173101199561565",
+          "numberVotes": 0
+        },
+        {
           "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015",
-          "delegatedVotes": "26506622.471477435583751549",
-          "numberVotes": 13
+          "delegatedVotes": "24990000",
+          "numberVotes": 24
+        },
+        {
+          "address": "0x5188dbf722df94569d41f3c8a32e6b76939a0ad5",
+          "delegatedVotes": "23531442.423426104990246119",
+          "numberVotes": 0
         },
         {
           "address": "0x49b4564cb533e092d43c628386258f0b78d86c52",
-          "delegatedVotes": "20525906.402528221712239244",
-          "numberVotes": 6
+          "delegatedVotes": "22384029.41490359",
+          "numberVotes": 21
         },
         {
-          "address": "0x04f6980cbec49220e8bd380e89e962f9e5cf50fc",
-          "delegatedVotes": "15007018.67268904",
-          "numberVotes": 2
-        },
-        {
-          "address": "0x2a3e20a8d6e5367d080ec118877e9b210bd5da23",
-          "delegatedVotes": "5310921.488263275909732165",
+          "address": "0x7ed457eced2dbe2a90721dcc2cfda60f77d1388f",
+          "delegatedVotes": "21146051.652376238722711011",
           "numberVotes": 0
         },
         {
-          "address": "0x5576acda5ecfd62a6f3d31c216b1c51d83d40795",
-          "delegatedVotes": "3000242.772968695310315177",
+          "address": "0x616b7de7560aa30d7ee6d361660309167a4c5139",
+          "delegatedVotes": "20895451.491243925281092452",
+          "numberVotes": 4
+        },
+        {
+          "address": "0xad704b7ec2dadef0d061d0379418f3e60e8f1d27",
+          "delegatedVotes": "19990680.697630537767626441",
           "numberVotes": 0
         },
         {
-          "address": "0x3a87f8a49be3acf9792e4a50492f1cf874b82ff7",
-          "delegatedVotes": "748401.407499543924088789",
-          "numberVotes": 0
-        },
-        {
-          "address": "0xd5284159a6836c3570822f09d1f16d3f098430b2",
-          "delegatedVotes": "544277.042169621122698147",
-          "numberVotes": 0
-        },
-        {
-          "address": "0x1d2e7698df6d9e1f142f415c78758a44bee9c413",
-          "delegatedVotes": "458000",
-          "numberVotes": 0
-        },
-        {
-          "address": "0x493b19738fde679d415a4cb38550643298477f8f",
-          "delegatedVotes": "306917.12992833",
-          "numberVotes": 0
-        },
-        {
-          "address": "0x8cd65a48ca50c6b76e44ba4cfe1631bbcabfe4e4",
-          "delegatedVotes": "194181.326301328919032994",
+          "address": "0x4f3beac0277a9e80fc49d2d60a0849fcdd62ed35",
+          "delegatedVotes": "19471271.721040612309498502",
           "numberVotes": 0
         }
       ]

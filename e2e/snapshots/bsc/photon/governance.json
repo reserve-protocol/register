@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-bsc/prod/gn",
-    "capturedAt": "2026-10-14T14:41:33.021Z",
+    "capturedAt": "2026-11-30T20:10:09.660Z",
     "dtf": "0xa0fe4e0aeca5479705ce996615b2eacb6b6a10fb",
     "chainId": 56,
     "query": "getGovernanceStats"
@@ -54,8 +54,66 @@
       },
       {
         "id": "0xbaf703e7891943d46ee462a4ec74945b09c67b86",
-        "proposalCount": "0",
-        "proposals": []
+        "proposalCount": "3",
+        "proposals": [
+          {
+            "id": "109829854512436672033064324074290153855780348119466190734788552369499850279286",
+            "description": "# vlRSR spam resistance: proposalThreshold 0.1% -> 2% \n [https://forum.reserve.org/t/ip-proposal-spam-protection-upgrade-for-vlrsr-governance/1661](https://forum.reserve.org/t/ip-proposal-spam-protection-upgrade-for-vlrsr-governance/1661) \n Raise vlRSR governance proposal threshold from 0.1% to 2%",
+            "creationTime": "1793749330",
+            "state": "CANCELED",
+            "forWeightedVotes": "0",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": null,
+            "executionTime": null,
+            "quorumVotes": "47228652179617244065983395",
+            "voteStart": "1793922130",
+            "voteEnd": "1794181330",
+            "executionBlock": null,
+            "creationBlock": "131522720",
+            "proposer": {
+              "address": "0x8d2aa07f1a245d72b009c344690edd8e22a9e993"
+            }
+          },
+          {
+            "id": "98655110640090061355123475733820437597067793852905159576479667858487995777451",
+            "description": "# vlRSR spam resistance: proposalThreshold 0.1% -> 1% \n [https://forum.reserve.org/t/rfc-shared-vlrsr-proposal-thresholds/1695](https://forum.reserve.org/t/rfc-shared-vlrsr-proposal-thresholds/1695) \n StakingVault governor's proposalThreshold 0.1% -> 1%",
+            "creationTime": "1794359141",
+            "state": "EXECUTED",
+            "forWeightedVotes": "103008839589238634151937611",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1795018155",
+            "executionTime": "1795022598",
+            "quorumVotes": "53222496146230904938788567",
+            "voteStart": "1794531941",
+            "voteEnd": "1794791141",
+            "executionBlock": "134350700",
+            "creationBlock": "132877298",
+            "proposer": {
+              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+            }
+          },
+          {
+            "id": "99923920669475833231830320102798982296541580436560436701789787622876221308962",
+            "description": "Upgrade vote-lock governance to 1.1.0 #1",
+            "creationTime": "1793064822",
+            "state": "EXECUTED",
+            "forWeightedVotes": "58623603316530697535556314",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1793770193",
+            "executionTime": "1793809189",
+            "quorumVotes": "48049616718687691730662298",
+            "voteStart": "1793237622",
+            "voteEnd": "1793496822",
+            "executionBlock": "131655704",
+            "creationBlock": "130002196",
+            "proposer": {
+              "address": "0x8d2aa07f1a245d72b009c344690edd8e22a9e993"
+            }
+          }
+        ]
       },
       {
         "id": "0xebc7ba32ff02fa4ab7d78525d8ce26e17c13fce3",
@@ -64,8 +122,27 @@
       },
       {
         "id": "0xf6f73c085b22d791705b8173712f37a2feee58e1",
-        "proposalCount": "6",
+        "proposalCount": "8",
         "proposals": [
+          {
+            "id": "11307598114929536559004425835450834629025855841560915901570925620116814565880",
+            "description": "Upgrade DTF governance to 1.1.0 #1",
+            "creationTime": "1794359026",
+            "state": "EXECUTED",
+            "forWeightedVotes": "82113388097994708870845159",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1795018187",
+            "executionTime": "1795022604",
+            "quorumVotes": "53222496146230904938788567",
+            "voteStart": "1794531826",
+            "voteEnd": "1794791026",
+            "executionBlock": "134350713",
+            "creationBlock": "132877042",
+            "proposer": {
+              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+            }
+          },
           {
             "id": "1632753547942400485487244529706448548312444396537289329110699127488569818856",
             "description": "# Initial Rebalance \n [Initial Rebalance](Initial Rebalance) \n Initial Rebalance",
@@ -179,25 +256,44 @@
             "proposer": {
               "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
             }
+          },
+          {
+            "id": "93668619231577216592784865164204320461888948718035922726785461139729589346423",
+            "description": "# DTF governor: proposalThreshold 0.1% -> 1% \n [https://forum.reserve.org/t/rfc-shared-vlrsr-proposal-thresholds/1695](https://forum.reserve.org/t/rfc-shared-vlrsr-proposal-thresholds/1695) \n DTF governor proposalThreshold 0.1% -> 1%",
+            "creationTime": "1794362586",
+            "state": "EXECUTED",
+            "forWeightedVotes": "82113388097994708870845159",
+            "abstainWeightedVotes": "0",
+            "againstWeightedVotes": "0",
+            "executionETA": "1795018110",
+            "executionTime": "1795022560",
+            "quorumVotes": "53222496146230904938788567",
+            "voteStart": "1794535386",
+            "voteEnd": "1794794586",
+            "executionBlock": "134350615",
+            "creationBlock": "132884951",
+            "proposer": {
+              "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+            }
           }
         ]
       }
     ],
     "stakingToken": {
       "id": "0xe744c8157c346b2931807f42552c8cbc0bb6d34f",
-      "totalDelegates": "68",
+      "totalDelegates": "69",
       "token": {
-        "totalSupply": "480670873647115674169100110"
+        "totalSupply": "526572378233851092702646835"
       },
       "delegates": [
         {
-          "address": "0x6774db46ff94ff6bc70a5f69c438a3630ee52e68",
-          "delegatedVotes": "60747378.494504316800534314",
+          "address": "0x67510e1104112484e73c20bb609070989e4e3f9b",
+          "delegatedVotes": "113630422.818900606192712025",
           "numberVotes": 0
         },
         {
-          "address": "0x67510e1104112484e73c20bb609070989e4e3f9b",
-          "delegatedVotes": "53757053.092641823434108346",
+          "address": "0x6774db46ff94ff6bc70a5f69c438a3630ee52e68",
+          "delegatedVotes": "60747378.494504316800534314",
           "numberVotes": 0
         },
         {
@@ -208,7 +304,7 @@
         {
           "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015",
           "delegatedVotes": "24990000",
-          "numberVotes": 13
+          "numberVotes": 24
         },
         {
           "address": "0x5188dbf722df94569d41f3c8a32e6b76939a0ad5",
@@ -218,7 +314,7 @@
         {
           "address": "0x49b4564cb533e092d43c628386258f0b78d86c52",
           "delegatedVotes": "22384029.41490359",
-          "numberVotes": 9
+          "numberVotes": 21
         },
         {
           "address": "0x7ed457eced2dbe2a90721dcc2cfda60f77d1388f",
@@ -228,7 +324,7 @@
         {
           "address": "0x616b7de7560aa30d7ee6d361660309167a4c5139",
           "delegatedVotes": "20895451.491243925281092452",
-          "numberVotes": 0
+          "numberVotes": 4
         },
         {
           "address": "0xad704b7ec2dadef0d061d0379418f3e60e8f1d27",

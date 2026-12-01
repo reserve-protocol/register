@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-mainnet/prod/gn",
-    "capturedAt": "2026-10-14T14:41:02.267Z",
+    "capturedAt": "2026-11-30T20:09:45.215Z",
     "dtf": "0x323c03c48660fe31186fa82c289b0766d331ce21",
     "chainId": 1,
     "query": "GetIndexDTF"
@@ -9,12 +9,13 @@
   "data": {
     "dtf": {
       "id": "0x323c03c48660fe31186fa82c289b0766d331ce21",
+      "version": "4.0.0",
       "proxyAdmin": "0x0b79e381ed8d6d676c772dba61cbeea0b2d28c7d",
       "timestamp": "1744659395",
       "deployer": "0x66f66192f91eaa3d48c95ab6bdaf9ade26db06f1",
-      "ownerAddress": "0xd900b9a9cf3a0ecc394b6b9935ea3e56dafc02c1",
+      "ownerAddress": "0x90aa9707faa3b7ab3d62051d3272f516cfb4104a",
       "admins": [
-        "0xd900b9a9cf3a0ecc394b6b9935ea3e56dafc02c1"
+        "0x90aa9707faa3b7ab3d62051d3272f516cfb4104a"
       ],
       "mintingFee": "3000000000000000",
       "tvlFee": "238719762",
@@ -22,8 +23,11 @@
       "mandate": "Track leading decentralized stablecoin-networks advancing transparency, composability, and user-led governance. Included protocols should be evaluated on verifiable asset-backing, peg design, mint/redeem logic, safety mechanisms, yield-sharing, and decentralized control.",
       "auctionDelay": "86400",
       "auctionLength": "1800",
+      "maxAuctionLength": null,
+      "tradeAllowlistEnabled": null,
+      "tradeTokenAllowlist": [],
       "auctionApprovers": [
-        "0x075fa5a4fbf5a32cd0660e9cdfff4a6bfa0c6b4a"
+        "0x90aa9707faa3b7ab3d62051d3272f516cfb4104a"
       ],
       "auctionLaunchers": [
         "0xde3b1a502a6f25b92434a00c4169b195b2f1528c",
@@ -32,78 +36,102 @@
       "brandManagers": [
         "0x66f66192f91eaa3d48c95ab6bdaf9ade26db06f1"
       ],
-      "totalRevenue": "18475520089800337540411",
-      "protocolRevenue": "8899039529820837322468",
-      "governanceRevenue": "5745888335987700130771",
-      "externalRevenue": "3830592223991800087172",
-      "feeRecipients": "0x2aea77c4757d897aae2710b8a60280777f504e8c:600000000000000000,0xde3b1a502a6f25b92434a00c4169b195b2f1528c:400000000000000000",
+      "totalRevenue": "22217905218686452190084",
+      "protocolRevenue": "10146501239449542205810",
+      "governanceRevenue": "7242842387542145990570",
+      "externalRevenue": "4828561591694763993704",
+      "selfRevenue": "0",
+      "feeRecipients": "0x60e71dd36fa5bf92bcd9320e85cf0040ffe437bc:600000000000000000,0xde3b1a502a6f25b92434a00c4169b195b2f1528c:400000000000000000",
+      "immutableFeeRecipients": null,
+      "folioFeeForSelf": null,
       "bidsEnabled": null,
       "trustedFillerRegistry": "0x279ccf56441fc74f1aac39e7fac165dec5a88b3a",
       "trustedFillerEnabled": true,
       "weightControl": true,
       "priceControl": 1,
       "ownerGovernance": {
-        "id": "0x020d7c4a87485709d91e78aeeb2b2177ebfbaf41",
-        "name": "Reserve Folio Governor",
-        "version": "1",
+        "id": "0x0f3986de2ca935f58a0ee1efb4075888bbf2ec44",
+        "name": "Reserve Optimistic Governor",
+        "version": "1.1.0",
         "votingDelay": "172800",
-        "votingPeriod": "259200",
-        "proposalThreshold": "10000000000000000",
+        "votingPeriod": "432000",
+        "proposalThreshold": "40000000000000000",
         "proposalThresholdExact": true,
-        "lateQuorumVoteExtension": null,
-        "quorumVotes": "149664390826416544007960",
-        "quorumNumerator": "10",
-        "quorumDenominator": "100",
-        "isOptimistic": false,
-        "optimisticVetoDelay": null,
-        "optimisticVetoPeriod": null,
-        "optimisticVetoThreshold": null,
-        "optimisticProposalThrottleCapacity": null,
-        "optimisticSelectorRegistry": null,
-        "optimisticProposers": [],
+        "lateQuorumVoteExtension": "172800",
+        "quorumVotes": null,
+        "quorumNumerator": "150000000000000000",
+        "quorumDenominator": "1000000000000000000",
+        "isOptimistic": true,
+        "optimisticVetoDelay": "14400",
+        "optimisticVetoPeriod": "72000",
+        "optimisticVetoThreshold": "10000000000000000",
+        "optimisticProposalThrottleCapacity": "3",
+        "optimisticSelectorRegistry": "0x845a65e614a1941cc4859e1e36539899cd202693",
+        "optimisticProposers": [
+          "0xf770497bc14da0e88f65a5c446484c7cecbea661"
+        ],
         "timelock": {
-          "id": "0xd900b9a9cf3a0ecc394b6b9935ea3e56dafc02c1",
+          "id": "0x90aa9707faa3b7ab3d62051d3272f516cfb4104a",
           "guardians": [
-            "0x020d7c4a87485709d91e78aeeb2b2177ebfbaf41",
+            "0x0f3986de2ca935f58a0ee1efb4075888bbf2ec44",
+            "0xb432b0cf55df8d8f367d965a23198ccdaacc4b1f",
             "0xde3b1a502a6f25b92434a00c4169b195b2f1528c"
           ],
-          "optimisticProposers": [],
-          "executionDelay": "172800",
+          "optimisticProposers": [
+            "0xf770497bc14da0e88f65a5c446484c7cecbea661"
+          ],
+          "executionDelay": "259200",
           "type": "OWNER"
         }
       },
       "legacyAdmins": [
         "0xaafb13a3df7ce70c140e40c959d58fd5cc443cba",
-        "0x7498c6ab0669a09de7b9185ba72a98fa3ca39cc9"
+        "0x7498c6ab0669a09de7b9185ba72a98fa3ca39cc9",
+        "0x020d7c4a87485709d91e78aeeb2b2177ebfbaf41",
+        "0xaf029ad44cc44fb2aefff84029dd0c29d5ea8d87"
+      ],
+      "legacyAdminGovernances": [
+        {
+          "id": "0x020d7c4a87485709d91e78aeeb2b2177ebfbaf41",
+          "token": {
+            "id": "0x2aea77c4757d897aae2710b8a60280777f504e8c",
+            "governance": null
+          }
+        }
       ],
       "tradingGovernance": {
-        "id": "0xedebefe7179c5fc74853ad30147beecc20860579",
-        "name": "Reserve Folio Governor",
-        "version": "1",
+        "id": "0x0f3986de2ca935f58a0ee1efb4075888bbf2ec44",
+        "name": "Reserve Optimistic Governor",
+        "version": "1.1.0",
         "votingDelay": "172800",
         "votingPeriod": "432000",
-        "proposalThreshold": "10000000000000000",
+        "proposalThreshold": "40000000000000000",
         "proposalThresholdExact": true,
-        "lateQuorumVoteExtension": null,
-        "quorumVotes": "112613728105839017765107",
-        "quorumNumerator": "10",
-        "quorumDenominator": "100",
-        "isOptimistic": false,
-        "optimisticVetoDelay": null,
-        "optimisticVetoPeriod": null,
-        "optimisticVetoThreshold": null,
-        "optimisticProposalThrottleCapacity": null,
-        "optimisticSelectorRegistry": null,
-        "optimisticProposers": [],
+        "lateQuorumVoteExtension": "172800",
+        "quorumVotes": null,
+        "quorumNumerator": "150000000000000000",
+        "quorumDenominator": "1000000000000000000",
+        "isOptimistic": true,
+        "optimisticVetoDelay": "14400",
+        "optimisticVetoPeriod": "72000",
+        "optimisticVetoThreshold": "10000000000000000",
+        "optimisticProposalThrottleCapacity": "3",
+        "optimisticSelectorRegistry": "0x845a65e614a1941cc4859e1e36539899cd202693",
+        "optimisticProposers": [
+          "0xf770497bc14da0e88f65a5c446484c7cecbea661"
+        ],
         "timelock": {
-          "id": "0x075fa5a4fbf5a32cd0660e9cdfff4a6bfa0c6b4a",
+          "id": "0x90aa9707faa3b7ab3d62051d3272f516cfb4104a",
           "guardians": [
-            "0xedebefe7179c5fc74853ad30147beecc20860579",
+            "0x0f3986de2ca935f58a0ee1efb4075888bbf2ec44",
+            "0xb432b0cf55df8d8f367d965a23198ccdaacc4b1f",
             "0xde3b1a502a6f25b92434a00c4169b195b2f1528c"
           ],
-          "optimisticProposers": [],
+          "optimisticProposers": [
+            "0xf770497bc14da0e88f65a5c446484c7cecbea661"
+          ],
           "executionDelay": "259200",
-          "type": "TRADING"
+          "type": "OWNER"
         }
       },
       "legacyAuctionApprovers": [
@@ -115,38 +143,38 @@
         "name": "Open Stablecoin Index",
         "symbol": "OPEN",
         "decimals": 18,
-        "totalSupply": "369953034378698012182637",
-        "currentHolderCount": "162",
-        "cumulativeHolderCount": "432",
-        "transferCount": "10307",
-        "mintCount": "3006",
-        "burnCount": "1975",
-        "totalBurned": "5028131203540288075133689",
-        "totalMinted": "5398084237918986087316326"
+        "totalSupply": "315801959342395875379070",
+        "currentHolderCount": "196",
+        "cumulativeHolderCount": "484",
+        "transferCount": "11192",
+        "mintCount": "3358",
+        "burnCount": "2263",
+        "totalBurned": "5668234848538736386795343",
+        "totalMinted": "5984036807881132262174413"
       },
       "stToken": {
-        "id": "0x2aea77c4757d897aae2710b8a60280777f504e8c",
+        "id": "0x60e71dd36fa5bf92bcd9320e85cf0040ffe437bc",
         "token": {
-          "id": "0x2aea77c4757d897aae2710b8a60280777f504e8c",
-          "address": "0x2aea77c4757d897aae2710b8a60280777f504e8c",
-          "name": "Vote Lock vlSQUILL-OPEN",
-          "symbol": "vlSQUILL-OPEN",
+          "id": "0x60e71dd36fa5bf92bcd9320e85cf0040ffe437bc",
+          "address": "0x60e71dd36fa5bf92bcd9320e85cf0040ffe437bc",
+          "name": "Vote-Locked Squill",
+          "symbol": "vlSQUILL",
           "decimals": 18,
-          "totalSupply": "1321608473688414662419752",
-          "currentHolderCount": "217",
-          "cumulativeHolderCount": "238",
-          "transferCount": "7",
-          "mintCount": "405",
-          "burnCount": "64",
-          "totalBurned": "1268947637992089783032365",
-          "totalMinted": "2590556111680504445452117"
+          "totalSupply": "756778410205017182886252",
+          "currentHolderCount": "29",
+          "cumulativeHolderCount": "30",
+          "transferCount": "0",
+          "mintCount": "35",
+          "burnCount": "1",
+          "totalBurned": "250524888779711713981173",
+          "totalMinted": "1007303298984728896867425"
         },
-        "currentDelegates": "173",
-        "totalDelegates": "241",
-        "delegatedVotesRaw": "1321608473688414662419752",
-        "currentOptimisticDelegates": "0",
-        "totalOptimisticDelegates": "0",
-        "optimisticDelegatedVotesRaw": "0",
+        "currentDelegates": "23",
+        "totalDelegates": "24",
+        "delegatedVotesRaw": "756778410205017182886252",
+        "currentOptimisticDelegates": "23",
+        "totalOptimisticDelegates": "24",
+        "optimisticDelegatedVotesRaw": "756778410205017182886252",
         "underlying": {
           "name": "Squid Pro Quo",
           "symbol": "SQUILL",
@@ -154,28 +182,29 @@
           "decimals": 18
         },
         "governance": {
-          "id": "0x34a5fac531a7576d22df18d6cac89478f5688d90",
-          "name": "Reserve Folio Governor",
-          "version": "1",
+          "id": "0x8997c2469deedade760f84e9328baa2adede426c",
+          "name": "Reserve Optimistic Governor",
+          "version": "1.1.0",
           "votingDelay": "172800",
           "votingPeriod": "432000",
-          "proposalThreshold": "10000000000000000",
+          "proposalThreshold": "40000000000000000",
           "proposalThresholdExact": true,
-          "lateQuorumVoteExtension": null,
-          "quorumVotes": "112613728105839017765107",
-          "quorumNumerator": "10",
-          "quorumDenominator": "100",
-          "isOptimistic": false,
-          "optimisticVetoDelay": null,
-          "optimisticVetoPeriod": null,
-          "optimisticVetoThreshold": null,
-          "optimisticProposalThrottleCapacity": null,
-          "optimisticSelectorRegistry": null,
+          "lateQuorumVoteExtension": "172800",
+          "quorumVotes": null,
+          "quorumNumerator": "150000000000000000",
+          "quorumDenominator": "1000000000000000000",
+          "isOptimistic": true,
+          "optimisticVetoDelay": "14400",
+          "optimisticVetoPeriod": "72000",
+          "optimisticVetoThreshold": "10000000000000000",
+          "optimisticProposalThrottleCapacity": "3",
+          "optimisticSelectorRegistry": "0x363a68eaa3985b375cda43075ade91567c3a0219",
           "optimisticProposers": [],
           "timelock": {
-            "id": "0xe67dbb662ac0ce48829f040f031c974cee869f04",
+            "id": "0x3d5297b22b54d37df8da84e8951f711512a884fc",
             "guardians": [
-              "0x34a5fac531a7576d22df18d6cac89478f5688d90",
+              "0x8997c2469deedade760f84e9328baa2adede426c",
+              "0xb432b0cf55df8d8f367d965a23198ccdaacc4b1f",
               "0xde3b1a502a6f25b92434a00c4169b195b2f1528c"
             ],
             "optimisticProposers": [],
@@ -183,31 +212,13 @@
             "type": "VOTE_LOCKING"
           }
         },
-        "legacyGovernance": [
-          "0xe926577a152ffd5f5036f88bf7e8e8d3652b558c"
-        ],
+        "legacyGovernance": [],
         "rewards": [
-          {
-            "rewardToken": {
-              "address": "0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-              "name": "Reserve Rights",
-              "symbol": "RSR",
-              "decimals": 18
-            }
-          },
           {
             "rewardToken": {
               "address": "0x323c03c48660fe31186fa82c289b0766d331ce21",
               "name": "Open Stablecoin Index",
               "symbol": "OPEN",
-              "decimals": 18
-            }
-          },
-          {
-            "rewardToken": {
-              "address": "0xa0d69e286b938e21cbf7e51d71f6a4c8918f482f",
-              "name": "Electronic Dollar",
-              "symbol": "eUSD",
               "decimals": 18
             }
           }

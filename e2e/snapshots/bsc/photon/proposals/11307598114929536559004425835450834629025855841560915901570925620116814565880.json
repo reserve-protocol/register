@@ -1,0 +1,100 @@
+{
+  "_meta": {
+    "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-bsc/prod/gn",
+    "capturedAt": "2026-11-30T20:10:11.803Z",
+    "dtf": "0xa0fe4e0aeca5479705ce996615b2eacb6b6a10fb",
+    "chainId": 56,
+    "query": "getProposalDetail",
+    "proposalId": "11307598114929536559004425835450834629025855841560915901570925620116814565880"
+  },
+  "data": {
+    "proposal": {
+      "id": "11307598114929536559004425835450834629025855841560915901570925620116814565880",
+      "timelockId": "0xd91404201c78bfeef4f0760c35f1c44aaff4e09e09e41386e11a1c7b501c42c1",
+      "description": "Upgrade DTF governance to 1.1.0 #1",
+      "creationTime": "1794359026",
+      "voteStart": "1794531826",
+      "voteEnd": "1794791026",
+      "queueBlock": "133957107",
+      "queueTime": "1794845387",
+      "state": "EXECUTED",
+      "executionETA": "1795018187",
+      "executionTime": "1795022604",
+      "creationBlock": "132877042",
+      "cancellationTime": null,
+      "calldatas": [
+        "0x4f1ef2860000000000000000000000008c510eee10d382eb3fe44a1b9560b0963a59c7cb000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000244b77c03b0000000000000000000000000692ecddfe6ad18dbd4bbd7d1ea506e461eb87aa00000000000000000000000000000000000000000000000000000000",
+        "0x4f1ef286000000000000000000000000b3522270b6d8a02aa6d789ea887b1d34af35a193000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000244b77c03b0000000000000000000000000692ecddfe6ad18dbd4bbd7d1ea506e461eb87aa00000000000000000000000000000000000000000000000000000000"
+      ],
+      "targets": [
+        "0xf6f73c085b22d791705b8173712f37a2feee58e1",
+        "0x823677ea4c1abb3e4f26eee767c550f48425e042"
+      ],
+      "proposer": {
+        "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+      },
+      "votes": [
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x20ef721d984a8c1ca9de334cefa6702a8fd258e8"
+          },
+          "weight": "10791291987545645820789277"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x22957432b699dd154945a7e0614481fcbd173af7"
+          },
+          "weight": "10791206853544484399055918"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x26f270ea78149671e55cfa90a0fe6d5cdaa708c4"
+          },
+          "weight": "10791248473949514932233062"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x49b4564cb533e092d43c628386258f0b78d86c52"
+          },
+          "weight": "22384029414903590000000000"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0x9458579d65e99c59858fdea120fa59dc618e732c"
+          },
+          "weight": "2365611368051473718766902"
+        },
+        {
+          "choice": "FOR",
+          "voter": {
+            "address": "0xb209eed4d80fb47e5c16577e44dad1073c5c5015"
+          },
+          "weight": "24990000000000000000000000"
+        }
+      ],
+      "forWeightedVotes": "82113388097994708870845159",
+      "againstWeightedVotes": "0",
+      "abstainWeightedVotes": "0",
+      "quorumVotes": "53222496146230904938788567",
+      "forDelegateVotes": "6",
+      "abstainDelegateVotes": "0",
+      "againstDelegateVotes": "0",
+      "executionTxnHash": "0xd254df9f599c456ebc262d6e0d3597091a1c86717b193032d16caf4a8ed520c8",
+      "governance": {
+        "id": "0xf6f73c085b22d791705b8173712f37a2feee58e1",
+        "token": {
+          "id": "0xe744c8157c346b2931807f42552c8cbc0bb6d34f"
+        },
+        "timelock": {
+          "id": "0x823677ea4c1abb3e4f26eee767c550f48425e042",
+          "type": "OWNER"
+        }
+      }
+    }
+  }
+}

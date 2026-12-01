@@ -1,19 +1,19 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/metrics/uglycash/daily",
-    "capturedAt": "2026-11-23T14:22:51.695Z",
+    "capturedAt": "2026-11-30T20:09:20.649Z",
     "window": {
       "downsampledSeries": [
         {
           "path": "points",
-          "from": 1069,
+          "from": 1076,
           "to": 200
         }
       ]
     }
   },
   "data": {
-    "generatedAt": "2026-11-23T00:14:03Z",
+    "generatedAt": "2026-11-30T00:14:42Z",
     "launchDate": "2023-12-20",
     "categories": [
       "deposits",
@@ -184,24 +184,24 @@
         "balance": 227144
       },
       {
-        "date": "2024-01-31",
+        "date": "2024-02-01",
         "volume": {
-          "deposits": 788,
-          "withdrawals": 15672,
+          "deposits": 656,
+          "withdrawals": 932,
           "sends": 0,
           "card": 0,
-          "other": 79
+          "other": 0
         },
         "count": {
-          "deposits": 20,
+          "deposits": 19,
           "withdrawals": 10,
           "sends": 0,
           "card": 0,
-          "other": 1
+          "other": 0
         },
-        "totalVolume": 16539,
-        "totalCount": 31,
-        "balance": 193957
+        "totalVolume": 1588,
+        "totalCount": 29,
+        "balance": 193680
       },
       {
         "date": "2024-02-06",
@@ -244,24 +244,24 @@
         "balance": 197665
       },
       {
-        "date": "2024-02-16",
+        "date": "2024-02-17",
         "volume": {
-          "deposits": 2436,
-          "withdrawals": 1051,
-          "sends": 0,
+          "deposits": 89,
+          "withdrawals": 305,
+          "sends": 207,
           "card": 0,
-          "other": 89
+          "other": 106
         },
         "count": {
-          "deposits": 16,
-          "withdrawals": 6,
-          "sends": 0,
+          "deposits": 13,
+          "withdrawals": 5,
+          "sends": 5,
           "card": 0,
-          "other": 4
+          "other": 5
         },
-        "totalVolume": 3576,
-        "totalCount": 26,
-        "balance": 196685
+        "totalVolume": 707,
+        "totalCount": 28,
+        "balance": 196562
       },
       {
         "date": "2024-02-22",
@@ -304,24 +304,24 @@
         "balance": 259015
       },
       {
-        "date": "2024-03-03",
+        "date": "2024-03-04",
         "volume": {
-          "deposits": 55,
-          "withdrawals": 3193,
+          "deposits": 8,
+          "withdrawals": 7884,
           "sends": 0,
           "card": 0,
-          "other": 67
+          "other": 443
         },
         "count": {
-          "deposits": 7,
-          "withdrawals": 8,
+          "deposits": 11,
+          "withdrawals": 15,
           "sends": 0,
           "card": 0,
-          "other": 4
+          "other": 20
         },
-        "totalVolume": 3315,
-        "totalCount": 19,
-        "balance": 218522
+        "totalVolume": 8335,
+        "totalCount": 46,
+        "balance": 210240
       },
       {
         "date": "2024-03-09",
@@ -344,44 +344,44 @@
         "balance": 199027
       },
       {
-        "date": "2024-03-14",
+        "date": "2024-03-15",
         "volume": {
-          "deposits": 2023,
-          "withdrawals": 2424,
-          "sends": 2,
+          "deposits": 172,
+          "withdrawals": 335,
+          "sends": 11,
           "card": 0,
-          "other": 403
+          "other": 1041
         },
         "count": {
-          "deposits": 15,
+          "deposits": 7,
           "withdrawals": 6,
-          "sends": 4,
+          "sends": 2,
           "card": 0,
-          "other": 23
+          "other": 8
         },
-        "totalVolume": 4852,
-        "totalCount": 48,
-        "balance": 191980
+        "totalVolume": 1559,
+        "totalCount": 23,
+        "balance": 190948
       },
       {
-        "date": "2024-03-19",
+        "date": "2024-03-20",
         "volume": {
-          "deposits": 88,
-          "withdrawals": 2712,
-          "sends": 2,
+          "deposits": 25,
+          "withdrawals": 2254,
+          "sends": 10,
           "card": 0,
-          "other": 32
+          "other": 6
         },
         "count": {
-          "deposits": 18,
-          "withdrawals": 13,
-          "sends": 2,
+          "deposits": 12,
+          "withdrawals": 5,
+          "sends": 1,
           "card": 0,
-          "other": 9
+          "other": 2
         },
-        "totalVolume": 2834,
-        "totalCount": 42,
-        "balance": 187126
+        "totalVolume": 2295,
+        "totalCount": 20,
+        "balance": 184904
       },
       {
         "date": "2024-03-25",
@@ -404,44 +404,44 @@
         "balance": 183443
       },
       {
-        "date": "2024-03-30",
+        "date": "2024-03-31",
         "volume": {
-          "deposits": 0,
-          "withdrawals": 30,
-          "sends": 0,
+          "deposits": 10,
+          "withdrawals": 2121,
+          "sends": 1,
           "card": 0,
-          "other": 16
+          "other": 161
         },
         "count": {
-          "deposits": 2,
-          "withdrawals": 1,
-          "sends": 0,
+          "deposits": 6,
+          "withdrawals": 7,
+          "sends": 1,
           "card": 0,
-          "other": 2
+          "other": 7
         },
-        "totalVolume": 46,
-        "totalCount": 5,
-        "balance": 229808
+        "totalVolume": 2293,
+        "totalCount": 21,
+        "balance": 227859
       },
       {
-        "date": "2024-04-04",
+        "date": "2024-04-05",
         "volume": {
-          "deposits": 5,
-          "withdrawals": 8204,
-          "sends": 1,
+          "deposits": 145,
+          "withdrawals": 4240,
+          "sends": 0,
           "card": 0,
-          "other": 202
+          "other": 332
         },
         "count": {
-          "deposits": 8,
-          "withdrawals": 15,
-          "sends": 1,
+          "deposits": 6,
+          "withdrawals": 22,
+          "sends": 0,
           "card": 0,
-          "other": 2
+          "other": 9
         },
-        "totalVolume": 8412,
-        "totalCount": 26,
-        "balance": 197622
+        "totalVolume": 4717,
+        "totalCount": 37,
+        "balance": 193859
       },
       {
         "date": "2024-04-10",
@@ -464,2164 +464,2144 @@
         "balance": 185356
       },
       {
-        "date": "2024-04-15",
+        "date": "2024-04-16",
         "volume": {
-          "deposits": 64,
-          "withdrawals": 1431,
-          "sends": 30,
-          "card": 0,
-          "other": 0
-        },
-        "count": {
-          "deposits": 7,
-          "withdrawals": 9,
-          "sends": 2,
-          "card": 0,
-          "other": 0
-        },
-        "totalVolume": 1525,
-        "totalCount": 18,
-        "balance": 179568
-      },
-      {
-        "date": "2024-04-20",
-        "volume": {
-          "deposits": 159,
-          "withdrawals": 1185,
-          "sends": 0,
+          "deposits": 24,
+          "withdrawals": 896,
+          "sends": 5,
           "card": 0,
           "other": 12
         },
         "count": {
-          "deposits": 4,
-          "withdrawals": 9,
-          "sends": 0,
+          "deposits": 5,
+          "withdrawals": 14,
+          "sends": 2,
           "card": 0,
           "other": 3
         },
-        "totalVolume": 1356,
-        "totalCount": 16,
-        "balance": 172846
+        "totalVolume": 937,
+        "totalCount": 24,
+        "balance": 178684
       },
       {
-        "date": "2024-04-26",
+        "date": "2024-04-21",
         "volume": {
-          "deposits": 2663,
-          "withdrawals": 20019,
-          "sends": 107,
+          "deposits": 884,
+          "withdrawals": 1247,
+          "sends": 30,
           "card": 0,
-          "other": 87783
+          "other": 1
         },
         "count": {
-          "deposits": 14,
-          "withdrawals": 26,
-          "sends": 8,
+          "deposits": 12,
+          "withdrawals": 7,
+          "sends": 1,
           "card": 0,
-          "other": 31
+          "other": 1
         },
-        "totalVolume": 110572,
-        "totalCount": 79,
-        "balance": 236541
+        "totalVolume": 2162,
+        "totalCount": 21,
+        "balance": 172485
       },
       {
-        "date": "2024-05-01",
+        "date": "2024-04-27",
         "volume": {
-          "deposits": 20,
-          "withdrawals": 2900,
+          "deposits": 131,
+          "withdrawals": 461,
+          "sends": 300,
+          "card": 0,
+          "other": 8
+        },
+        "count": {
+          "deposits": 9,
+          "withdrawals": 6,
+          "sends": 2,
+          "card": 0,
+          "other": 4
+        },
+        "totalVolume": 900,
+        "totalCount": 21,
+        "balance": 238709
+      },
+      {
+        "date": "2024-05-02",
+        "volume": {
+          "deposits": 8,
+          "withdrawals": 6863,
+          "sends": 2,
+          "card": 0,
+          "other": 505
+        },
+        "count": {
+          "deposits": 2,
+          "withdrawals": 21,
+          "sends": 1,
+          "card": 0,
+          "other": 2
+        },
+        "totalVolume": 7378,
+        "totalCount": 26,
+        "balance": 205181
+      },
+      {
+        "date": "2024-05-07",
+        "volume": {
+          "deposits": 38,
+          "withdrawals": 1687,
           "sends": 0,
           "card": 0,
-          "other": 1957
+          "other": 3098
+        },
+        "count": {
+          "deposits": 8,
+          "withdrawals": 6,
+          "sends": 0,
+          "card": 0,
+          "other": 4
+        },
+        "totalVolume": 4823,
+        "totalCount": 18,
+        "balance": 191258
+      },
+      {
+        "date": "2024-05-13",
+        "volume": {
+          "deposits": 38,
+          "withdrawals": 1309,
+          "sends": 2,
+          "card": 0,
+          "other": 10
+        },
+        "count": {
+          "deposits": 8,
+          "withdrawals": 9,
+          "sends": 2,
+          "card": 0,
+          "other": 1
+        },
+        "totalVolume": 1359,
+        "totalCount": 20,
+        "balance": 180678
+      },
+      {
+        "date": "2024-05-18",
+        "volume": {
+          "deposits": 24,
+          "withdrawals": 2290,
+          "sends": 248,
+          "card": 0,
+          "other": 2
+        },
+        "count": {
+          "deposits": 3,
+          "withdrawals": 14,
+          "sends": 2,
+          "card": 0,
+          "other": 2
+        },
+        "totalVolume": 2564,
+        "totalCount": 21,
+        "balance": 167167
+      },
+      {
+        "date": "2024-05-24",
+        "volume": {
+          "deposits": 22,
+          "withdrawals": 763,
+          "sends": 0,
+          "card": 0,
+          "other": 2
+        },
+        "count": {
+          "deposits": 13,
+          "withdrawals": 4,
+          "sends": 0,
+          "card": 0,
+          "other": 2
+        },
+        "totalVolume": 787,
+        "totalCount": 19,
+        "balance": 160332
+      },
+      {
+        "date": "2024-05-29",
+        "volume": {
+          "deposits": 61,
+          "withdrawals": 7176,
+          "sends": 17,
+          "card": 0,
+          "other": 2013
+        },
+        "count": {
+          "deposits": 6,
+          "withdrawals": 14,
+          "sends": 2,
+          "card": 0,
+          "other": 4
+        },
+        "totalVolume": 9267,
+        "totalCount": 26,
+        "balance": 197342
+      },
+      {
+        "date": "2024-06-03",
+        "volume": {
+          "deposits": 61,
+          "withdrawals": 6038,
+          "sends": 0,
+          "card": 0,
+          "other": 13
+        },
+        "count": {
+          "deposits": 12,
+          "withdrawals": 12,
+          "sends": 0,
+          "card": 0,
+          "other": 2
+        },
+        "totalVolume": 6112,
+        "totalCount": 26,
+        "balance": 181171
+      },
+      {
+        "date": "2024-06-09",
+        "volume": {
+          "deposits": 216,
+          "withdrawals": 1871,
+          "sends": 50,
+          "card": 0,
+          "other": 17
+        },
+        "count": {
+          "deposits": 7,
+          "withdrawals": 8,
+          "sends": 1,
+          "card": 0,
+          "other": 2
+        },
+        "totalVolume": 2154,
+        "totalCount": 18,
+        "balance": 170421
+      },
+      {
+        "date": "2024-06-14",
+        "volume": {
+          "deposits": 160,
+          "withdrawals": 495,
+          "sends": 8,
+          "card": 0,
+          "other": 0
         },
         "count": {
           "deposits": 10,
-          "withdrawals": 11,
+          "withdrawals": 7,
+          "sends": 1,
+          "card": 0,
+          "other": 0
+        },
+        "totalVolume": 663,
+        "totalCount": 18,
+        "balance": 165099
+      },
+      {
+        "date": "2024-06-19",
+        "volume": {
+          "deposits": 37,
+          "withdrawals": 201,
+          "sends": 0,
+          "card": 0,
+          "other": 67
+        },
+        "count": {
+          "deposits": 7,
+          "withdrawals": 8,
+          "sends": 0,
+          "card": 0,
+          "other": 4
+        },
+        "totalVolume": 305,
+        "totalCount": 19,
+        "balance": 162332
+      },
+      {
+        "date": "2024-06-25",
+        "volume": {
+          "deposits": 2062,
+          "withdrawals": 34,
+          "sends": 21,
+          "card": 0,
+          "other": 116
+        },
+        "count": {
+          "deposits": 8,
+          "withdrawals": 4,
+          "sends": 3,
+          "card": 0,
+          "other": 7
+        },
+        "totalVolume": 2233,
+        "totalCount": 22,
+        "balance": 160479
+      },
+      {
+        "date": "2024-06-30",
+        "volume": {
+          "deposits": 52,
+          "withdrawals": 250,
+          "sends": 16,
+          "card": 0,
+          "other": 5
+        },
+        "count": {
+          "deposits": 6,
+          "withdrawals": 4,
+          "sends": 1,
+          "card": 0,
+          "other": 1
+        },
+        "totalVolume": 323,
+        "totalCount": 12,
+        "balance": 210596
+      },
+      {
+        "date": "2024-07-06",
+        "volume": {
+          "deposits": 0,
+          "withdrawals": 740,
+          "sends": 15,
+          "card": 0,
+          "other": 0
+        },
+        "count": {
+          "deposits": 1,
+          "withdrawals": 4,
+          "sends": 2,
+          "card": 0,
+          "other": 0
+        },
+        "totalVolume": 755,
+        "totalCount": 7,
+        "balance": 194866
+      },
+      {
+        "date": "2024-07-11",
+        "volume": {
+          "deposits": 14,
+          "withdrawals": 672,
+          "sends": 105,
+          "card": 0,
+          "other": 49
+        },
+        "count": {
+          "deposits": 4,
+          "withdrawals": 10,
+          "sends": 3,
+          "card": 0,
+          "other": 2
+        },
+        "totalVolume": 840,
+        "totalCount": 19,
+        "balance": 188327
+      },
+      {
+        "date": "2024-07-16",
+        "volume": {
+          "deposits": 8,
+          "withdrawals": 1431,
+          "sends": 0,
+          "card": 0,
+          "other": 271
+        },
+        "count": {
+          "deposits": 5,
+          "withdrawals": 7,
           "sends": 0,
           "card": 0,
           "other": 6
         },
-        "totalVolume": 4877,
-        "totalCount": 27,
-        "balance": 212532
+        "totalVolume": 1710,
+        "totalCount": 18,
+        "balance": 184008
       },
       {
-        "date": "2024-05-06",
+        "date": "2024-07-22",
         "volume": {
-          "deposits": 116,
-          "withdrawals": 1727,
-          "sends": 0,
+          "deposits": 22,
+          "withdrawals": 265,
+          "sends": 55,
           "card": 0,
-          "other": 0
+          "other": 39
         },
         "count": {
-          "deposits": 8,
-          "withdrawals": 13,
-          "sends": 0,
+          "deposits": 3,
+          "withdrawals": 2,
+          "sends": 2,
           "card": 0,
-          "other": 0
+          "other": 11
         },
-        "totalVolume": 1843,
-        "totalCount": 21,
-        "balance": 195948
+        "totalVolume": 381,
+        "totalCount": 18,
+        "balance": 188611
       },
       {
-        "date": "2024-05-12",
+        "date": "2024-07-27",
         "volume": {
-          "deposits": 43,
-          "withdrawals": 354,
-          "sends": 0,
+          "deposits": 17,
+          "withdrawals": 4377,
+          "sends": 8,
           "card": 0,
-          "other": 1
+          "other": 56
         },
         "count": {
-          "deposits": 6,
-          "withdrawals": 9,
-          "sends": 0,
-          "card": 0,
-          "other": 1
-        },
-        "totalVolume": 398,
-        "totalCount": 16,
-        "balance": 181939
-      },
-      {
-        "date": "2024-05-17",
-        "volume": {
-          "deposits": 13,
-          "withdrawals": 1521,
-          "sends": 0,
-          "card": 0,
-          "other": 211
-        },
-        "count": {
-          "deposits": 8,
-          "withdrawals": 6,
-          "sends": 0,
-          "card": 0,
-          "other": 2
-        },
-        "totalVolume": 1745,
-        "totalCount": 16,
-        "balance": 169431
-      },
-      {
-        "date": "2024-05-23",
-        "volume": {
-          "deposits": 64,
-          "withdrawals": 1583,
-          "sends": 14,
-          "card": 0,
-          "other": 568
-        },
-        "count": {
-          "deposits": 8,
-          "withdrawals": 11,
+          "deposits": 3,
+          "withdrawals": 17,
           "sends": 1,
           "card": 0,
-          "other": 3
+          "other": 13
         },
-        "totalVolume": 2229,
-        "totalCount": 23,
-        "balance": 161072
+        "totalVolume": 4458,
+        "totalCount": 34,
+        "balance": 254378
       },
       {
-        "date": "2024-05-28",
+        "date": "2024-08-01",
         "volume": {
-          "deposits": 184,
-          "withdrawals": 10859,
-          "sends": 111,
+          "deposits": 7063,
+          "withdrawals": 11170,
+          "sends": 25,
           "card": 0,
-          "other": 22
+          "other": 15
         },
         "count": {
-          "deposits": 7,
-          "withdrawals": 16,
+          "deposits": 8,
+          "withdrawals": 19,
           "sends": 3,
-          "card": 0,
-          "other": 2
-        },
-        "totalVolume": 11176,
-        "totalCount": 28,
-        "balance": 206447
-      },
-      {
-        "date": "2024-06-02",
-        "volume": {
-          "deposits": 31,
-          "withdrawals": 1190,
-          "sends": 5,
-          "card": 0,
-          "other": 0
-        },
-        "count": {
-          "deposits": 8,
-          "withdrawals": 11,
-          "sends": 1,
-          "card": 0,
-          "other": 0
-        },
-        "totalVolume": 1226,
-        "totalCount": 20,
-        "balance": 187137
-      },
-      {
-        "date": "2024-06-08",
-        "volume": {
-          "deposits": 10,
-          "withdrawals": 1939,
-          "sends": 0,
           "card": 0,
           "other": 12
         },
+        "totalVolume": 18273,
+        "totalCount": 42,
+        "balance": 232838
+      },
+      {
+        "date": "2024-08-07",
+        "volume": {
+          "deposits": 1731,
+          "withdrawals": 1392,
+          "sends": 21,
+          "card": 0,
+          "other": 155
+        },
+        "count": {
+          "deposits": 6,
+          "withdrawals": 10,
+          "sends": 2,
+          "card": 0,
+          "other": 15
+        },
+        "totalVolume": 3299,
+        "totalCount": 33,
+        "balance": 222831
+      },
+      {
+        "date": "2024-08-12",
+        "volume": {
+          "deposits": 326,
+          "withdrawals": 4408,
+          "sends": 2004,
+          "card": 0,
+          "other": 0
+        },
         "count": {
           "deposits": 4,
-          "withdrawals": 8,
-          "sends": 0,
+          "withdrawals": 10,
+          "sends": 2,
           "card": 0,
-          "other": 1
+          "other": 10
         },
-        "totalVolume": 1961,
-        "totalCount": 13,
-        "balance": 172245
+        "totalVolume": 6738,
+        "totalCount": 26,
+        "balance": 219394
       },
       {
-        "date": "2024-06-13",
+        "date": "2024-08-18",
         "volume": {
-          "deposits": 34,
-          "withdrawals": 2680,
+          "deposits": 1,
+          "withdrawals": 211,
           "sends": 0,
           "card": 0,
-          "other": 152
+          "other": 120
         },
         "count": {
-          "deposits": 9,
-          "withdrawals": 12,
+          "deposits": 1,
+          "withdrawals": 3,
           "sends": 0,
           "card": 0,
-          "other": 2
+          "other": 13
         },
-        "totalVolume": 2866,
-        "totalCount": 23,
-        "balance": 165434
+        "totalVolume": 332,
+        "totalCount": 17,
+        "balance": 215080
       },
       {
-        "date": "2024-06-18",
+        "date": "2024-08-23",
         "volume": {
-          "deposits": 197,
-          "withdrawals": 1112,
-          "sends": 108,
+          "deposits": 4677,
+          "withdrawals": 2828,
+          "sends": 200,
           "card": 0,
-          "other": 385
+          "other": 33
+        },
+        "count": {
+          "deposits": 8,
+          "withdrawals": 9,
+          "sends": 1,
+          "card": 0,
+          "other": 14
+        },
+        "totalVolume": 7738,
+        "totalCount": 32,
+        "balance": 215595
+      },
+      {
+        "date": "2024-08-28",
+        "volume": {
+          "deposits": 28,
+          "withdrawals": 11911,
+          "sends": 641,
+          "card": 0,
+          "other": 77046
+        },
+        "count": {
+          "deposits": 3,
+          "withdrawals": 25,
+          "sends": 2,
+          "card": 0,
+          "other": 41
+        },
+        "totalVolume": 89626,
+        "totalCount": 71,
+        "balance": 273104
+      },
+      {
+        "date": "2024-09-03",
+        "volume": {
+          "deposits": 7425,
+          "withdrawals": 5770,
+          "sends": 10,
+          "card": 3,
+          "other": 130
+        },
+        "count": {
+          "deposits": 5,
+          "withdrawals": 11,
+          "sends": 2,
+          "card": 1,
+          "other": 16
+        },
+        "totalVolume": 13338,
+        "totalCount": 35,
+        "balance": 259692
+      },
+      {
+        "date": "2024-09-08",
+        "volume": {
+          "deposits": 1,
+          "withdrawals": 42,
+          "sends": 0,
+          "card": 0,
+          "other": 0
+        },
+        "count": {
+          "deposits": 1,
+          "withdrawals": 3,
+          "sends": 0,
+          "card": 0,
+          "other": 14
+        },
+        "totalVolume": 43,
+        "totalCount": 18,
+        "balance": 272782
+      },
+      {
+        "date": "2024-09-14",
+        "volume": {
+          "deposits": 105,
+          "withdrawals": 2160,
+          "sends": 0,
+          "card": 29,
+          "other": 100
+        },
+        "count": {
+          "deposits": 7,
+          "withdrawals": 5,
+          "sends": 0,
+          "card": 2,
+          "other": 20
+        },
+        "totalVolume": 2394,
+        "totalCount": 34,
+        "balance": 278514
+      },
+      {
+        "date": "2024-09-19",
+        "volume": {
+          "deposits": 276,
+          "withdrawals": 2096,
+          "sends": 50,
+          "card": 74,
+          "other": 34
+        },
+        "count": {
+          "deposits": 4,
+          "withdrawals": 6,
+          "sends": 1,
+          "card": 2,
+          "other": 23
+        },
+        "totalVolume": 2530,
+        "totalCount": 36,
+        "balance": 268452
+      },
+      {
+        "date": "2024-09-24",
+        "volume": {
+          "deposits": 3635,
+          "withdrawals": 3581,
+          "sends": 10,
+          "card": 181,
+          "other": 2
+        },
+        "count": {
+          "deposits": 7,
+          "withdrawals": 8,
+          "sends": 2,
+          "card": 3,
+          "other": 16
+        },
+        "totalVolume": 7409,
+        "totalCount": 36,
+        "balance": 268286
+      },
+      {
+        "date": "2024-09-30",
+        "volume": {
+          "deposits": 3873,
+          "withdrawals": 12586,
+          "sends": 280,
+          "card": 7,
+          "other": 1306
+        },
+        "count": {
+          "deposits": 6,
+          "withdrawals": 20,
+          "sends": 8,
+          "card": 1,
+          "other": 26
+        },
+        "totalVolume": 18052,
+        "totalCount": 61,
+        "balance": 314174
+      },
+      {
+        "date": "2024-10-05",
+        "volume": {
+          "deposits": 381,
+          "withdrawals": 393,
+          "sends": 0,
+          "card": 452,
+          "other": 0
+        },
+        "count": {
+          "deposits": 4,
+          "withdrawals": 7,
+          "sends": 0,
+          "card": 7,
+          "other": 16
+        },
+        "totalVolume": 1226,
+        "totalCount": 34,
+        "balance": 299090
+      },
+      {
+        "date": "2024-10-10",
+        "volume": {
+          "deposits": 6270,
+          "withdrawals": 5184,
+          "sends": 0,
+          "card": 82,
+          "other": 2330
+        },
+        "count": {
+          "deposits": 7,
+          "withdrawals": 13,
+          "sends": 0,
+          "card": 9,
+          "other": 22
+        },
+        "totalVolume": 13866,
+        "totalCount": 51,
+        "balance": 294779
+      },
+      {
+        "date": "2024-10-16",
+        "volume": {
+          "deposits": 2950,
+          "withdrawals": 4159,
+          "sends": 1,
+          "card": 361,
+          "other": 8
+        },
+        "count": {
+          "deposits": 12,
+          "withdrawals": 12,
+          "sends": 1,
+          "card": 12,
+          "other": 20
+        },
+        "totalVolume": 7479,
+        "totalCount": 57,
+        "balance": 285631
+      },
+      {
+        "date": "2024-10-21",
+        "volume": {
+          "deposits": 9953,
+          "withdrawals": 1550,
+          "sends": 271,
+          "card": 641,
+          "other": 957
         },
         "count": {
           "deposits": 12,
           "withdrawals": 11,
-          "sends": 3,
-          "card": 0,
-          "other": 3
-        },
-        "totalVolume": 1802,
-        "totalCount": 29,
-        "balance": 162523
-      },
-      {
-        "date": "2024-06-24",
-        "volume": {
-          "deposits": 244,
-          "withdrawals": 454,
-          "sends": 97,
-          "card": 0,
-          "other": 604
-        },
-        "count": {
-          "deposits": 6,
-          "withdrawals": 6,
-          "sends": 3,
-          "card": 0,
-          "other": 11
-        },
-        "totalVolume": 1399,
-        "totalCount": 26,
-        "balance": 160410
-      },
-      {
-        "date": "2024-06-29",
-        "volume": {
-          "deposits": 3,
-          "withdrawals": 318,
-          "sends": 30,
-          "card": 0,
-          "other": 70
-        },
-        "count": {
-          "deposits": 3,
-          "withdrawals": 4,
-          "sends": 1,
-          "card": 0,
-          "other": 3
-        },
-        "totalVolume": 421,
-        "totalCount": 11,
-        "balance": 210758
-      },
-      {
-        "date": "2024-07-04",
-        "volume": {
-          "deposits": 18,
-          "withdrawals": 2662,
-          "sends": 15,
-          "card": 0,
-          "other": 94
-        },
-        "count": {
-          "deposits": 2,
-          "withdrawals": 9,
-          "sends": 1,
-          "card": 0,
-          "other": 3
-        },
-        "totalVolume": 2789,
-        "totalCount": 15,
-        "balance": 196070
-      },
-      {
-        "date": "2024-07-10",
-        "volume": {
-          "deposits": 49,
-          "withdrawals": 1497,
-          "sends": 3,
-          "card": 0,
-          "other": 0
-        },
-        "count": {
-          "deposits": 1,
-          "withdrawals": 10,
-          "sends": 1,
-          "card": 0,
-          "other": 0
-        },
-        "totalVolume": 1549,
-        "totalCount": 12,
-        "balance": 189005
-      },
-      {
-        "date": "2024-07-15",
-        "volume": {
-          "deposits": 101,
-          "withdrawals": 172,
-          "sends": 0,
-          "card": 0,
-          "other": 225
-        },
-        "count": {
-          "deposits": 3,
-          "withdrawals": 3,
-          "sends": 0,
-          "card": 0,
-          "other": 4
-        },
-        "totalVolume": 498,
-        "totalCount": 10,
-        "balance": 185075
-      },
-      {
-        "date": "2024-07-20",
-        "volume": {
-          "deposits": 3,
-          "withdrawals": 929,
-          "sends": 0,
-          "card": 0,
-          "other": 63
-        },
-        "count": {
-          "deposits": 4,
-          "withdrawals": 10,
-          "sends": 0,
-          "card": 0,
-          "other": 13
-        },
-        "totalVolume": 995,
-        "totalCount": 27,
-        "balance": 189004
-      },
-      {
-        "date": "2024-07-26",
-        "volume": {
-          "deposits": 55,
-          "withdrawals": 1294,
-          "sends": 555,
-          "card": 0,
-          "other": 72099
-        },
-        "count": {
-          "deposits": 7,
-          "withdrawals": 9,
-          "sends": 6,
-          "card": 0,
-          "other": 42
-        },
-        "totalVolume": 74003,
-        "totalCount": 64,
-        "balance": 258662
-      },
-      {
-        "date": "2024-07-31",
-        "volume": {
-          "deposits": 290,
-          "withdrawals": 3320,
-          "sends": 0,
-          "card": 0,
-          "other": 91
-        },
-        "count": {
-          "deposits": 2,
-          "withdrawals": 10,
-          "sends": 0,
-          "card": 0,
-          "other": 11
-        },
-        "totalVolume": 3701,
-        "totalCount": 23,
-        "balance": 243904
-      },
-      {
-        "date": "2024-08-05",
-        "volume": {
-          "deposits": 3091,
-          "withdrawals": 10169,
-          "sends": 0,
-          "card": 0,
-          "other": 1711
-        },
-        "count": {
-          "deposits": 7,
-          "withdrawals": 27,
-          "sends": 0,
-          "card": 0,
-          "other": 24
-        },
-        "totalVolume": 14971,
-        "totalCount": 58,
-        "balance": 224266
-      },
-      {
-        "date": "2024-08-11",
-        "volume": {
-          "deposits": 5,
-          "withdrawals": 178,
-          "sends": 0,
-          "card": 0,
-          "other": 0
-        },
-        "count": {
-          "deposits": 4,
-          "withdrawals": 8,
-          "sends": 0,
-          "card": 0,
-          "other": 9
-        },
-        "totalVolume": 183,
-        "totalCount": 21,
-        "balance": 223433
-      },
-      {
-        "date": "2024-08-16",
-        "volume": {
-          "deposits": 2302,
-          "withdrawals": 2861,
-          "sends": 12,
-          "card": 11,
-          "other": 1005
-        },
-        "count": {
-          "deposits": 8,
-          "withdrawals": 12,
-          "sends": 2,
-          "card": 2,
-          "other": 14
-        },
-        "totalVolume": 6191,
-        "totalCount": 38,
-        "balance": 215330
-      },
-      {
-        "date": "2024-08-21",
-        "volume": {
-          "deposits": 341,
-          "withdrawals": 170,
-          "sends": 1700,
-          "card": 0,
-          "other": 20
-        },
-        "count": {
-          "deposits": 4,
-          "withdrawals": 2,
-          "sends": 1,
-          "card": 0,
-          "other": 15
-        },
-        "totalVolume": 2231,
-        "totalCount": 22,
-        "balance": 212942
-      },
-      {
-        "date": "2024-08-27",
-        "volume": {
-          "deposits": 101,
-          "withdrawals": 2412,
-          "sends": 11,
-          "card": 0,
-          "other": 13
-        },
-        "count": {
-          "deposits": 2,
-          "withdrawals": 4,
-          "sends": 1,
-          "card": 0,
-          "other": 15
-        },
-        "totalVolume": 2537,
-        "totalCount": 22,
-        "balance": 207896
-      },
-      {
-        "date": "2024-09-01",
-        "volume": {
-          "deposits": 0,
-          "withdrawals": 3289,
-          "sends": 1432,
-          "card": 0,
-          "other": 0
-        },
-        "count": {
-          "deposits": 0,
-          "withdrawals": 11,
-          "sends": 2,
-          "card": 0,
-          "other": 14
-        },
-        "totalVolume": 4721,
-        "totalCount": 27,
-        "balance": 259521
-      },
-      {
-        "date": "2024-09-06",
-        "volume": {
-          "deposits": 3116,
-          "withdrawals": 3049,
-          "sends": 15,
-          "card": 39,
-          "other": 15
-        },
-        "count": {
-          "deposits": 9,
-          "withdrawals": 8,
-          "sends": 1,
+          "sends": 8,
           "card": 3,
-          "other": 16
+          "other": 28
         },
-        "totalVolume": 6234,
-        "totalCount": 37,
-        "balance": 264067
+        "totalVolume": 13372,
+        "totalCount": 62,
+        "balance": 289973
       },
       {
-        "date": "2024-09-12",
+        "date": "2024-10-27",
         "volume": {
-          "deposits": 324,
-          "withdrawals": 1233,
-          "sends": 25,
-          "card": 115,
-          "other": 51
-        },
-        "count": {
-          "deposits": 4,
-          "withdrawals": 13,
-          "sends": 2,
-          "card": 4,
-          "other": 16
-        },
-        "totalVolume": 1748,
-        "totalCount": 39,
-        "balance": 276122
-      },
-      {
-        "date": "2024-09-17",
-        "volume": {
-          "deposits": 1585,
-          "withdrawals": 447,
-          "sends": 20,
-          "card": 37,
-          "other": 10
-        },
-        "count": {
-          "deposits": 2,
-          "withdrawals": 6,
-          "sends": 1,
-          "card": 2,
-          "other": 18
-        },
-        "totalVolume": 2099,
-        "totalCount": 29,
-        "balance": 273739
-      },
-      {
-        "date": "2024-09-22",
-        "volume": {
-          "deposits": 2,
-          "withdrawals": 0,
-          "sends": 0,
-          "card": 12,
-          "other": 4
+          "deposits": 85,
+          "withdrawals": 2208,
+          "sends": 2080,
+          "card": 633,
+          "other": 36
         },
         "count": {
           "deposits": 3,
-          "withdrawals": 0,
-          "sends": 0,
-          "card": 1,
-          "other": 17
-        },
-        "totalVolume": 18,
-        "totalCount": 21,
-        "balance": 267578
-      },
-      {
-        "date": "2024-09-28",
-        "volume": {
-          "deposits": 101,
-          "withdrawals": 2102,
-          "sends": 31,
-          "card": 150,
-          "other": 51
-        },
-        "count": {
-          "deposits": 4,
-          "withdrawals": 11,
+          "withdrawals": 9,
           "sends": 2,
-          "card": 4,
-          "other": 16
+          "card": 20,
+          "other": 22
         },
-        "totalVolume": 2435,
-        "totalCount": 37,
-        "balance": 325818
+        "totalVolume": 5042,
+        "totalCount": 56,
+        "balance": 292201
       },
       {
-        "date": "2024-10-03",
+        "date": "2024-11-01",
         "volume": {
-          "deposits": 5,
-          "withdrawals": 3296,
-          "sends": 450,
-          "card": 54,
-          "other": 1749
+          "deposits": 7384,
+          "withdrawals": 6714,
+          "sends": 181,
+          "card": 636,
+          "other": 401
         },
         "count": {
-          "deposits": 2,
+          "deposits": 22,
           "withdrawals": 17,
-          "sends": 6,
-          "card": 3,
-          "other": 24
+          "sends": 18,
+          "card": 22,
+          "other": 55
         },
-        "totalVolume": 5554,
-        "totalCount": 52,
-        "balance": 300054
+        "totalVolume": 15316,
+        "totalCount": 134,
+        "balance": 342532
       },
       {
-        "date": "2024-10-08",
+        "date": "2024-11-06",
         "volume": {
-          "deposits": 4066,
-          "withdrawals": 2034,
-          "sends": 60,
-          "card": 66,
-          "other": 35
+          "deposits": 2807,
+          "withdrawals": 4370,
+          "sends": 151,
+          "card": 741,
+          "other": 5550
         },
         "count": {
-          "deposits": 11,
-          "withdrawals": 6,
-          "sends": 5,
-          "card": 4,
-          "other": 20
-        },
-        "totalVolume": 6261,
-        "totalCount": 46,
-        "balance": 293272
-      },
-      {
-        "date": "2024-10-14",
-        "volume": {
-          "deposits": 8,
-          "withdrawals": 2986,
-          "sends": 19,
-          "card": 201,
-          "other": 48
-        },
-        "count": {
-          "deposits": 3,
-          "withdrawals": 9,
-          "sends": 1,
-          "card": 8,
-          "other": 25
-        },
-        "totalVolume": 3262,
-        "totalCount": 46,
-        "balance": 288639
-      },
-      {
-        "date": "2024-10-19",
-        "volume": {
-          "deposits": 1,
-          "withdrawals": 1645,
-          "sends": 800,
-          "card": 468,
-          "other": 41
-        },
-        "count": {
-          "deposits": 2,
-          "withdrawals": 14,
-          "sends": 1,
-          "card": 6,
-          "other": 20
-        },
-        "totalVolume": 2955,
-        "totalCount": 43,
-        "balance": 279731
-      },
-      {
-        "date": "2024-10-25",
-        "volume": {
-          "deposits": 4816,
-          "withdrawals": 1849,
-          "sends": 564,
-          "card": 554,
-          "other": 350
-        },
-        "count": {
-          "deposits": 15,
-          "withdrawals": 13,
-          "sends": 28,
-          "card": 12,
-          "other": 26
-        },
-        "totalVolume": 8133,
-        "totalCount": 94,
-        "balance": 294125
-      },
-      {
-        "date": "2024-10-30",
-        "volume": {
-          "deposits": 337,
-          "withdrawals": 2175,
-          "sends": 482,
-          "card": 462,
-          "other": 491
-        },
-        "count": {
-          "deposits": 7,
-          "withdrawals": 13,
-          "sends": 17,
-          "card": 18,
-          "other": 32
-        },
-        "totalVolume": 3947,
-        "totalCount": 87,
-        "balance": 339827
-      },
-      {
-        "date": "2024-11-04",
-        "volume": {
-          "deposits": 12313,
-          "withdrawals": 12496,
-          "sends": 2014,
-          "card": 2371,
-          "other": 497
-        },
-        "count": {
-          "deposits": 26,
-          "withdrawals": 36,
-          "sends": 13,
-          "card": 17,
-          "other": 44
-        },
-        "totalVolume": 29691,
-        "totalCount": 136,
-        "balance": 337089
-      },
-      {
-        "date": "2024-11-10",
-        "volume": {
-          "deposits": 268,
-          "withdrawals": 2764,
-          "sends": 193,
-          "card": 734,
-          "other": 660
-        },
-        "count": {
-          "deposits": 6,
-          "withdrawals": 15,
-          "sends": 9,
-          "card": 25,
-          "other": 44
-        },
-        "totalVolume": 4619,
-        "totalCount": 99,
-        "balance": 326717
-      },
-      {
-        "date": "2024-11-15",
-        "volume": {
-          "deposits": 21289,
-          "withdrawals": 4629,
-          "sends": 176,
-          "card": 2443,
-          "other": 1624
-        },
-        "count": {
-          "deposits": 82,
-          "withdrawals": 16,
-          "sends": 12,
-          "card": 79,
-          "other": 121
-        },
-        "totalVolume": 30161,
-        "totalCount": 310,
-        "balance": 344973
-      },
-      {
-        "date": "2024-11-20",
-        "volume": {
-          "deposits": 17334,
-          "withdrawals": 7543,
-          "sends": 1715,
-          "card": 5534,
-          "other": 2524
-        },
-        "count": {
-          "deposits": 84,
-          "withdrawals": 20,
-          "sends": 16,
-          "card": 121,
-          "other": 143
-        },
-        "totalVolume": 34650,
-        "totalCount": 384,
-        "balance": 361515
-      },
-      {
-        "date": "2024-11-26",
-        "volume": {
-          "deposits": 31216,
-          "withdrawals": 10036,
-          "sends": 2035,
-          "card": 9160,
-          "other": 81540
-        },
-        "count": {
-          "deposits": 105,
+          "deposits": 22,
           "withdrawals": 22,
-          "sends": 19,
-          "card": 164,
-          "other": 132
+          "sends": 12,
+          "card": 34,
+          "other": 58
         },
-        "totalVolume": 133987,
-        "totalCount": 442,
-        "balance": 460364
+        "totalVolume": 13619,
+        "totalCount": 148,
+        "balance": 332707
       },
       {
-        "date": "2024-12-01",
+        "date": "2024-11-12",
         "volume": {
-          "deposits": 8456,
-          "withdrawals": 1830,
-          "sends": 521,
-          "card": 4413,
-          "other": 2776
+          "deposits": 13068,
+          "withdrawals": 7994,
+          "sends": 10,
+          "card": 1608,
+          "other": 1141
         },
         "count": {
-          "deposits": 27,
-          "withdrawals": 23,
-          "sends": 17,
-          "card": 128,
-          "other": 92
-        },
-        "totalVolume": 17996,
-        "totalCount": 287,
-        "balance": 461197
-      },
-      {
-        "date": "2024-12-06",
-        "volume": {
-          "deposits": 37492,
-          "withdrawals": 8371,
-          "sends": 1052,
-          "card": 11306,
-          "other": 7606
-        },
-        "count": {
-          "deposits": 131,
-          "withdrawals": 34,
-          "sends": 21,
-          "card": 305,
-          "other": 218
-        },
-        "totalVolume": 65827,
-        "totalCount": 709,
-        "balance": 538643
-      },
-      {
-        "date": "2024-12-12",
-        "volume": {
-          "deposits": 32619,
-          "withdrawals": 4691,
-          "sends": 1248,
-          "card": 16872,
-          "other": 9965
-        },
-        "count": {
-          "deposits": 125,
-          "withdrawals": 28,
-          "sends": 18,
-          "card": 333,
-          "other": 187
-        },
-        "totalVolume": 65395,
-        "totalCount": 691,
-        "balance": 574727
-      },
-      {
-        "date": "2024-12-17",
-        "volume": {
-          "deposits": 30486,
-          "withdrawals": 14725,
-          "sends": 2775,
-          "card": 17165,
-          "other": 7148
-        },
-        "count": {
-          "deposits": 161,
-          "withdrawals": 41,
-          "sends": 18,
-          "card": 385,
-          "other": 243
-        },
-        "totalVolume": 72299,
-        "totalCount": 848,
-        "balance": 567060
-      },
-      {
-        "date": "2024-12-22",
-        "volume": {
-          "deposits": 1028,
-          "withdrawals": 6717,
-          "sends": 301,
-          "card": 10374,
-          "other": 4538
-        },
-        "count": {
-          "deposits": 17,
+          "deposits": 41,
           "withdrawals": 20,
-          "sends": 14,
-          "card": 382,
-          "other": 118
+          "sends": 1,
+          "card": 34,
+          "other": 52
         },
-        "totalVolume": 22958,
-        "totalCount": 551,
-        "balance": 543399
+        "totalVolume": 23821,
+        "totalCount": 148,
+        "balance": 320980
       },
       {
-        "date": "2024-12-28",
+        "date": "2024-11-17",
         "volume": {
-          "deposits": 22670,
-          "withdrawals": 4477,
-          "sends": 479,
-          "card": 16838,
-          "other": 6098
+          "deposits": 406,
+          "withdrawals": 469,
+          "sends": 642,
+          "card": 1856,
+          "other": 912
         },
         "count": {
-          "deposits": 94,
-          "withdrawals": 33,
-          "sends": 21,
-          "card": 534,
-          "other": 194
+          "deposits": 13,
+          "withdrawals": 7,
+          "sends": 18,
+          "card": 72,
+          "other": 69
         },
-        "totalVolume": 50562,
-        "totalCount": 876,
-        "balance": 660106
+        "totalVolume": 4285,
+        "totalCount": 179,
+        "balance": 343700
       },
       {
-        "date": "2025-01-02",
+        "date": "2024-11-22",
         "volume": {
-          "deposits": 64374,
-          "withdrawals": 18403,
-          "sends": 1907,
-          "card": 22158,
-          "other": 6462
+          "deposits": 23663,
+          "withdrawals": 10223,
+          "sends": 1355,
+          "card": 6382,
+          "other": 3627
         },
         "count": {
-          "deposits": 252,
-          "withdrawals": 52,
-          "sends": 35,
-          "card": 423,
-          "other": 181
-        },
-        "totalVolume": 113304,
-        "totalCount": 943,
-        "balance": 718413
-      },
-      {
-        "date": "2025-01-07",
-        "volume": {
-          "deposits": 73232,
-          "withdrawals": 15844,
-          "sends": 4185,
-          "card": 22106,
-          "other": 6098
-        },
-        "count": {
-          "deposits": 209,
-          "withdrawals": 55,
-          "sends": 54,
-          "card": 518,
-          "other": 206
-        },
-        "totalVolume": 121465,
-        "totalCount": 1042,
-        "balance": 786620
-      },
-      {
-        "date": "2025-01-13",
-        "volume": {
-          "deposits": 42778,
-          "withdrawals": 8036,
-          "sends": 1811,
-          "card": 27217,
-          "other": 9498
-        },
-        "count": {
-          "deposits": 285,
-          "withdrawals": 56,
-          "sends": 96,
-          "card": 478,
-          "other": 218
-        },
-        "totalVolume": 89340,
-        "totalCount": 1133,
-        "balance": 772199
-      },
-      {
-        "date": "2025-01-18",
-        "volume": {
-          "deposits": 16694,
-          "withdrawals": 14782,
-          "sends": 1308,
-          "card": 26447,
-          "other": 6999
-        },
-        "count": {
-          "deposits": 92,
-          "withdrawals": 76,
-          "sends": 122,
-          "card": 734,
-          "other": 146
-        },
-        "totalVolume": 66230,
-        "totalCount": 1170,
-        "balance": 823769
-      },
-      {
-        "date": "2025-01-23",
-        "volume": {
-          "deposits": 42590,
-          "withdrawals": 15845,
-          "sends": 3336,
-          "card": 23993,
-          "other": 12537
-        },
-        "count": {
-          "deposits": 227,
-          "withdrawals": 80,
-          "sends": 135,
-          "card": 521,
+          "deposits": 85,
+          "withdrawals": 25,
+          "sends": 20,
+          "card": 130,
           "other": 119
         },
-        "totalVolume": 98301,
-        "totalCount": 1082,
-        "balance": 853383
+        "totalVolume": 45250,
+        "totalCount": 379,
+        "balance": 382527
       },
       {
-        "date": "2025-01-29",
+        "date": "2024-11-28",
         "volume": {
-          "deposits": 53469,
-          "withdrawals": 16606,
-          "sends": 2486,
-          "card": 20632,
-          "other": 14189
+          "deposits": 4554,
+          "withdrawals": 3006,
+          "sends": 191,
+          "card": 8230,
+          "other": 4393
         },
         "count": {
-          "deposits": 196,
-          "withdrawals": 88,
-          "sends": 104,
-          "card": 511,
-          "other": 105
+          "deposits": 25,
+          "withdrawals": 19,
+          "sends": 14,
+          "card": 194,
+          "other": 108
         },
-        "totalVolume": 107382,
-        "totalCount": 1004,
-        "balance": 995055
+        "totalVolume": 20374,
+        "totalCount": 360,
+        "balance": 461419
       },
       {
-        "date": "2025-02-03",
+        "date": "2024-12-03",
         "volume": {
-          "deposits": 114951,
-          "withdrawals": 37568,
-          "sends": 6864,
-          "card": 17612,
-          "other": 26995
+          "deposits": 36428,
+          "withdrawals": 12885,
+          "sends": 518,
+          "card": 8942,
+          "other": 10020
         },
         "count": {
-          "deposits": 467,
-          "withdrawals": 140,
-          "sends": 77,
-          "card": 425,
-          "other": 236
+          "deposits": 123,
+          "withdrawals": 46,
+          "sends": 19,
+          "card": 192,
+          "other": 140
         },
-        "totalVolume": 203990,
-        "totalCount": 1345,
-        "balance": 1089676
+        "totalVolume": 68793,
+        "totalCount": 520,
+        "balance": 498955
       },
       {
-        "date": "2025-02-08",
+        "date": "2024-12-09",
         "volume": {
-          "deposits": 37140,
-          "withdrawals": 30575,
-          "sends": 1587,
-          "card": 25461,
-          "other": 6178
+          "deposits": 23235,
+          "withdrawals": 4278,
+          "sends": 472,
+          "card": 11341,
+          "other": 8423
         },
         "count": {
-          "deposits": 184,
-          "withdrawals": 115,
-          "sends": 38,
-          "card": 615,
-          "other": 183
+          "deposits": 198,
+          "withdrawals": 26,
+          "sends": 18,
+          "card": 293,
+          "other": 162
         },
-        "totalVolume": 100941,
-        "totalCount": 1135,
-        "balance": 1149741
+        "totalVolume": 47749,
+        "totalCount": 697,
+        "balance": 530761
       },
       {
-        "date": "2025-02-14",
+        "date": "2024-12-14",
         "volume": {
-          "deposits": 70847,
-          "withdrawals": 34297,
-          "sends": 10135,
-          "card": 32160,
-          "other": 15195
+          "deposits": 4792,
+          "withdrawals": 4552,
+          "sends": 1379,
+          "card": 16922,
+          "other": 5544
         },
         "count": {
-          "deposits": 423,
-          "withdrawals": 177,
-          "sends": 159,
-          "card": 614,
-          "other": 491
+          "deposits": 42,
+          "withdrawals": 33,
+          "sends": 23,
+          "card": 466,
+          "other": 196
         },
-        "totalVolume": 162634,
-        "totalCount": 1864,
-        "balance": 1251608
+        "totalVolume": 33189,
+        "totalCount": 760,
+        "balance": 557004
       },
       {
-        "date": "2025-02-19",
+        "date": "2024-12-19",
         "volume": {
-          "deposits": 77435,
-          "withdrawals": 39217,
-          "sends": 7958,
-          "card": 26137,
-          "other": 5438
+          "deposits": 29120,
+          "withdrawals": 4871,
+          "sends": 2150,
+          "card": 19355,
+          "other": 7753
         },
         "count": {
-          "deposits": 396,
-          "withdrawals": 163,
-          "sends": 131,
-          "card": 590,
-          "other": 177
+          "deposits": 136,
+          "withdrawals": 35,
+          "sends": 27,
+          "card": 389,
+          "other": 159
         },
-        "totalVolume": 156185,
-        "totalCount": 1457,
-        "balance": 1278678
+        "totalVolume": 63249,
+        "totalCount": 746,
+        "balance": 563065
       },
       {
-        "date": "2025-02-24",
+        "date": "2024-12-25",
         "volume": {
-          "deposits": 94068,
-          "withdrawals": 57741,
-          "sends": 22881,
-          "card": 27993,
-          "other": 20857
+          "deposits": 2242,
+          "withdrawals": 1579,
+          "sends": 741,
+          "card": 4654,
+          "other": 5558
         },
         "count": {
-          "deposits": 576,
-          "withdrawals": 193,
-          "sends": 137,
-          "card": 581,
-          "other": 252
+          "deposits": 23,
+          "withdrawals": 15,
+          "sends": 13,
+          "card": 215,
+          "other": 118
         },
-        "totalVolume": 223540,
-        "totalCount": 1739,
-        "balance": 1348117
+        "totalVolume": 14774,
+        "totalCount": 384,
+        "balance": 562794
       },
       {
-        "date": "2025-03-02",
+        "date": "2024-12-30",
         "volume": {
-          "deposits": 26936,
-          "withdrawals": 21710,
-          "sends": 3957,
-          "card": 24294,
-          "other": 22433
+          "deposits": 73105,
+          "withdrawals": 12214,
+          "sends": 4434,
+          "card": 21942,
+          "other": 5907
         },
         "count": {
-          "deposits": 181,
-          "withdrawals": 118,
-          "sends": 57,
-          "card": 695,
-          "other": 248
+          "deposits": 301,
+          "withdrawals": 59,
+          "sends": 26,
+          "card": 439,
+          "other": 168
         },
-        "totalVolume": 99330,
-        "totalCount": 1299,
-        "balance": 1474189
+        "totalVolume": 117602,
+        "totalCount": 993,
+        "balance": 683624
       },
       {
-        "date": "2025-03-07",
+        "date": "2025-01-04",
         "volume": {
-          "deposits": 118023,
-          "withdrawals": 39613,
-          "sends": 36940,
-          "card": 43345,
-          "other": 8381
+          "deposits": 14559,
+          "withdrawals": 4861,
+          "sends": 3587,
+          "card": 18790,
+          "other": 4700
         },
         "count": {
-          "deposits": 455,
-          "withdrawals": 189,
-          "sends": 92,
-          "card": 794,
-          "other": 552
+          "deposits": 87,
+          "withdrawals": 27,
+          "sends": 74,
+          "card": 539,
+          "other": 200
         },
-        "totalVolume": 246302,
-        "totalCount": 2082,
-        "balance": 1775830
+        "totalVolume": 46497,
+        "totalCount": 927,
+        "balance": 714874
       },
       {
-        "date": "2025-03-12",
+        "date": "2025-01-10",
         "volume": {
-          "deposits": 122201,
-          "withdrawals": 51739,
-          "sends": 10990,
-          "card": 39386,
-          "other": 8520
-        },
-        "count": {
-          "deposits": 670,
-          "withdrawals": 228,
-          "sends": 70,
-          "card": 829,
-          "other": 187
-        },
-        "totalVolume": 232836,
-        "totalCount": 1984,
-        "balance": 1820685
-      },
-      {
-        "date": "2025-03-18",
-        "volume": {
-          "deposits": 110359,
-          "withdrawals": 68025,
-          "sends": 6950,
-          "card": 37610,
-          "other": 11860
-        },
-        "count": {
-          "deposits": 546,
-          "withdrawals": 217,
-          "sends": 75,
-          "card": 862,
-          "other": 188
-        },
-        "totalVolume": 234804,
-        "totalCount": 1888,
-        "balance": 1908847
-      },
-      {
-        "date": "2025-03-23",
-        "volume": {
-          "deposits": 17167,
-          "withdrawals": 10923,
-          "sends": 4836,
-          "card": 31243,
-          "other": 2979
-        },
-        "count": {
-          "deposits": 125,
-          "withdrawals": 98,
-          "sends": 38,
-          "card": 977,
-          "other": 194
-        },
-        "totalVolume": 67148,
-        "totalCount": 1432,
-        "balance": 1929701
-      },
-      {
-        "date": "2025-03-29",
-        "volume": {
-          "deposits": 25509,
-          "withdrawals": 32738,
-          "sends": 5135,
-          "card": 41498,
-          "other": 6992
+          "deposits": 43368,
+          "withdrawals": 17602,
+          "sends": 1444,
+          "card": 31219,
+          "other": 10443
         },
         "count": {
           "deposits": 183,
-          "withdrawals": 162,
-          "sends": 47,
-          "card": 1148,
-          "other": 242
-        },
-        "totalVolume": 111872,
-        "totalCount": 1782,
-        "balance": 2135112
-      },
-      {
-        "date": "2025-04-03",
-        "volume": {
-          "deposits": 178605,
-          "withdrawals": 60200,
-          "sends": 13497,
-          "card": 52956,
-          "other": 17467
-        },
-        "count": {
-          "deposits": 558,
-          "withdrawals": 270,
-          "sends": 84,
-          "card": 1003,
-          "other": 212
-        },
-        "totalVolume": 322725,
-        "totalCount": 2127,
-        "balance": 2433128
-      },
-      {
-        "date": "2025-04-08",
-        "volume": {
-          "deposits": 186848,
-          "withdrawals": 103341,
-          "sends": 10805,
-          "card": 51259,
-          "other": 68423
-        },
-        "count": {
-          "deposits": 594,
-          "withdrawals": 292,
-          "sends": 52,
-          "card": 1006,
-          "other": 293
-        },
-        "totalVolume": 420676,
-        "totalCount": 2237,
-        "balance": 2531996
-      },
-      {
-        "date": "2025-04-14",
-        "volume": {
-          "deposits": 170999,
-          "withdrawals": 59385,
-          "sends": 11122,
-          "card": 56544,
-          "other": 13652
-        },
-        "count": {
-          "deposits": 832,
-          "withdrawals": 243,
-          "sends": 72,
-          "card": 1122,
-          "other": 227
-        },
-        "totalVolume": 311702,
-        "totalCount": 2496,
-        "balance": 2635269
-      },
-      {
-        "date": "2025-04-19",
-        "volume": {
-          "deposits": 33343,
-          "withdrawals": 37713,
-          "sends": 6959,
-          "card": 45961,
-          "other": 5422
-        },
-        "count": {
-          "deposits": 233,
-          "withdrawals": 213,
-          "sends": 64,
-          "card": 1202,
-          "other": 385
-        },
-        "totalVolume": 129398,
-        "totalCount": 2097,
-        "balance": 2711348
-      },
-      {
-        "date": "2025-04-24",
-        "volume": {
-          "deposits": 156537,
-          "withdrawals": 74043,
-          "sends": 28570,
-          "card": 55593,
-          "other": 13698
-        },
-        "count": {
-          "deposits": 705,
-          "withdrawals": 302,
+          "withdrawals": 62,
           "sends": 113,
-          "card": 1269,
+          "card": 590,
+          "other": 223
+        },
+        "totalVolume": 104076,
+        "totalCount": 1171,
+        "balance": 786660
+      },
+      {
+        "date": "2025-01-15",
+        "volume": {
+          "deposits": 56636,
+          "withdrawals": 20041,
+          "sends": 3770,
+          "card": 25226,
+          "other": 24312
+        },
+        "count": {
+          "deposits": 234,
+          "withdrawals": 75,
+          "sends": 115,
+          "card": 577,
+          "other": 187
+        },
+        "totalVolume": 129985,
+        "totalCount": 1188,
+        "balance": 809207
+      },
+      {
+        "date": "2025-01-21",
+        "volume": {
+          "deposits": 80785,
+          "withdrawals": 21159,
+          "sends": 4229,
+          "card": 22334,
+          "other": 4019
+        },
+        "count": {
+          "deposits": 402,
+          "withdrawals": 90,
+          "sends": 128,
+          "card": 495,
+          "other": 107
+        },
+        "totalVolume": 132526,
+        "totalCount": 1222,
+        "balance": 835147
+      },
+      {
+        "date": "2025-01-26",
+        "volume": {
+          "deposits": 16739,
+          "withdrawals": 6252,
+          "sends": 3802,
+          "card": 17021,
+          "other": 7428
+        },
+        "count": {
+          "deposits": 78,
+          "withdrawals": 37,
+          "sends": 53,
+          "card": 500,
+          "other": 113
+        },
+        "totalVolume": 51242,
+        "totalCount": 781,
+        "balance": 847159
+      },
+      {
+        "date": "2025-01-31",
+        "volume": {
+          "deposits": 115394,
+          "withdrawals": 40726,
+          "sends": 4279,
+          "card": 23493,
+          "other": 15406
+        },
+        "count": {
+          "deposits": 304,
+          "withdrawals": 115,
+          "sends": 99,
+          "card": 567,
+          "other": 271
+        },
+        "totalVolume": 199298,
+        "totalCount": 1356,
+        "balance": 1063926
+      },
+      {
+        "date": "2025-02-06",
+        "volume": {
+          "deposits": 91245,
+          "withdrawals": 37717,
+          "sends": 7184,
+          "card": 25154,
+          "other": 5642
+        },
+        "count": {
+          "deposits": 337,
+          "withdrawals": 118,
+          "sends": 125,
+          "card": 531,
+          "other": 165
+        },
+        "totalVolume": 166942,
+        "totalCount": 1276,
+        "balance": 1152440
+      },
+      {
+        "date": "2025-02-11",
+        "volume": {
+          "deposits": 88822,
+          "withdrawals": 41262,
+          "sends": 10847,
+          "card": 24830,
+          "other": 24443
+        },
+        "count": {
+          "deposits": 442,
+          "withdrawals": 163,
+          "sends": 188,
+          "card": 566,
+          "other": 296
+        },
+        "totalVolume": 190204,
+        "totalCount": 1655,
+        "balance": 1219171
+      },
+      {
+        "date": "2025-02-17",
+        "volume": {
+          "deposits": 16499,
+          "withdrawals": 21329,
+          "sends": 3968,
+          "card": 16721,
+          "other": 22147
+        },
+        "count": {
+          "deposits": 153,
+          "withdrawals": 112,
+          "sends": 176,
+          "card": 385,
+          "other": 178
+        },
+        "totalVolume": 80664,
+        "totalCount": 1004,
+        "balance": 1207232
+      },
+      {
+        "date": "2025-02-22",
+        "volume": {
+          "deposits": 56158,
+          "withdrawals": 16372,
+          "sends": 7252,
+          "card": 24602,
+          "other": 6084
+        },
+        "count": {
+          "deposits": 175,
+          "withdrawals": 109,
+          "sends": 164,
+          "card": 729,
+          "other": 262
+        },
+        "totalVolume": 110468,
+        "totalCount": 1439,
+        "balance": 1369771
+      },
+      {
+        "date": "2025-02-27",
+        "volume": {
+          "deposits": 130633,
+          "withdrawals": 42200,
+          "sends": 11382,
+          "card": 39575,
+          "other": 106409
+        },
+        "count": {
+          "deposits": 521,
+          "withdrawals": 183,
+          "sends": 170,
+          "card": 651,
+          "other": 555
+        },
+        "totalVolume": 330199,
+        "totalCount": 2080,
+        "balance": 1469772
+      },
+      {
+        "date": "2025-03-05",
+        "volume": {
+          "deposits": 155980,
+          "withdrawals": 67327,
+          "sends": 6249,
+          "card": 31948,
+          "other": 8916
+        },
+        "count": {
+          "deposits": 420,
+          "withdrawals": 210,
+          "sends": 118,
+          "card": 657,
+          "other": 208
+        },
+        "totalVolume": 270420,
+        "totalCount": 1613,
+        "balance": 1702301
+      },
+      {
+        "date": "2025-03-10",
+        "volume": {
+          "deposits": 149831,
+          "withdrawals": 82959,
+          "sends": 15421,
+          "card": 29598,
+          "other": 21140
+        },
+        "count": {
+          "deposits": 683,
+          "withdrawals": 233,
+          "sends": 75,
+          "card": 654,
+          "other": 350
+        },
+        "totalVolume": 298949,
+        "totalCount": 1995,
+        "balance": 1739382
+      },
+      {
+        "date": "2025-03-15",
+        "volume": {
+          "deposits": 37634,
+          "withdrawals": 34906,
+          "sends": 7466,
+          "card": 35442,
+          "other": 5463
+        },
+        "count": {
+          "deposits": 196,
+          "withdrawals": 173,
+          "sends": 52,
+          "card": 1038,
+          "other": 210
+        },
+        "totalVolume": 120911,
+        "totalCount": 1669,
+        "balance": 1850000
+      },
+      {
+        "date": "2025-03-21",
+        "volume": {
+          "deposits": 88757,
+          "withdrawals": 43417,
+          "sends": 10038,
+          "card": 34504,
+          "other": 6187
+        },
+        "count": {
+          "deposits": 428,
+          "withdrawals": 205,
+          "sends": 98,
+          "card": 883,
+          "other": 296
+        },
+        "totalVolume": 182903,
+        "totalCount": 1910,
+        "balance": 1991194
+      },
+      {
+        "date": "2025-03-26",
+        "volume": {
+          "deposits": 148748,
+          "withdrawals": 80584,
+          "sends": 7436,
+          "card": 43893,
+          "other": 109185
+        },
+        "count": {
+          "deposits": 508,
+          "withdrawals": 255,
+          "sends": 57,
+          "card": 906,
+          "other": 251
+        },
+        "totalVolume": 389846,
+        "totalCount": 1977,
+        "balance": 2166736
+      },
+      {
+        "date": "2025-04-01",
+        "volume": {
+          "deposits": 221627,
+          "withdrawals": 84986,
+          "sends": 17769,
+          "card": 49548,
+          "other": 8636
+        },
+        "count": {
+          "deposits": 654,
+          "withdrawals": 300,
+          "sends": 70,
+          "card": 1009,
+          "other": 214
+        },
+        "totalVolume": 382566,
+        "totalCount": 2247,
+        "balance": 2323521
+      },
+      {
+        "date": "2025-04-06",
+        "volume": {
+          "deposits": 29409,
+          "withdrawals": 30543,
+          "sends": 3398,
+          "card": 35099,
+          "other": 23612
+        },
+        "count": {
+          "deposits": 168,
+          "withdrawals": 166,
+          "sends": 76,
+          "card": 1064,
+          "other": 241
+        },
+        "totalVolume": 122061,
+        "totalCount": 1715,
+        "balance": 2357922
+      },
+      {
+        "date": "2025-04-11",
+        "volume": {
+          "deposits": 192434,
+          "withdrawals": 76908,
+          "sends": 17087,
+          "card": 67178,
+          "other": 27397
+        },
+        "count": {
+          "deposits": 667,
+          "withdrawals": 303,
+          "sends": 83,
+          "card": 1145,
+          "other": 760
+        },
+        "totalVolume": 381004,
+        "totalCount": 2958,
+        "balance": 2667096
+      },
+      {
+        "date": "2025-04-17",
+        "volume": {
+          "deposits": 158170,
+          "withdrawals": 59475,
+          "sends": 20031,
+          "card": 55316,
+          "other": 13284
+        },
+        "count": {
+          "deposits": 622,
+          "withdrawals": 263,
+          "sends": 105,
+          "card": 1242,
           "other": 279
         },
-        "totalVolume": 328441,
-        "totalCount": 2668,
-        "balance": 2817394
+        "totalVolume": 306276,
+        "totalCount": 2511,
+        "balance": 2720627
       },
       {
-        "date": "2025-04-30",
+        "date": "2025-04-22",
         "volume": {
-          "deposits": 287843,
-          "withdrawals": 115365,
-          "sends": 17891,
-          "card": 70762,
-          "other": 19426
+          "deposits": 201881,
+          "withdrawals": 76217,
+          "sends": 10049,
+          "card": 68857,
+          "other": 26293
         },
         "count": {
-          "deposits": 768,
-          "withdrawals": 376,
-          "sends": 100,
-          "card": 1382,
-          "other": 274
-        },
-        "totalVolume": 511287,
-        "totalCount": 2900,
-        "balance": 3183918
-      },
-      {
-        "date": "2025-05-05",
-        "volume": {
-          "deposits": 293014,
-          "withdrawals": 140540,
-          "sends": 42896,
-          "card": 48718,
-          "other": 14852
-        },
-        "count": {
-          "deposits": 1010,
-          "withdrawals": 388,
-          "sends": 127,
-          "card": 1130,
-          "other": 329
-        },
-        "totalVolume": 540020,
-        "totalCount": 2984,
-        "balance": 3334922
-      },
-      {
-        "date": "2025-05-10",
-        "volume": {
-          "deposits": 96139,
-          "withdrawals": 66199,
-          "sends": 11729,
-          "card": 80982,
-          "other": 16606
-        },
-        "count": {
-          "deposits": 949,
-          "withdrawals": 328,
+          "deposits": 738,
+          "withdrawals": 284,
           "sends": 79,
-          "card": 1655,
-          "other": 565
+          "card": 1203,
+          "other": 442
         },
-        "totalVolume": 271655,
-        "totalCount": 3576,
-        "balance": 3537623
+        "totalVolume": 383297,
+        "totalCount": 2746,
+        "balance": 2813463
       },
       {
-        "date": "2025-05-16",
+        "date": "2025-04-27",
         "volume": {
-          "deposits": 215217,
-          "withdrawals": 90723,
-          "sends": 21448,
-          "card": 88067,
-          "other": 16476
+          "deposits": 48926,
+          "withdrawals": 41856,
+          "sends": 8073,
+          "card": 42916,
+          "other": 7584
         },
         "count": {
-          "deposits": 838,
-          "withdrawals": 416,
-          "sends": 123,
-          "card": 1571,
-          "other": 995
-        },
-        "totalVolume": 431931,
-        "totalCount": 3943,
-        "balance": 3776887
-      },
-      {
-        "date": "2025-05-21",
-        "volume": {
-          "deposits": 169063,
-          "withdrawals": 90523,
-          "sends": 10090,
-          "card": 66751,
-          "other": 29741
-        },
-        "count": {
-          "deposits": 623,
-          "withdrawals": 342,
-          "sends": 87,
-          "card": 1417,
-          "other": 414
-        },
-        "totalVolume": 366168,
-        "totalCount": 2883,
-        "balance": 3752365
-      },
-      {
-        "date": "2025-05-26",
-        "volume": {
-          "deposits": 54400,
-          "withdrawals": 44696,
-          "sends": 11550,
-          "card": 57299,
-          "other": 23994
-        },
-        "count": {
-          "deposits": 307,
-          "withdrawals": 288,
-          "sends": 90,
-          "card": 1347,
-          "other": 334
-        },
-        "totalVolume": 191939,
-        "totalCount": 2366,
-        "balance": 3660562
-      },
-      {
-        "date": "2025-06-01",
-        "volume": {
-          "deposits": 44285,
-          "withdrawals": 54303,
-          "sends": 7615,
-          "card": 61159,
-          "other": 20663
-        },
-        "count": {
-          "deposits": 322,
-          "withdrawals": 267,
-          "sends": 84,
-          "card": 1756,
-          "other": 199
-        },
-        "totalVolume": 188025,
-        "totalCount": 2628,
-        "balance": 4045258
-      },
-      {
-        "date": "2025-06-06",
-        "volume": {
-          "deposits": 245336,
-          "withdrawals": 151182,
-          "sends": 23462,
-          "card": 69868,
-          "other": 31364
-        },
-        "count": {
-          "deposits": 785,
-          "withdrawals": 438,
-          "sends": 134,
-          "card": 1720,
-          "other": 506
-        },
-        "totalVolume": 521212,
-        "totalCount": 3583,
-        "balance": 4217961
-      },
-      {
-        "date": "2025-06-11",
-        "volume": {
-          "deposits": 189646,
-          "withdrawals": 123280,
-          "sends": 22562,
-          "card": 80808,
-          "other": 16235
-        },
-        "count": {
-          "deposits": 758,
-          "withdrawals": 468,
-          "sends": 146,
-          "card": 1721,
-          "other": 286
-        },
-        "totalVolume": 432531,
-        "totalCount": 3379,
-        "balance": 4256818
-      },
-      {
-        "date": "2025-06-17",
-        "volume": {
-          "deposits": 318641,
-          "withdrawals": 152572,
-          "sends": 37063,
-          "card": 81399,
-          "other": 38743
-        },
-        "count": {
-          "deposits": 993,
-          "withdrawals": 507,
-          "sends": 134,
-          "card": 1666,
-          "other": 302
-        },
-        "totalVolume": 628418,
-        "totalCount": 3602,
-        "balance": 4324490
-      },
-      {
-        "date": "2025-06-22",
-        "volume": {
-          "deposits": 59501,
-          "withdrawals": 70785,
-          "sends": 5236,
-          "card": 62417,
-          "other": 39169
-        },
-        "count": {
-          "deposits": 353,
-          "withdrawals": 290,
-          "sends": 93,
-          "card": 1746,
-          "other": 313
-        },
-        "totalVolume": 237108,
-        "totalCount": 2795,
-        "balance": 4149270
-      },
-      {
-        "date": "2025-06-27",
-        "volume": {
-          "deposits": 283331,
-          "withdrawals": 160591,
-          "sends": 17155,
-          "card": 95419,
-          "other": 190808
-        },
-        "count": {
-          "deposits": 990,
-          "withdrawals": 542,
-          "sends": 156,
-          "card": 2044,
-          "other": 477
-        },
-        "totalVolume": 747304,
-        "totalCount": 4209,
-        "balance": 4589348
-      },
-      {
-        "date": "2025-07-03",
-        "volume": {
-          "deposits": 410778,
-          "withdrawals": 191928,
-          "sends": 43832,
-          "card": 102333,
-          "other": 13237
-        },
-        "count": {
-          "deposits": 1170,
-          "withdrawals": 538,
-          "sends": 191,
-          "card": 1844,
-          "other": 291
-        },
-        "totalVolume": 762108,
-        "totalCount": 4034,
-        "balance": 5030229
-      },
-      {
-        "date": "2025-07-08",
-        "volume": {
-          "deposits": 451794,
-          "withdrawals": 269565,
-          "sends": 23827,
-          "card": 132272,
-          "other": 15796
-        },
-        "count": {
-          "deposits": 1247,
-          "withdrawals": 612,
-          "sends": 162,
-          "card": 1952,
-          "other": 302
-        },
-        "totalVolume": 893254,
-        "totalCount": 4275,
-        "balance": 4929008
-      },
-      {
-        "date": "2025-07-13",
-        "volume": {
-          "deposits": 50312,
-          "withdrawals": 49426,
-          "sends": 17601,
-          "card": 91386,
-          "other": 22544
-        },
-        "count": {
-          "deposits": 412,
-          "withdrawals": 298,
-          "sends": 118,
-          "card": 1989,
-          "other": 203
-        },
-        "totalVolume": 231269,
-        "totalCount": 3020,
-        "balance": 4778485
-      },
-      {
-        "date": "2025-07-19",
-        "volume": {
-          "deposits": 84445,
-          "withdrawals": 73988,
-          "sends": 15633,
-          "card": 99707,
-          "other": 17933
-        },
-        "count": {
-          "deposits": 518,
-          "withdrawals": 409,
-          "sends": 131,
-          "card": 2494,
-          "other": 372
-        },
-        "totalVolume": 291706,
-        "totalCount": 3924,
-        "balance": 4795159
-      },
-      {
-        "date": "2025-07-24",
-        "volume": {
-          "deposits": 301021,
-          "withdrawals": 192187,
-          "sends": 38646,
-          "card": 99350,
-          "other": 17574
-        },
-        "count": {
-          "deposits": 1032,
-          "withdrawals": 484,
-          "sends": 181,
-          "card": 2111,
-          "other": 258
-        },
-        "totalVolume": 648778,
-        "totalCount": 4066,
-        "balance": 4829821
-      },
-      {
-        "date": "2025-07-29",
-        "volume": {
-          "deposits": 268474,
-          "withdrawals": 167925,
-          "sends": 27150,
-          "card": 100516,
-          "other": 6487
-        },
-        "count": {
-          "deposits": 1043,
-          "withdrawals": 395,
-          "sends": 162,
-          "card": 1984,
-          "other": 236
-        },
-        "totalVolume": 570552,
-        "totalCount": 3820,
-        "balance": 4869643
-      },
-      {
-        "date": "2025-08-04",
-        "volume": {
-          "deposits": 488245,
-          "withdrawals": 217155,
-          "sends": 17233,
-          "card": 100326,
-          "other": 9294
-        },
-        "count": {
-          "deposits": 1175,
-          "withdrawals": 451,
-          "sends": 108,
-          "card": 2018,
+          "deposits": 279,
+          "withdrawals": 198,
+          "sends": 81,
+          "card": 1265,
           "other": 253
         },
-        "totalVolume": 832253,
-        "totalCount": 4005,
-        "balance": 5092007
+        "totalVolume": 149355,
+        "totalCount": 2076,
+        "balance": 2764614
       },
       {
-        "date": "2025-08-09",
+        "date": "2025-05-03",
         "volume": {
-          "deposits": 76036,
-          "withdrawals": 76578,
-          "sends": 7493,
-          "card": 98302,
-          "other": 9031
+          "deposits": 50250,
+          "withdrawals": 58211,
+          "sends": 13876,
+          "card": 69684,
+          "other": 9197
         },
         "count": {
-          "deposits": 514,
-          "withdrawals": 296,
-          "sends": 110,
-          "card": 2463,
-          "other": 331
+          "deposits": 264,
+          "withdrawals": 287,
+          "sends": 87,
+          "card": 1528,
+          "other": 395
         },
-        "totalVolume": 267440,
-        "totalCount": 3714,
-        "balance": 5203370
+        "totalVolume": 201218,
+        "totalCount": 2561,
+        "balance": 3306177
       },
       {
-        "date": "2025-08-14",
+        "date": "2025-05-08",
         "volume": {
-          "deposits": 307675,
-          "withdrawals": 128158,
-          "sends": 28519,
-          "card": 108003,
-          "other": 29471
+          "deposits": 260685,
+          "withdrawals": 109755,
+          "sends": 25322,
+          "card": 72449,
+          "other": 37132
         },
         "count": {
-          "deposits": 1127,
-          "withdrawals": 425,
-          "sends": 169,
-          "card": 2276,
-          "other": 444
+          "deposits": 824,
+          "withdrawals": 391,
+          "sends": 100,
+          "card": 1252,
+          "other": 589
         },
-        "totalVolume": 601826,
-        "totalCount": 4441,
-        "balance": 5364551
+        "totalVolume": 505343,
+        "totalCount": 3156,
+        "balance": 3543656
       },
       {
-        "date": "2025-08-20",
+        "date": "2025-05-14",
         "volume": {
-          "deposits": 339058,
-          "withdrawals": 197701,
-          "sends": 40995,
-          "card": 109178,
-          "other": 25097
+          "deposits": 186179,
+          "withdrawals": 98194,
+          "sends": 12332,
+          "card": 70578,
+          "other": 14908
         },
         "count": {
-          "deposits": 1086,
-          "withdrawals": 462,
-          "sends": 174,
-          "card": 2379,
-          "other": 293
+          "deposits": 729,
+          "withdrawals": 382,
+          "sends": 285,
+          "card": 1347,
+          "other": 385
         },
-        "totalVolume": 712029,
-        "totalCount": 4394,
-        "balance": 5413411
+        "totalVolume": 382191,
+        "totalCount": 3128,
+        "balance": 3613521
       },
       {
-        "date": "2025-08-25",
+        "date": "2025-05-19",
         "volume": {
-          "deposits": 358083,
-          "withdrawals": 182754,
-          "sends": 24206,
-          "card": 112642,
-          "other": 21514
+          "deposits": 220433,
+          "withdrawals": 91956,
+          "sends": 31426,
+          "card": 57338,
+          "other": 34393
         },
         "count": {
-          "deposits": 1212,
-          "withdrawals": 439,
-          "sends": 141,
-          "card": 2275,
-          "other": 280
+          "deposits": 956,
+          "withdrawals": 360,
+          "sends": 116,
+          "card": 1387,
+          "other": 400
         },
-        "totalVolume": 699199,
-        "totalCount": 4347,
-        "balance": 5452153
+        "totalVolume": 435546,
+        "totalCount": 3219,
+        "balance": 3691510
       },
       {
-        "date": "2025-08-31",
+        "date": "2025-05-24",
         "volume": {
-          "deposits": 77597,
-          "withdrawals": 74909,
-          "sends": 9108,
-          "card": 85095,
-          "other": 5517
+          "deposits": 38385,
+          "withdrawals": 43327,
+          "sends": 6794,
+          "card": 60863,
+          "other": 16410
         },
         "count": {
-          "deposits": 525,
-          "withdrawals": 258,
-          "sends": 137,
-          "card": 2389,
-          "other": 166
+          "deposits": 279,
+          "withdrawals": 292,
+          "sends": 82,
+          "card": 1699,
+          "other": 453
         },
-        "totalVolume": 252226,
-        "totalCount": 3475,
-        "balance": 5707570
+        "totalVolume": 165779,
+        "totalCount": 2805,
+        "balance": 3758948
       },
       {
-        "date": "2025-09-05",
+        "date": "2025-05-30",
         "volume": {
-          "deposits": 388562,
-          "withdrawals": 308285,
-          "sends": 33997,
-          "card": 137425,
-          "other": 19481
+          "deposits": 326066,
+          "withdrawals": 130148,
+          "sends": 16791,
+          "card": 95033,
+          "other": 34134
         },
         "count": {
-          "deposits": 1190,
-          "withdrawals": 704,
-          "sends": 192,
-          "card": 2735,
-          "other": 642
+          "deposits": 958,
+          "withdrawals": 541,
+          "sends": 133,
+          "card": 1738,
+          "other": 512
         },
-        "totalVolume": 887750,
-        "totalCount": 5463,
-        "balance": 5990328
+        "totalVolume": 602172,
+        "totalCount": 3882,
+        "balance": 4243082
       },
       {
-        "date": "2025-09-10",
+        "date": "2025-06-04",
         "volume": {
-          "deposits": 442555,
-          "withdrawals": 246143,
-          "sends": 34386,
-          "card": 113720,
-          "other": 58624
+          "deposits": 230457,
+          "withdrawals": 150499,
+          "sends": 14687,
+          "card": 67383,
+          "other": 15819
         },
         "count": {
-          "deposits": 1260,
-          "withdrawals": 639,
-          "sends": 178,
-          "card": 2326,
-          "other": 236
+          "deposits": 818,
+          "withdrawals": 415,
+          "sends": 111,
+          "card": 1605,
+          "other": 256
         },
-        "totalVolume": 895428,
-        "totalCount": 4639,
-        "balance": 6067771
+        "totalVolume": 478845,
+        "totalCount": 3205,
+        "balance": 4262130
       },
       {
-        "date": "2025-09-16",
+        "date": "2025-06-10",
         "volume": {
-          "deposits": 477641,
-          "withdrawals": 267021,
-          "sends": 61831,
-          "card": 134182,
-          "other": 12421
+          "deposits": 287163,
+          "withdrawals": 131556,
+          "sends": 13822,
+          "card": 77623,
+          "other": 45753
         },
         "count": {
-          "deposits": 1353,
-          "withdrawals": 626,
-          "sends": 174,
-          "card": 2577,
-          "other": 227
+          "deposits": 978,
+          "withdrawals": 473,
+          "sends": 109,
+          "card": 1608,
+          "other": 360
         },
-        "totalVolume": 953096,
-        "totalCount": 4957,
-        "balance": 6318710
+        "totalVolume": 555917,
+        "totalCount": 3528,
+        "balance": 4267418
       },
       {
-        "date": "2025-09-21",
+        "date": "2025-06-15",
         "volume": {
-          "deposits": 95822,
-          "withdrawals": 83504,
-          "sends": 14407,
-          "card": 104064,
-          "other": 2271
+          "deposits": 57537,
+          "withdrawals": 49120,
+          "sends": 18174,
+          "card": 69867,
+          "other": 16794
         },
         "count": {
-          "deposits": 531,
-          "withdrawals": 271,
-          "sends": 121,
-          "card": 2857,
-          "other": 157
+          "deposits": 356,
+          "withdrawals": 278,
+          "sends": 90,
+          "card": 1662,
+          "other": 214
         },
-        "totalVolume": 300068,
-        "totalCount": 3937,
-        "balance": 6214857
+        "totalVolume": 211492,
+        "totalCount": 2600,
+        "balance": 4116541
       },
       {
-        "date": "2025-09-26",
+        "date": "2025-06-20",
         "volume": {
-          "deposits": 441964,
-          "withdrawals": 294616,
-          "sends": 28376,
-          "card": 127981,
-          "other": 183633
+          "deposits": 339922,
+          "withdrawals": 132147,
+          "sends": 47461,
+          "card": 78421,
+          "other": 32207
         },
         "count": {
-          "deposits": 1233,
-          "withdrawals": 720,
-          "sends": 192,
-          "card": 2920,
-          "other": 576
+          "deposits": 1209,
+          "withdrawals": 473,
+          "sends": 161,
+          "card": 1832,
+          "other": 565
         },
-        "totalVolume": 1076570,
-        "totalCount": 5641,
-        "balance": 6601230
+        "totalVolume": 630158,
+        "totalCount": 4240,
+        "balance": 4311515
       },
       {
-        "date": "2025-10-02",
+        "date": "2025-06-26",
         "volume": {
-          "deposits": 626325,
-          "withdrawals": 379727,
-          "sends": 51386,
-          "card": 146452,
-          "other": 21654
+          "deposits": 368491,
+          "withdrawals": 225334,
+          "sends": 31904,
+          "card": 97813,
+          "other": 30307
         },
         "count": {
-          "deposits": 1536,
-          "withdrawals": 818,
-          "sends": 199,
-          "card": 2963,
-          "other": 382
+          "deposits": 1163,
+          "withdrawals": 546,
+          "sends": 142,
+          "card": 1918,
+          "other": 299
         },
-        "totalVolume": 1225544,
-        "totalCount": 5898,
-        "balance": 6889877
+        "totalVolume": 753849,
+        "totalCount": 4068,
+        "balance": 4374458
       },
       {
-        "date": "2025-10-07",
+        "date": "2025-07-01",
         "volume": {
-          "deposits": 503437,
-          "withdrawals": 284815,
-          "sends": 27321,
-          "card": 134715,
-          "other": 24501
+          "deposits": 540930,
+          "withdrawals": 257994,
+          "sends": 52524,
+          "card": 110060,
+          "other": 29600
         },
         "count": {
-          "deposits": 1469,
-          "withdrawals": 675,
-          "sends": 159,
-          "card": 2682,
-          "other": 327
-        },
-        "totalVolume": 974789,
-        "totalCount": 5312,
-        "balance": 6970522
-      },
-      {
-        "date": "2025-10-12",
-        "volume": {
-          "deposits": 93247,
-          "withdrawals": 84278,
-          "sends": 10329,
-          "card": 105918,
-          "other": 20855
-        },
-        "count": {
-          "deposits": 560,
-          "withdrawals": 346,
-          "sends": 162,
-          "card": 2764,
-          "other": 247
-        },
-        "totalVolume": 314627,
-        "totalCount": 4079,
-        "balance": 6643965
-      },
-      {
-        "date": "2025-10-18",
-        "volume": {
-          "deposits": 118944,
-          "withdrawals": 81111,
-          "sends": 35712,
-          "card": 132401,
-          "other": 6982
-        },
-        "count": {
-          "deposits": 759,
-          "withdrawals": 440,
-          "sends": 203,
-          "card": 3546,
-          "other": 279
-        },
-        "totalVolume": 375150,
-        "totalCount": 5227,
-        "balance": 6801995
-      },
-      {
-        "date": "2025-10-23",
-        "volume": {
-          "deposits": 508434,
-          "withdrawals": 258207,
-          "sends": 38640,
-          "card": 145587,
-          "other": 11037
-        },
-        "count": {
-          "deposits": 1490,
-          "withdrawals": 677,
+          "deposits": 1369,
+          "withdrawals": 650,
           "sends": 171,
-          "card": 3161,
+          "card": 1904,
+          "other": 277
+        },
+        "totalVolume": 991108,
+        "totalCount": 4371,
+        "balance": 4810633
+      },
+      {
+        "date": "2025-07-06",
+        "volume": {
+          "deposits": 62632,
+          "withdrawals": 62315,
+          "sends": 23078,
+          "card": 69912,
+          "other": 6514
+        },
+        "count": {
+          "deposits": 567,
+          "withdrawals": 286,
+          "sends": 130,
+          "card": 1998,
+          "other": 178
+        },
+        "totalVolume": 224451,
+        "totalCount": 3159,
+        "balance": 4709761
+      },
+      {
+        "date": "2025-07-12",
+        "volume": {
+          "deposits": 91839,
+          "withdrawals": 93150,
+          "sends": 34143,
+          "card": 84998,
+          "other": 21653
+        },
+        "count": {
+          "deposits": 538,
+          "withdrawals": 454,
+          "sends": 178,
+          "card": 1582,
+          "other": 337
+        },
+        "totalVolume": 325783,
+        "totalCount": 3089,
+        "balance": 4861595
+      },
+      {
+        "date": "2025-07-17",
+        "volume": {
+          "deposits": 260006,
+          "withdrawals": 153995,
+          "sends": 22447,
+          "card": 127653,
+          "other": 17007
+        },
+        "count": {
+          "deposits": 1069,
+          "withdrawals": 503,
+          "sends": 164,
+          "card": 2110,
           "other": 269
         },
-        "totalVolume": 961905,
-        "totalCount": 5768,
-        "balance": 6985760
+        "totalVolume": 581108,
+        "totalCount": 4115,
+        "balance": 4910152
       },
       {
-        "date": "2025-10-28",
+        "date": "2025-07-23",
         "volume": {
-          "deposits": 541650,
-          "withdrawals": 343600,
-          "sends": 38916,
-          "card": 136128,
-          "other": 28265
+          "deposits": 234202,
+          "withdrawals": 126125,
+          "sends": 33018,
+          "card": 99612,
+          "other": 28858
         },
         "count": {
-          "deposits": 1819,
-          "withdrawals": 828,
-          "sends": 224,
-          "card": 3091,
-          "other": 677
+          "deposits": 889,
+          "withdrawals": 377,
+          "sends": 143,
+          "card": 2071,
+          "other": 278
         },
-        "totalVolume": 1088559,
-        "totalCount": 6639,
-        "balance": 7234816
+        "totalVolume": 521815,
+        "totalCount": 3758,
+        "balance": 4816569
       },
       {
-        "date": "2025-11-03",
+        "date": "2025-07-28",
         "volume": {
-          "deposits": 677556,
-          "withdrawals": 416606,
-          "sends": 68849,
-          "card": 130839,
-          "other": 18710
+          "deposits": 275868,
+          "withdrawals": 144609,
+          "sends": 23010,
+          "card": 102207,
+          "other": 178705
         },
         "count": {
-          "deposits": 1981,
-          "withdrawals": 876,
-          "sends": 178,
-          "card": 2752,
-          "other": 481
+          "deposits": 1112,
+          "withdrawals": 410,
+          "sends": 179,
+          "card": 1931,
+          "other": 318
         },
-        "totalVolume": 1312560,
-        "totalCount": 6268,
-        "balance": 7312467
+        "totalVolume": 724399,
+        "totalCount": 3950,
+        "balance": 4884757
       },
       {
-        "date": "2025-11-08",
+        "date": "2025-08-02",
         "volume": {
-          "deposits": 150343,
-          "withdrawals": 121696,
-          "sends": 25010,
-          "card": 130482,
-          "other": 8138
+          "deposits": 81994,
+          "withdrawals": 96876,
+          "sends": 20962,
+          "card": 99432,
+          "other": 7376
         },
         "count": {
-          "deposits": 1250,
-          "withdrawals": 643,
+          "deposits": 494,
+          "withdrawals": 375,
+          "sends": 126,
+          "card": 2536,
+          "other": 257
+        },
+        "totalVolume": 306640,
+        "totalCount": 3788,
+        "balance": 4992125
+      },
+      {
+        "date": "2025-08-08",
+        "volume": {
+          "deposits": 323831,
+          "withdrawals": 181394,
+          "sends": 33533,
+          "card": 109845,
+          "other": 21927
+        },
+        "count": {
+          "deposits": 1080,
+          "withdrawals": 442,
+          "sends": 185,
+          "card": 2283,
+          "other": 523
+        },
+        "totalVolume": 670530,
+        "totalCount": 4513,
+        "balance": 5291936
+      },
+      {
+        "date": "2025-08-13",
+        "volume": {
+          "deposits": 261591,
+          "withdrawals": 162275,
+          "sends": 27939,
+          "card": 98007,
+          "other": 22163
+        },
+        "count": {
+          "deposits": 968,
+          "withdrawals": 416,
+          "sends": 172,
+          "card": 2149,
+          "other": 351
+        },
+        "totalVolume": 571975,
+        "totalCount": 4056,
+        "balance": 5270628
+      },
+      {
+        "date": "2025-08-18",
+        "volume": {
+          "deposits": 410116,
+          "withdrawals": 144360,
+          "sends": 46807,
+          "card": 116719,
+          "other": 24479
+        },
+        "count": {
+          "deposits": 1203,
+          "withdrawals": 408,
+          "sends": 173,
+          "card": 2096,
+          "other": 307
+        },
+        "totalVolume": 742481,
+        "totalCount": 4187,
+        "balance": 5419934
+      },
+      {
+        "date": "2025-08-24",
+        "volume": {
+          "deposits": 84804,
+          "withdrawals": 41329,
+          "sends": 7914,
+          "card": 88844,
+          "other": 11768
+        },
+        "count": {
+          "deposits": 534,
+          "withdrawals": 216,
+          "sends": 86,
+          "card": 2614,
+          "other": 248
+        },
+        "totalVolume": 234659,
+        "totalCount": 3698,
+        "balance": 5370885
+      },
+      {
+        "date": "2025-08-29",
+        "volume": {
+          "deposits": 496972,
+          "withdrawals": 198717,
+          "sends": 35630,
+          "card": 117522,
+          "other": 27517
+        },
+        "count": {
+          "deposits": 1160,
+          "withdrawals": 476,
+          "sends": 179,
+          "card": 2528,
+          "other": 554
+        },
+        "totalVolume": 876358,
+        "totalCount": 4897,
+        "balance": 5946619
+      },
+      {
+        "date": "2025-09-04",
+        "volume": {
+          "deposits": 391435,
+          "withdrawals": 202521,
+          "sends": 40212,
+          "card": 134461,
+          "other": 13400
+        },
+        "count": {
+          "deposits": 1145,
+          "withdrawals": 482,
+          "sends": 174,
+          "card": 2641,
+          "other": 211
+        },
+        "totalVolume": 782029,
+        "totalCount": 4653,
+        "balance": 6009198
+      },
+      {
+        "date": "2025-09-09",
+        "volume": {
+          "deposits": 452330,
+          "withdrawals": 267373,
+          "sends": 29887,
+          "card": 101338,
+          "other": 7095
+        },
+        "count": {
+          "deposits": 1230,
+          "withdrawals": 582,
+          "sends": 218,
+          "card": 2341,
+          "other": 200
+        },
+        "totalVolume": 858023,
+        "totalCount": 4571,
+        "balance": 6015416
+      },
+      {
+        "date": "2025-09-14",
+        "volume": {
+          "deposits": 91168,
+          "withdrawals": 61619,
+          "sends": 15170,
+          "card": 93919,
+          "other": 5495
+        },
+        "count": {
+          "deposits": 488,
+          "withdrawals": 274,
+          "sends": 109,
+          "card": 2678,
+          "other": 184
+        },
+        "totalVolume": 267371,
+        "totalCount": 3733,
+        "balance": 6020087
+      },
+      {
+        "date": "2025-09-20",
+        "volume": {
+          "deposits": 115264,
+          "withdrawals": 98903,
+          "sends": 22153,
+          "card": 113161,
+          "other": 7991
+        },
+        "count": {
+          "deposits": 652,
+          "withdrawals": 387,
+          "sends": 101,
+          "card": 3284,
+          "other": 252
+        },
+        "totalVolume": 357472,
+        "totalCount": 4676,
+        "balance": 6312451
+      },
+      {
+        "date": "2025-09-25",
+        "volume": {
+          "deposits": 429980,
+          "withdrawals": 240009,
+          "sends": 29249,
+          "card": 127069,
+          "other": 30464
+        },
+        "count": {
+          "deposits": 1372,
+          "withdrawals": 651,
+          "sends": 172,
+          "card": 2975,
+          "other": 301
+        },
+        "totalVolume": 856771,
+        "totalCount": 5471,
+        "balance": 6398618
+      },
+      {
+        "date": "2025-09-30",
+        "volume": {
+          "deposits": 652477,
+          "withdrawals": 391594,
+          "sends": 75682,
+          "card": 128686,
+          "other": 7627
+        },
+        "count": {
+          "deposits": 1619,
+          "withdrawals": 818,
+          "sends": 186,
+          "card": 2798,
+          "other": 239
+        },
+        "totalVolume": 1256066,
+        "totalCount": 5660,
+        "balance": 6604534
+      },
+      {
+        "date": "2025-10-06",
+        "volume": {
+          "deposits": 539233,
+          "withdrawals": 322247,
+          "sends": 20420,
+          "card": 115458,
+          "other": 26293
+        },
+        "count": {
+          "deposits": 1412,
+          "withdrawals": 682,
+          "sends": 149,
+          "card": 2568,
+          "other": 387
+        },
+        "totalVolume": 1023651,
+        "totalCount": 5198,
+        "balance": 6859752
+      },
+      {
+        "date": "2025-10-11",
+        "volume": {
+          "deposits": 126976,
+          "withdrawals": 151069,
+          "sends": 29192,
+          "card": 125029,
+          "other": 15427
+        },
+        "count": {
+          "deposits": 637,
+          "withdrawals": 486,
+          "sends": 192,
+          "card": 3266,
+          "other": 348
+        },
+        "totalVolume": 447693,
+        "totalCount": 4929,
+        "balance": 6757336
+      },
+      {
+        "date": "2025-10-17",
+        "volume": {
+          "deposits": 522549,
+          "withdrawals": 304769,
+          "sends": 44544,
+          "card": 138875,
+          "other": 26929
+        },
+        "count": {
+          "deposits": 1389,
+          "withdrawals": 688,
           "sends": 188,
-          "card": 3631,
-          "other": 374
+          "card": 3139,
+          "other": 683
         },
-        "totalVolume": 435669,
-        "totalCount": 6086,
-        "balance": 7454829
+        "totalVolume": 1037666,
+        "totalCount": 6087,
+        "balance": 6907177
+      },
+      {
+        "date": "2025-10-22",
+        "volume": {
+          "deposits": 411099,
+          "withdrawals": 247763,
+          "sends": 20860,
+          "card": 128453,
+          "other": 16430
+        },
+        "count": {
+          "deposits": 1336,
+          "withdrawals": 682,
+          "sends": 147,
+          "card": 2903,
+          "other": 275
+        },
+        "totalVolume": 824605,
+        "totalCount": 5343,
+        "balance": 6866968
+      },
+      {
+        "date": "2025-10-27",
+        "volume": {
+          "deposits": 594037,
+          "withdrawals": 299603,
+          "sends": 43211,
+          "card": 137780,
+          "other": 202418
+        },
+        "count": {
+          "deposits": 1674,
+          "withdrawals": 673,
+          "sends": 172,
+          "card": 2802,
+          "other": 503
+        },
+        "totalVolume": 1277049,
+        "totalCount": 5824,
+        "balance": 7189857
+      },
+      {
+        "date": "2025-11-02",
+        "volume": {
+          "deposits": 80871,
+          "withdrawals": 64060,
+          "sends": 12578,
+          "card": 108433,
+          "other": 8938
+        },
+        "count": {
+          "deposits": 1134,
+          "withdrawals": 440,
+          "sends": 141,
+          "card": 2987,
+          "other": 409
+        },
+        "totalVolume": 274880,
+        "totalCount": 5111,
+        "balance": 7214769
+      },
+      {
+        "date": "2025-11-07",
+        "volume": {
+          "deposits": 491249,
+          "withdrawals": 343593,
+          "sends": 24205,
+          "card": 138878,
+          "other": 13206
+        },
+        "count": {
+          "deposits": 1855,
+          "withdrawals": 838,
+          "sends": 189,
+          "card": 3222,
+          "other": 670
+        },
+        "totalVolume": 1011131,
+        "totalCount": 6774,
+        "balance": 7568280
       },
       {
         "date": "2025-11-13",
@@ -2644,44 +2624,44 @@
         "balance": 7585150
       },
       {
-        "date": "2025-11-19",
+        "date": "2025-11-18",
         "volume": {
-          "deposits": 441527,
-          "withdrawals": 295129,
-          "sends": 35390,
-          "card": 170603,
-          "other": 16728
+          "deposits": 681449,
+          "withdrawals": 374996,
+          "sends": 41333,
+          "card": 163257,
+          "other": 18286
         },
         "count": {
-          "deposits": 1728,
-          "withdrawals": 798,
-          "sends": 205,
-          "card": 3607,
-          "other": 351
+          "deposits": 1893,
+          "withdrawals": 801,
+          "sends": 209,
+          "card": 3269,
+          "other": 324
         },
-        "totalVolume": 959377,
-        "totalCount": 6689,
-        "balance": 7795167
+        "totalVolume": 1279321,
+        "totalCount": 6496,
+        "balance": 7817795
       },
       {
-        "date": "2025-11-24",
+        "date": "2025-11-23",
         "volume": {
-          "deposits": 419997,
-          "withdrawals": 203168,
-          "sends": 43027,
-          "card": 170209,
-          "other": 10627
+          "deposits": 112846,
+          "withdrawals": 65931,
+          "sends": 18312,
+          "card": 138927,
+          "other": 9535
         },
         "count": {
-          "deposits": 1865,
-          "withdrawals": 643,
-          "sends": 198,
-          "card": 3509,
-          "other": 284
+          "deposits": 1020,
+          "withdrawals": 463,
+          "sends": 140,
+          "card": 3653,
+          "other": 233
         },
-        "totalVolume": 847028,
-        "totalCount": 6499,
-        "balance": 7740161
+        "totalVolume": 345551,
+        "totalCount": 5509,
+        "balance": 7661019
       },
       {
         "date": "2025-11-29",
@@ -2704,44 +2684,44 @@
         "balance": 8226247
       },
       {
-        "date": "2025-12-05",
+        "date": "2025-12-04",
         "volume": {
-          "deposits": 651866,
-          "withdrawals": 489142,
-          "sends": 50927,
-          "card": 194067,
-          "other": 19838
+          "deposits": 746328,
+          "withdrawals": 471902,
+          "sends": 31467,
+          "card": 178595,
+          "other": 6030
         },
         "count": {
-          "deposits": 1821,
-          "withdrawals": 952,
-          "sends": 216,
-          "card": 4257,
-          "other": 677
+          "deposits": 1952,
+          "withdrawals": 932,
+          "sends": 175,
+          "card": 4105,
+          "other": 247
         },
-        "totalVolume": 1405840,
-        "totalCount": 7923,
-        "balance": 8694174
+        "totalVolume": 1434322,
+        "totalCount": 7411,
+        "balance": 8722638
       },
       {
-        "date": "2025-12-10",
+        "date": "2025-12-09",
         "volume": {
-          "deposits": 570980,
-          "withdrawals": 416984,
-          "sends": 54293,
-          "card": 174576,
-          "other": 12597
+          "deposits": 721339,
+          "withdrawals": 417269,
+          "sends": 41336,
+          "card": 162373,
+          "other": 11595
         },
         "count": {
-          "deposits": 1874,
-          "withdrawals": 838,
-          "sends": 207,
-          "card": 3948,
-          "other": 266
+          "deposits": 1983,
+          "withdrawals": 882,
+          "sends": 192,
+          "card": 3907,
+          "other": 274
         },
-        "totalVolume": 1229430,
-        "totalCount": 7133,
-        "balance": 8705996
+        "totalVolume": 1353912,
+        "totalCount": 7238,
+        "balance": 8713665
       },
       {
         "date": "2025-12-15",
@@ -2764,24 +2744,24 @@
         "balance": 8656470
       },
       {
-        "date": "2025-12-21",
+        "date": "2025-12-20",
         "volume": {
-          "deposits": 107240,
-          "withdrawals": 93649,
-          "sends": 16634,
-          "card": 137941,
-          "other": 12021
+          "deposits": 154373,
+          "withdrawals": 143330,
+          "sends": 24754,
+          "card": 148531,
+          "other": 6510
         },
         "count": {
-          "deposits": 1259,
-          "withdrawals": 450,
-          "sends": 107,
-          "card": 4572,
-          "other": 171
+          "deposits": 1272,
+          "withdrawals": 630,
+          "sends": 137,
+          "card": 4880,
+          "other": 290
         },
-        "totalVolume": 367485,
-        "totalCount": 6559,
-        "balance": 8655072
+        "totalVolume": 477498,
+        "totalCount": 7209,
+        "balance": 8762846
       },
       {
         "date": "2025-12-26",
@@ -2824,24 +2804,24 @@
         "balance": 10293226
       },
       {
-        "date": "2026-01-06",
+        "date": "2026-01-05",
         "volume": {
-          "deposits": 774975,
-          "withdrawals": 515775,
-          "sends": 63380,
-          "card": 183191,
-          "other": 14661
+          "deposits": 831813,
+          "withdrawals": 483787,
+          "sends": 100507,
+          "card": 185282,
+          "other": 15364
         },
         "count": {
-          "deposits": 2271,
-          "withdrawals": 1022,
+          "deposits": 2501,
+          "withdrawals": 877,
           "sends": 208,
-          "card": 4913,
-          "other": 308
+          "card": 4957,
+          "other": 331
         },
-        "totalVolume": 1551982,
-        "totalCount": 8722,
-        "balance": 10284381
+        "totalVolume": 1616753,
+        "totalCount": 8874,
+        "balance": 10237577
       },
       {
         "date": "2026-01-11",
@@ -2884,24 +2864,24 @@
         "balance": 10580701
       },
       {
-        "date": "2026-01-22",
+        "date": "2026-01-21",
         "volume": {
-          "deposits": 480070,
-          "withdrawals": 257279,
-          "sends": 25436,
-          "card": 199778,
-          "other": 14174
+          "deposits": 506028,
+          "withdrawals": 337466,
+          "sends": 44253,
+          "card": 187648,
+          "other": 14888
         },
         "count": {
-          "deposits": 2202,
-          "withdrawals": 794,
-          "sends": 194,
-          "card": 4710,
-          "other": 268
+          "deposits": 2206,
+          "withdrawals": 832,
+          "sends": 206,
+          "card": 4614,
+          "other": 270
         },
-        "totalVolume": 976737,
-        "totalCount": 8168,
-        "balance": 10523893
+        "totalVolume": 1090283,
+        "totalCount": 8128,
+        "balance": 10499406
       },
       {
         "date": "2026-01-27",
@@ -2924,24 +2904,24 @@
         "balance": 10722691
       },
       {
-        "date": "2026-02-02",
+        "date": "2026-02-01",
         "volume": {
-          "deposits": 1052415,
-          "withdrawals": 635856,
-          "sends": 58770,
-          "card": 223902,
-          "other": 13722
+          "deposits": 159710,
+          "withdrawals": 129535,
+          "sends": 46907,
+          "card": 180955,
+          "other": 35708
         },
         "count": {
-          "deposits": 2887,
-          "withdrawals": 1129,
-          "sends": 223,
-          "card": 5181,
-          "other": 362
+          "deposits": 1729,
+          "withdrawals": 582,
+          "sends": 156,
+          "card": 5829,
+          "other": 421
         },
-        "totalVolume": 1984665,
-        "totalCount": 9782,
-        "balance": 11074735
+        "totalVolume": 552815,
+        "totalCount": 8717,
+        "balance": 10848046
       },
       {
         "date": "2026-02-07",
@@ -2984,24 +2964,24 @@
         "balance": 11143562
       },
       {
-        "date": "2026-02-18",
+        "date": "2026-02-17",
         "volume": {
-          "deposits": 551842,
-          "withdrawals": 347288,
-          "sends": 37351,
-          "card": 182618,
-          "other": 15138
+          "deposits": 813280,
+          "withdrawals": 357997,
+          "sends": 43158,
+          "card": 198769,
+          "other": 20390
         },
         "count": {
-          "deposits": 2324,
-          "withdrawals": 875,
-          "sends": 201,
-          "card": 4380,
-          "other": 285
+          "deposits": 2780,
+          "withdrawals": 870,
+          "sends": 172,
+          "card": 4313,
+          "other": 258
         },
-        "totalVolume": 1134237,
-        "totalCount": 8065,
-        "balance": 11189879
+        "totalVolume": 1433594,
+        "totalCount": 8393,
+        "balance": 11192452
       },
       {
         "date": "2026-02-23",
@@ -3204,24 +3184,24 @@
         "balance": 12529866
       },
       {
-        "date": "2026-04-17",
+        "date": "2026-04-18",
         "volume": {
-          "deposits": 995178,
-          "withdrawals": 344233,
-          "sends": 53734,
-          "card": 224276,
-          "other": 24138
+          "deposits": 171046,
+          "withdrawals": 152501,
+          "sends": 32359,
+          "card": 194451,
+          "other": 17899
         },
         "count": {
-          "deposits": 2444,
-          "withdrawals": 842,
-          "sends": 249,
-          "card": 5163,
-          "other": 918
+          "deposits": 1863,
+          "withdrawals": 503,
+          "sends": 195,
+          "card": 6014,
+          "other": 340
         },
-        "totalVolume": 1641559,
-        "totalCount": 9616,
-        "balance": 13150786
+        "totalVolume": 568256,
+        "totalCount": 8915,
+        "balance": 12944966
       },
       {
         "date": "2026-04-23",
@@ -3264,24 +3244,24 @@
         "balance": 13465462
       },
       {
-        "date": "2026-05-03",
+        "date": "2026-05-04",
         "volume": {
-          "deposits": 157355,
-          "withdrawals": 158957,
-          "sends": 15510,
-          "card": 146224,
-          "other": 7721
+          "deposits": 1073331,
+          "withdrawals": 651153,
+          "sends": 61909,
+          "card": 263889,
+          "other": 16076
         },
         "count": {
-          "deposits": 1448,
-          "withdrawals": 532,
-          "sends": 111,
-          "card": 4546,
-          "other": 239
+          "deposits": 2778,
+          "withdrawals": 1108,
+          "sends": 192,
+          "card": 4554,
+          "other": 380
         },
-        "totalVolume": 485767,
-        "totalCount": 6876,
-        "balance": 13675530
+        "totalVolume": 2066358,
+        "totalCount": 9012,
+        "balance": 13929812
       },
       {
         "date": "2026-05-09",
@@ -3324,24 +3304,24 @@
         "balance": 14073101
       },
       {
-        "date": "2026-05-19",
+        "date": "2026-05-20",
         "volume": {
-          "deposits": 635637,
-          "withdrawals": 434565,
-          "sends": 46740,
-          "card": 228300,
-          "other": 21165
+          "deposits": 716564,
+          "withdrawals": 451703,
+          "sends": 36994,
+          "card": 199758,
+          "other": 18317
         },
         "count": {
-          "deposits": 2484,
-          "withdrawals": 992,
-          "sends": 198,
-          "card": 4603,
-          "other": 404
+          "deposits": 2271,
+          "withdrawals": 912,
+          "sends": 184,
+          "card": 4399,
+          "other": 414
         },
-        "totalVolume": 1366407,
-        "totalCount": 8681,
-        "balance": 13925382
+        "totalVolume": 1423336,
+        "totalCount": 8180,
+        "balance": 13407129
       },
       {
         "date": "2026-05-25",
@@ -3364,44 +3344,44 @@
         "balance": 13094259
       },
       {
-        "date": "2026-05-30",
+        "date": "2026-05-31",
         "volume": {
-          "deposits": 195346,
-          "withdrawals": 227003,
-          "sends": 29489,
-          "card": 195006,
-          "other": 12819
+          "deposits": 118265,
+          "withdrawals": 125454,
+          "sends": 25430,
+          "card": 142867,
+          "other": 12586
         },
         "count": {
-          "deposits": 1603,
-          "withdrawals": 670,
-          "sends": 167,
-          "card": 5076,
-          "other": 409
+          "deposits": 1306,
+          "withdrawals": 529,
+          "sends": 137,
+          "card": 4408,
+          "other": 298
         },
-        "totalVolume": 659663,
-        "totalCount": 7925,
-        "balance": 13762656
+        "totalVolume": 424602,
+        "totalCount": 6678,
+        "balance": 13562380
       },
       {
-        "date": "2026-06-04",
+        "date": "2026-06-05",
         "volume": {
-          "deposits": 751095,
-          "withdrawals": 530009,
-          "sends": 46014,
-          "card": 223076,
-          "other": 59152
+          "deposits": 868465,
+          "withdrawals": 673441,
+          "sends": 71549,
+          "card": 198368,
+          "other": 53905
         },
         "count": {
-          "deposits": 2656,
-          "withdrawals": 1287,
-          "sends": 242,
-          "card": 4620,
-          "other": 828
+          "deposits": 2689,
+          "withdrawals": 1373,
+          "sends": 307,
+          "card": 4882,
+          "other": 1283
         },
-        "totalVolume": 1609346,
-        "totalCount": 9633,
-        "balance": 14074873
+        "totalVolume": 1865728,
+        "totalCount": 10534,
+        "balance": 14017821
       },
       {
         "date": "2026-06-10",
@@ -3424,44 +3404,44 @@
         "balance": 13966561
       },
       {
-        "date": "2026-06-15",
+        "date": "2026-06-16",
         "volume": {
-          "deposits": 996817,
-          "withdrawals": 437071,
-          "sends": 83050,
-          "card": 237360,
-          "other": 24095
+          "deposits": 765388,
+          "withdrawals": 482327,
+          "sends": 67564,
+          "card": 266297,
+          "other": 45024
         },
         "count": {
-          "deposits": 3062,
-          "withdrawals": 1295,
-          "sends": 457,
-          "card": 4458,
-          "other": 1180
+          "deposits": 2653,
+          "withdrawals": 1112,
+          "sends": 234,
+          "card": 4636,
+          "other": 492
         },
-        "totalVolume": 1778393,
-        "totalCount": 10452,
-        "balance": 14169077
+        "totalVolume": 1626600,
+        "totalCount": 9127,
+        "balance": 14194183
       },
       {
-        "date": "2026-06-20",
+        "date": "2026-06-21",
         "volume": {
-          "deposits": 155293,
-          "withdrawals": 123857,
-          "sends": 20563,
-          "card": 180518,
-          "other": 10591
+          "deposits": 105883,
+          "withdrawals": 89544,
+          "sends": 11423,
+          "card": 134478,
+          "other": 8935
         },
         "count": {
-          "deposits": 1509,
-          "withdrawals": 600,
-          "sends": 228,
-          "card": 5068,
-          "other": 468
+          "deposits": 1315,
+          "withdrawals": 469,
+          "sends": 180,
+          "card": 4396,
+          "other": 336
         },
-        "totalVolume": 490822,
-        "totalCount": 7873,
-        "balance": 13894483
+        "totalVolume": 350263,
+        "totalCount": 6696,
+        "balance": 13743221
       },
       {
         "date": "2026-06-26",
@@ -3484,24 +3464,24 @@
         "balance": 14291932
       },
       {
-        "date": "2026-07-01",
+        "date": "2026-07-02",
         "volume": {
-          "deposits": 1184987,
-          "withdrawals": 714765,
-          "sends": 68752,
-          "card": 250195,
-          "other": 18081
+          "deposits": 1292744,
+          "withdrawals": 840045,
+          "sends": 68873,
+          "card": 224989,
+          "other": 28398
         },
         "count": {
-          "deposits": 2662,
-          "withdrawals": 1304,
-          "sends": 281,
-          "card": 5125,
-          "other": 443
+          "deposits": 2739,
+          "withdrawals": 1404,
+          "sends": 292,
+          "card": 4855,
+          "other": 451
         },
-        "totalVolume": 2236780,
-        "totalCount": 9815,
-        "balance": 14415212
+        "totalVolume": 2455049,
+        "totalCount": 9741,
+        "balance": 14601365
       },
       {
         "date": "2026-07-07",
@@ -3524,44 +3504,44 @@
         "balance": 14645017
       },
       {
-        "date": "2026-07-12",
+        "date": "2026-07-13",
         "volume": {
-          "deposits": 138746,
-          "withdrawals": 100685,
-          "sends": 22013,
-          "card": 146823,
-          "other": 10127
+          "deposits": 835711,
+          "withdrawals": 559659,
+          "sends": 45123,
+          "card": 255229,
+          "other": 21571
         },
         "count": {
-          "deposits": 1370,
-          "withdrawals": 597,
-          "sends": 338,
-          "card": 4479,
-          "other": 302
+          "deposits": 2919,
+          "withdrawals": 1252,
+          "sends": 227,
+          "card": 4581,
+          "other": 524
         },
-        "totalVolume": 418394,
-        "totalCount": 7086,
-        "balance": 14351697
+        "totalVolume": 1717293,
+        "totalCount": 9503,
+        "balance": 14486994
       },
       {
-        "date": "2026-07-17",
+        "date": "2026-07-18",
         "volume": {
-          "deposits": 790620,
-          "withdrawals": 489432,
-          "sends": 68250,
-          "card": 226734,
-          "other": 28028
+          "deposits": 234624,
+          "withdrawals": 187145,
+          "sends": 27022,
+          "card": 202015,
+          "other": 13002
         },
         "count": {
-          "deposits": 2584,
-          "withdrawals": 1136,
-          "sends": 223,
-          "card": 4925,
-          "other": 954
+          "deposits": 1664,
+          "withdrawals": 693,
+          "sends": 192,
+          "card": 5686,
+          "other": 380
         },
-        "totalVolume": 1603064,
-        "totalCount": 9822,
-        "balance": 14590792
+        "totalVolume": 663808,
+        "totalCount": 8615,
+        "balance": 14455352
       },
       {
         "date": "2026-07-23",
@@ -3584,444 +3564,464 @@
         "balance": 14553283
       },
       {
-        "date": "2026-07-28",
+        "date": "2026-07-29",
         "volume": {
-          "deposits": 983809,
-          "withdrawals": 491382,
-          "sends": 29238,
-          "card": 227473,
-          "other": 21187
+          "deposits": 725731,
+          "withdrawals": 473360,
+          "sends": 44563,
+          "card": 223495,
+          "other": 15826
         },
         "count": {
-          "deposits": 2720,
-          "withdrawals": 1135,
-          "sends": 242,
-          "card": 4868,
-          "other": 531
-        },
-        "totalVolume": 1753089,
-        "totalCount": 9496,
-        "balance": 14916360
-      },
-      {
-        "date": "2026-08-02",
-        "volume": {
-          "deposits": 157453,
-          "withdrawals": 147691,
-          "sends": 24417,
-          "card": 188194,
-          "other": 10367
-        },
-        "count": {
-          "deposits": 1614,
-          "withdrawals": 713,
-          "sends": 159,
-          "card": 4822,
-          "other": 357
-        },
-        "totalVolume": 528122,
-        "totalCount": 7665,
-        "balance": 14933849
-      },
-      {
-        "date": "2026-08-08",
-        "volume": {
-          "deposits": 192074,
-          "withdrawals": 184816,
-          "sends": 25267,
-          "card": 211554,
-          "other": 16838
-        },
-        "count": {
-          "deposits": 1720,
-          "withdrawals": 919,
-          "sends": 187,
-          "card": 5723,
-          "other": 467
-        },
-        "totalVolume": 630549,
-        "totalCount": 9016,
-        "balance": 15563258
-      },
-      {
-        "date": "2026-08-13",
-        "volume": {
-          "deposits": 734599,
-          "withdrawals": 485779,
-          "sends": 58102,
-          "card": 257034,
-          "other": 18089
-        },
-        "count": {
-          "deposits": 2807,
-          "withdrawals": 1384,
-          "sends": 266,
-          "card": 5105,
-          "other": 439
-        },
-        "totalVolume": 1553603,
-        "totalCount": 10001,
-        "balance": 15680908
-      },
-      {
-        "date": "2026-08-18",
-        "volume": {
-          "deposits": 788746,
-          "withdrawals": 518259,
-          "sends": 54018,
-          "card": 246974,
-          "other": 20961
-        },
-        "count": {
-          "deposits": 3129,
-          "withdrawals": 1361,
-          "sends": 254,
-          "card": 4862,
-          "other": 420
-        },
-        "totalVolume": 1628958,
-        "totalCount": 10026,
-        "balance": 15705336
-      },
-      {
-        "date": "2026-08-24",
-        "volume": {
-          "deposits": 757169,
-          "withdrawals": 455994,
-          "sends": 51179,
-          "card": 200708,
-          "other": 25863
-        },
-        "count": {
-          "deposits": 2876,
-          "withdrawals": 1267,
-          "sends": 241,
-          "card": 4665,
-          "other": 411
-        },
-        "totalVolume": 1490913,
-        "totalCount": 9460,
-        "balance": 15614641
-      },
-      {
-        "date": "2026-08-29",
-        "volume": {
-          "deposits": 262500,
-          "withdrawals": 217510,
-          "sends": 45389,
-          "card": 224758,
-          "other": 9922
-        },
-        "count": {
-          "deposits": 1399,
-          "withdrawals": 957,
-          "sends": 212,
-          "card": 5819,
-          "other": 348
-        },
-        "totalVolume": 760079,
-        "totalCount": 8735,
-        "balance": 15954178
-      },
-      {
-        "date": "2026-09-03",
-        "volume": {
-          "deposits": 1103189,
-          "withdrawals": 665680,
-          "sends": 95770,
-          "card": 279494,
-          "other": 32773
-        },
-        "count": {
-          "deposits": 2842,
-          "withdrawals": 1515,
-          "sends": 369,
-          "card": 5155,
-          "other": 360
-        },
-        "totalVolume": 2176906,
-        "totalCount": 10241,
-        "balance": 16661121
-      },
-      {
-        "date": "2026-09-09",
-        "volume": {
-          "deposits": 1025712,
-          "withdrawals": 709278,
-          "sends": 99894,
-          "card": 267367,
-          "other": 31835
-        },
-        "count": {
-          "deposits": 2501,
-          "withdrawals": 1536,
-          "sends": 286,
-          "card": 4809,
-          "other": 382
-        },
-        "totalVolume": 2134086,
-        "totalCount": 9514,
-        "balance": 16388966
-      },
-      {
-        "date": "2026-09-14",
-        "volume": {
-          "deposits": 804869,
-          "withdrawals": 580999,
-          "sends": 84669,
-          "card": 251230,
-          "other": 19601
-        },
-        "count": {
-          "deposits": 2530,
-          "withdrawals": 1525,
-          "sends": 333,
-          "card": 4741,
-          "other": 411
-        },
-        "totalVolume": 1741368,
-        "totalCount": 9540,
-        "balance": 16413220
-      },
-      {
-        "date": "2026-09-19",
-        "volume": {
-          "deposits": 382600,
-          "withdrawals": 207950,
-          "sends": 39417,
-          "card": 235588,
-          "other": 22170
-        },
-        "count": {
-          "deposits": 1682,
-          "withdrawals": 968,
+          "deposits": 2489,
+          "withdrawals": 1122,
           "sends": 201,
-          "card": 5881,
-          "other": 420
+          "card": 4961,
+          "other": 464
         },
-        "totalVolume": 887725,
-        "totalCount": 9152,
-        "balance": 16201637
+        "totalVolume": 1482975,
+        "totalCount": 9237,
+        "balance": 14910367
       },
       {
-        "date": "2026-09-25",
+        "date": "2026-08-03",
         "volume": {
-          "deposits": 1233605,
-          "withdrawals": 680916,
-          "sends": 155871,
-          "card": 273873,
-          "other": 40923
+          "deposits": 1390187,
+          "withdrawals": 794439,
+          "sends": 104531,
+          "card": 226596,
+          "other": 24930
         },
         "count": {
-          "deposits": 3084,
-          "withdrawals": 1752,
-          "sends": 272,
-          "card": 5144,
-          "other": 848
+          "deposits": 3187,
+          "withdrawals": 1389,
+          "sends": 266,
+          "card": 4584,
+          "other": 506
         },
-        "totalVolume": 2385188,
-        "totalCount": 11100,
-        "balance": 16286957
+        "totalVolume": 2540683,
+        "totalCount": 9932,
+        "balance": 15325324
       },
       {
-        "date": "2026-09-30",
+        "date": "2026-08-09",
         "volume": {
-          "deposits": 1431519,
-          "withdrawals": 795140,
-          "sends": 70285,
-          "card": 262753,
-          "other": 31425
+          "deposits": 143266,
+          "withdrawals": 161407,
+          "sends": 16083,
+          "card": 172921,
+          "other": 7489
         },
         "count": {
-          "deposits": 3007,
-          "withdrawals": 1822,
-          "sends": 338,
-          "card": 4762,
-          "other": 406
+          "deposits": 1423,
+          "withdrawals": 760,
+          "sends": 130,
+          "card": 4997,
+          "other": 318
         },
-        "totalVolume": 2591122,
-        "totalCount": 10335,
-        "balance": 16381005
+        "totalVolume": 501166,
+        "totalCount": 7628,
+        "balance": 15355973
       },
       {
-        "date": "2026-10-05",
+        "date": "2026-08-14",
         "volume": {
-          "deposits": 1072225,
-          "withdrawals": 817067,
-          "sends": 84900,
-          "card": 238614,
-          "other": 19439
+          "deposits": 958096,
+          "withdrawals": 551787,
+          "sends": 46656,
+          "card": 266607,
+          "other": 19036
         },
         "count": {
-          "deposits": 2629,
-          "withdrawals": 1820,
-          "sends": 269,
-          "card": 4565,
-          "other": 401
+          "deposits": 3056,
+          "withdrawals": 1467,
+          "sends": 278,
+          "card": 5564,
+          "other": 992
         },
-        "totalVolume": 2232245,
-        "totalCount": 9684,
-        "balance": 16541735
+        "totalVolume": 1842182,
+        "totalCount": 11357,
+        "balance": 15832613
       },
       {
-        "date": "2026-10-11",
+        "date": "2026-08-19",
         "volume": {
-          "deposits": 179267,
-          "withdrawals": 153555,
-          "sends": 21209,
-          "card": 194045,
-          "other": 23547
+          "deposits": 709969,
+          "withdrawals": 447418,
+          "sends": 63458,
+          "card": 209221,
+          "other": 31675
         },
         "count": {
-          "deposits": 1218,
-          "withdrawals": 817,
-          "sends": 141,
-          "card": 4858,
-          "other": 275
+          "deposits": 2779,
+          "withdrawals": 1123,
+          "sends": 258,
+          "card": 4576,
+          "other": 428
         },
-        "totalVolume": 571623,
-        "totalCount": 7309,
-        "balance": 16181533
+        "totalVolume": 1461741,
+        "totalCount": 9164,
+        "balance": 15716782
       },
       {
-        "date": "2026-10-16",
+        "date": "2026-08-25",
         "volume": {
-          "deposits": 946550,
-          "withdrawals": 727123,
-          "sends": 71971,
-          "card": 265114,
-          "other": 18041
+          "deposits": 732283,
+          "withdrawals": 535290,
+          "sends": 47824,
+          "card": 232175,
+          "other": 34050
         },
         "count": {
-          "deposits": 2702,
-          "withdrawals": 1833,
-          "sends": 271,
-          "card": 5324,
-          "other": 517
+          "deposits": 2776,
+          "withdrawals": 1381,
+          "sends": 244,
+          "card": 4587,
+          "other": 446
         },
-        "totalVolume": 2028799,
-        "totalCount": 10647,
-        "balance": 17939053
+        "totalVolume": 1581622,
+        "totalCount": 9434,
+        "balance": 15569569
       },
       {
-        "date": "2026-10-21",
+        "date": "2026-08-30",
         "volume": {
-          "deposits": 730424,
-          "withdrawals": 520412,
-          "sends": 52274,
-          "card": 253875,
-          "other": 14529
+          "deposits": 175227,
+          "withdrawals": 141647,
+          "sends": 23109,
+          "card": 189681,
+          "other": 25200
         },
         "count": {
-          "deposits": 2211,
-          "withdrawals": 1471,
-          "sends": 204,
-          "card": 4738,
-          "other": 394
+          "deposits": 1227,
+          "withdrawals": 704,
+          "sends": 161,
+          "card": 5053,
+          "other": 303
         },
-        "totalVolume": 1571514,
-        "totalCount": 9018,
-        "balance": 17615468
+        "totalVolume": 554864,
+        "totalCount": 7448,
+        "balance": 15765188
       },
       {
-        "date": "2026-10-27",
+        "date": "2026-09-04",
         "volume": {
-          "deposits": 935170,
-          "withdrawals": 619889,
-          "sends": 77297,
-          "card": 255608,
-          "other": 23514
+          "deposits": 1050541,
+          "withdrawals": 744973,
+          "sends": 93340,
+          "card": 251817,
+          "other": 15181
         },
         "count": {
-          "deposits": 2537,
-          "withdrawals": 1599,
-          "sends": 291,
-          "card": 4679,
-          "other": 487
+          "deposits": 3002,
+          "withdrawals": 1678,
+          "sends": 285,
+          "card": 5266,
+          "other": 842
         },
-        "totalVolume": 1911478,
-        "totalCount": 9593,
-        "balance": 17621624
+        "totalVolume": 2155852,
+        "totalCount": 11073,
+        "balance": 16617466
       },
       {
-        "date": "2026-11-01",
+        "date": "2026-09-10",
         "volume": {
-          "deposits": 379214,
-          "withdrawals": 283582,
-          "sends": 55149,
-          "card": 182818,
-          "other": 12964
+          "deposits": 1078125,
+          "withdrawals": 682265,
+          "sends": 89824,
+          "card": 276933,
+          "other": 56368
         },
         "count": {
-          "deposits": 1518,
-          "withdrawals": 1000,
-          "sends": 215,
-          "card": 5112,
-          "other": 430
+          "deposits": 2852,
+          "withdrawals": 1543,
+          "sends": 274,
+          "card": 4946,
+          "other": 376
         },
-        "totalVolume": 913727,
-        "totalCount": 8275,
-        "balance": 17520787
+        "totalVolume": 2183515,
+        "totalCount": 9991,
+        "balance": 16406252
       },
       {
-        "date": "2026-11-06",
+        "date": "2026-09-15",
         "volume": {
-          "deposits": 1152902,
-          "withdrawals": 1048543,
-          "sends": 131041,
-          "card": 237144,
-          "other": 19423
+          "deposits": 1097092,
+          "withdrawals": 755801,
+          "sends": 44402,
+          "card": 254573,
+          "other": 21906
         },
         "count": {
-          "deposits": 2672,
-          "withdrawals": 2034,
-          "sends": 320,
-          "card": 4950,
-          "other": 906
+          "deposits": 2948,
+          "withdrawals": 1705,
+          "sends": 300,
+          "card": 4808,
+          "other": 491
         },
-        "totalVolume": 2589053,
-        "totalCount": 10882,
-        "balance": 18291068
+        "totalVolume": 2173774,
+        "totalCount": 10252,
+        "balance": 16491361
       },
       {
-        "date": "2026-11-12",
+        "date": "2026-09-21",
         "volume": {
-          "deposits": 1038242,
-          "withdrawals": 740574,
-          "sends": 113646,
-          "card": 265443,
-          "other": 31734
+          "deposits": 763773,
+          "withdrawals": 540083,
+          "sends": 100428,
+          "card": 233041,
+          "other": 39109
         },
         "count": {
-          "deposits": 2830,
-          "withdrawals": 2028,
-          "sends": 370,
-          "card": 4886,
-          "other": 555
+          "deposits": 2460,
+          "withdrawals": 1484,
+          "sends": 267,
+          "card": 4596,
+          "other": 404
         },
-        "totalVolume": 2189639,
-        "totalCount": 10669,
-        "balance": 17790537
+        "totalVolume": 1676434,
+        "totalCount": 9211,
+        "balance": 16064953
       },
       {
-        "date": "2026-11-22",
+        "date": "2026-09-26",
         "volume": {
-          "deposits": 149546,
-          "withdrawals": 215312,
-          "sends": 40013,
-          "card": 17604,
-          "other": 19759
+          "deposits": 417473,
+          "withdrawals": 216876,
+          "sends": 30435,
+          "card": 224144,
+          "other": 10038
         },
         "count": {
-          "deposits": 1152,
-          "withdrawals": 810,
+          "deposits": 1699,
+          "withdrawals": 1058,
+          "sends": 191,
+          "card": 5512,
+          "other": 381
+        },
+        "totalVolume": 898966,
+        "totalCount": 8841,
+        "balance": 16094729
+      },
+      {
+        "date": "2026-10-01",
+        "volume": {
+          "deposits": 1429824,
+          "withdrawals": 994041,
+          "sends": 112938,
+          "card": 306128,
+          "other": 21472
+        },
+        "count": {
+          "deposits": 3033,
+          "withdrawals": 1992,
+          "sends": 327,
+          "card": 5377,
+          "other": 359
+        },
+        "totalVolume": 2864403,
+        "totalCount": 11088,
+        "balance": 16723142
+      },
+      {
+        "date": "2026-10-07",
+        "volume": {
+          "deposits": 962646,
+          "withdrawals": 808009,
+          "sends": 112428,
+          "card": 276210,
+          "other": 27303
+        },
+        "count": {
+          "deposits": 2574,
+          "withdrawals": 1647,
+          "sends": 270,
+          "card": 4903,
+          "other": 370
+        },
+        "totalVolume": 2186596,
+        "totalCount": 9764,
+        "balance": 16674500
+      },
+      {
+        "date": "2026-10-12",
+        "volume": {
+          "deposits": 332404,
+          "withdrawals": 354919,
+          "sends": 56523,
+          "card": 212050,
+          "other": 27066
+        },
+        "count": {
+          "deposits": 1672,
+          "withdrawals": 1154,
+          "sends": 209,
+          "card": 4396,
+          "other": 386
+        },
+        "totalVolume": 982962,
+        "totalCount": 7817,
+        "balance": 15961685
+      },
+      {
+        "date": "2026-10-17",
+        "volume": {
+          "deposits": 417709,
+          "withdrawals": 275739,
+          "sends": 34187,
+          "card": 237850,
+          "other": 25866
+        },
+        "count": {
+          "deposits": 1700,
+          "withdrawals": 1133,
           "sends": 202,
-          "card": 436,
-          "other": 374
+          "card": 5687,
+          "other": 518
         },
-        "totalVolume": 442234,
-        "totalCount": 2974,
-        "balance": 16946196
+        "totalVolume": 991351,
+        "totalCount": 9240,
+        "balance": 17605273
+      },
+      {
+        "date": "2026-10-23",
+        "volume": {
+          "deposits": 1224149,
+          "withdrawals": 775930,
+          "sends": 70867,
+          "card": 283023,
+          "other": 19674
+        },
+        "count": {
+          "deposits": 3063,
+          "withdrawals": 1884,
+          "sends": 292,
+          "card": 5350,
+          "other": 911
+        },
+        "totalVolume": 2373643,
+        "totalCount": 11500,
+        "balance": 17813876
+      },
+      {
+        "date": "2026-10-28",
+        "volume": {
+          "deposits": 822827,
+          "withdrawals": 557355,
+          "sends": 67549,
+          "card": 285697,
+          "other": 14264
+        },
+        "count": {
+          "deposits": 2389,
+          "withdrawals": 1580,
+          "sends": 264,
+          "card": 4844,
+          "other": 468
+        },
+        "totalVolume": 1747692,
+        "totalCount": 9545,
+        "balance": 17642805
+      },
+      {
+        "date": "2026-11-03",
+        "volume": {
+          "deposits": 1604967,
+          "withdrawals": 1229302,
+          "sends": 106396,
+          "card": 211497,
+          "other": 14698
+        },
+        "count": {
+          "deposits": 2974,
+          "withdrawals": 2248,
+          "sends": 309,
+          "card": 4642,
+          "other": 495
+        },
+        "totalVolume": 3166860,
+        "totalCount": 10668,
+        "balance": 18292831
+      },
+      {
+        "date": "2026-11-08",
+        "volume": {
+          "deposits": 176583,
+          "withdrawals": 214043,
+          "sends": 28178,
+          "card": 169233,
+          "other": 11914
+        },
+        "count": {
+          "deposits": 1208,
+          "withdrawals": 974,
+          "sends": 205,
+          "card": 4811,
+          "other": 379
+        },
+        "totalVolume": 599951,
+        "totalCount": 7577,
+        "balance": 17811345
+      },
+      {
+        "date": "2026-11-13",
+        "volume": {
+          "deposits": 1588863,
+          "withdrawals": 1208873,
+          "sends": 183477,
+          "card": 253045,
+          "other": 38597
+        },
+        "count": {
+          "deposits": 3556,
+          "withdrawals": 2490,
+          "sends": 480,
+          "card": 5390,
+          "other": 1039
+        },
+        "totalVolume": 3272855,
+        "totalCount": 12955,
+        "balance": 17982089
+      },
+      {
+        "date": "2026-11-19",
+        "volume": {
+          "deposits": 1077954,
+          "withdrawals": 713397,
+          "sends": 156165,
+          "card": 267768,
+          "other": 25717
+        },
+        "count": {
+          "deposits": 2730,
+          "withdrawals": 1771,
+          "sends": 363,
+          "card": 4992,
+          "other": 469
+        },
+        "totalVolume": 2241001,
+        "totalCount": 10325,
+        "balance": 17663721
+      },
+      {
+        "date": "2026-11-29",
+        "volume": {
+          "deposits": 148463,
+          "withdrawals": 167313,
+          "sends": 20256,
+          "card": 19698,
+          "other": 12412
+        },
+        "count": {
+          "deposits": 1085,
+          "withdrawals": 875,
+          "sends": 166,
+          "card": 461,
+          "other": 323
+        },
+        "totalVolume": 368142,
+        "totalCount": 2910,
+        "balance": 16967657
       }
     ]
   }

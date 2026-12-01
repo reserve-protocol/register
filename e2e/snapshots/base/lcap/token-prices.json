@@ -1,89 +1,178 @@
 {
   "_meta": {
-    "source": "https://api.reserve.org/current/prices?chainId=8453&tokens=0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf,0x4200000000000000000000000000000000000006,0x2615a94df961278DcbC41Fb0a54fEc5f10a693aE,0x9B8Df6E244526ab5F6e6400d331DB28C8fdDdb55,0x12E96C2BFEA6E835CF8Dd38a5834fa61Cf723736,0xa3A34A0D9A08CCDDB6Ed422Ac0A28a06731335aA,0x378c326A472915d38b2D8D41e1345987835FaB64,0x15D0e0c55a3E7eE67152aD7E89acf164253Ff68d",
-    "capturedAt": "2026-10-14T14:40:44.682Z",
+    "source": "https://api.reserve.org/current/prices?chainId=8453&tokens=0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf,0x4200000000000000000000000000000000000006,0xcb585250f852C6c6bf90434AB21A00f02833a4af,0xcbADA732173e39521CDBE8bf59a6Dc85A9fc7b8c,0x311935Cd80B76769bF2ecC9D8Ab7635b2139cf82,0xcbD06E5A2B0C65597161de254AA074E489dEb510,0x15D0e0c55a3E7eE67152aD7E89acf164253Ff68d,0x378c326a472915d38b2d8d41e1345987835fab64,0x12e96c2bfea6e835cf8dd38a5834fa61cf723736,0x2615a94df961278dcbc41fb0a54fec5f10a693ae,0x9b8df6e244526ab5f6e6400d331db28c8fdddb55,0xa3a34a0d9a08ccddb6ed422ac0a28a06731335aa,0xb0505e5a99abd03d94a1169e638b78edfed26ea4,0xd403d1624daef243fbcbd4a80d8a6f36affe32b2,0xc79e06860aa9564f95e08fb7e5b61458d0c63898,0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+    "capturedAt": "2026-11-30T20:09:26.363Z",
     "dtf": "0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8",
     "chainId": 8453
   },
   "data": [
     {
       "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
-      "price": 81877.82987874513,
-      "timestamp": 1791988844,
+      "price": 58015.84341947156,
+      "timestamp": 1796069365,
       "priceSources": [
-        "zapper",
+        "chainlink",
+        "kraken",
+        "okx",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0x4200000000000000000000000000000000000006",
-      "price": 2419.801241987927,
-      "timestamp": 1791988844,
+      "price": 1620.831809778224,
+      "timestamp": 1796069365,
       "priceSources": [
-        "zapper",
-        "zapper-decompose",
+        "chainlink",
+        "kraken",
+        "okx",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
-      "address": "0x2615a94df961278DcbC41Fb0a54fEc5f10a693aE",
-      "price": 1.3300582233516756,
-      "timestamp": 1791988844,
+      "address": "0xcb585250f852C6c6bf90434AB21A00f02833a4af",
+      "price": 0.9230707683768107,
+      "timestamp": 1796069365,
       "priceSources": [
-        "coinbase",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
-      "address": "0x9B8Df6E244526ab5F6e6400d331DB28C8fdDdb55",
-      "price": 103.74798201544418,
-      "timestamp": 1791988844,
+      "address": "0xcbADA732173e39521CDBE8bf59a6Dc85A9fc7b8c",
+      "price": 0.14268760259709803,
+      "timestamp": 1796069365,
       "priceSources": [
-        "coinbase",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
-      "address": "0x12E96C2BFEA6E835CF8Dd38a5834fa61Cf723736",
-      "price": 0.08272106533844716,
-      "timestamp": 1791988844,
+      "address": "0x311935Cd80B76769bF2ecC9D8Ab7635b2139cf82",
+      "price": 70.28191456534447,
+      "timestamp": 1796069365,
       "priceSources": [
-        "coinbase",
+        "defillama",
         "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
-      "address": "0xa3A34A0D9A08CCDDB6Ed422Ac0A28a06731335aA",
-      "price": 0.2293425615868383,
-      "timestamp": 1791988844,
+      "address": "0xcbD06E5A2B0C65597161de254AA074E489dEb510",
+      "price": 0.05751105491564784,
+      "timestamp": 1796069365,
       "priceSources": [
-        "coinbase",
+        "defillama",
         "alchemy",
-        "defillama"
-      ]
-    },
-    {
-      "address": "0x378c326A472915d38b2D8D41e1345987835FaB64",
-      "price": 0.18309389425383016,
-      "timestamp": 1791988844,
-      "priceSources": [
-        "coinbase",
-        "alchemy",
-        "defillama"
+        "zapper"
       ]
     },
     {
       "address": "0x15D0e0c55a3E7eE67152aD7E89acf164253Ff68d",
-      "price": 79.69031926834475,
-      "timestamp": 1791988844,
+      "price": 64.20581525446927,
+      "timestamp": 1796069365,
       "priceSources": [
-        "zapper",
+        "defillama",
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x378c326a472915d38b2d8d41e1345987835fab64",
+      "price": 0.12129879666666667,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "kraken",
+        "okx",
         "defillama"
+      ]
+    },
+    {
+      "address": "0x12e96c2bfea6e835cf8dd38a5834fa61cf723736",
+      "price": 0.06569433503465723,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "defillama",
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x2615a94df961278dcbc41fb0a54fec5f10a693ae",
+      "price": 0.9768104769841977,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "kraken",
+        "okx",
+        "defillama",
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0x9b8df6e244526ab5f6e6400d331db28c8fdddb55",
+      "price": 73.00163920039734,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "kraken",
+        "okx",
+        "defillama",
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xa3a34a0d9a08ccddb6ed422ac0a28a06731335aa",
+      "price": 0.16134617665493103,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "defillama",
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xb0505e5a99abd03d94a1169e638b78edfed26ea4",
+      "price": 0.7198743954179175,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "defillama",
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xd403d1624daef243fbcbd4a80d8a6f36affe32b2",
+      "price": 10.037145322185582,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "defillama",
+        "alchemy",
+        "zapper"
+      ]
+    },
+    {
+      "address": "0xc79e06860aa9564f95e08fb7e5b61458d0c63898",
+      "price": 0.05026,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "kraken",
+        "okx"
+      ]
+    },
+    {
+      "address": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+      "price": 2030.0836573366441,
+      "timestamp": 1796069365,
+      "priceSources": [
+        "defillama",
+        "alchemy",
+        "zapper"
       ]
     }
   ]

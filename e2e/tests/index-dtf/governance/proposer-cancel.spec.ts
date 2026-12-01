@@ -206,7 +206,7 @@ for (const kind of ['reject', 'revert'] as const) {
     overrides,
     txLog,
   }) => {
-    const { proposal, governor, args } = seedProposal(overrides)
+    const { proposal } = seedProposal(overrides)
     await freezeTime(page, proposalTime(proposal, 'pending'))
     await page.goto(dtfPath(dtf, `governance/proposal/${PROPOSAL_ID}`))
     await connectWallet(page)
@@ -217,20 +217,14 @@ for (const kind of ['reject', 'revert'] as const) {
     await expect(submit).toBeEnabled()
     overrides.transaction({ kind })
     await submit.click()
-    if (kind === 'revert') {
-      await expect.poll(() => txLog.length).toBe(1)
-      overrides.ethCallRevert(
-        governor,
-        encodeFunctionData({ abi: CANCEL_ABI, functionName: 'cancel', args }),
-        'Cancellation rejected'
-      )
-    }
-    await advanceTime(page, 15_000)
+    if (kind === 'revert') await expect.poll(() => txLog.length).toBe(1)
+    for (let i = 0; i < 8; i++) await advanceTime(page, 5_000)
     await expect(page.getByTestId('proposal-cancel-dialog')).toBeVisible()
     await expect(submit).toBeEnabled()
     await page.getByTestId('proposal-cancel-dismiss-btn').click()
     await expect(page.getByTestId('proposal-proposer-cancel-btn')).toBeVisible()
     expect(txLog).toHaveLength(kind === 'revert' ? 1 : 0)
+    if (kind === 'revert') expect(txLog[0].receiptStatus).toBe('revert')
   })
 }
 

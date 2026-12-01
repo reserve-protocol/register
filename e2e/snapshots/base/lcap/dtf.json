@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.goldsky.com/api/public/project_cmgzim3e100095np2gjnbh6ry/subgraphs/dtf-index-base/prod/gn",
-    "capturedAt": "2026-10-14T14:40:43.140Z",
+    "capturedAt": "2026-11-30T20:09:23.621Z",
     "dtf": "0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8",
     "chainId": 8453,
     "query": "GetIndexDTF"
@@ -9,6 +9,7 @@
   "data": {
     "dtf": {
       "id": "0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8",
+      "version": "5.0.0",
       "proxyAdmin": "0xf6db82f6b5f343d74a1d88af9e58fa1d2d89562e",
       "timestamp": "1753802435",
       "deployer": "0x5e6ef4cfd64e29981fb3a8703a584dde407032d2",
@@ -22,6 +23,9 @@
       "mandate": "The CF Large Cap Index (Diversified Weight) is a liquid, investible benchmark portfolio index designed to track the performance of large-cap digital assets. The index seeks to capture 95% of the total market capitalization of the investible digital asset universe as its constituents.",
       "auctionDelay": "0",
       "auctionLength": "900",
+      "maxAuctionLength": null,
+      "tradeAllowlistEnabled": null,
+      "tradeTokenAllowlist": [],
       "auctionApprovers": [
         "0xb785a1dac3724ea73a1368d6e0085b6a930e2ccd"
       ],
@@ -33,11 +37,14 @@
         "0x718841c68eab4038ef389c154f8e91f9923b2fda",
         "0x7daaf7bc2ee8bf4c0ac7f37e6b6cfaeb3ed9a868"
       ],
-      "totalRevenue": "14026768508576892607708",
-      "protocolRevenue": "6081369160985304326609",
-      "governanceRevenue": "683997554551635488308",
-      "externalRevenue": "7261401793039952792791",
+      "totalRevenue": "16133916982429098527183",
+      "protocolRevenue": "6783751985602706300190",
+      "governanceRevenue": "788830811957218025383",
+      "externalRevenue": "8561334184869174201610",
+      "selfRevenue": "0",
       "feeRecipients": "0x45a96cd0e4d89a41eebf3cc4204b00b1cf1582fa:74626865671641900,0x718841c68eab4038ef389c154f8e91f9923b2fda:746268656716417800,0xcbca96091f43c024730a020e57515a18b5dc633b:179104477611940300",
+      "immutableFeeRecipients": null,
+      "folioFeeForSelf": null,
       "bidsEnabled": true,
       "trustedFillerRegistry": "0x72db5f49d0599c314e2f2fedf6fe33e1ba6c7a18",
       "trustedFillerEnabled": true,
@@ -77,6 +84,7 @@
         "0xa203aa351723cf943f91684e9f5efca7175ae7ea",
         "0x04b3ed311c68dfb0649d9faf695115f23dcbb540"
       ],
+      "legacyAdminGovernances": [],
       "tradingGovernance": {
         "id": "0xf9edb4491fbd5e1185e05ecba2d69251dd869096",
         "name": "Reserve Folio Governor",
@@ -86,7 +94,7 @@
         "proposalThreshold": "100000000000000",
         "proposalThresholdExact": true,
         "lateQuorumVoteExtension": null,
-        "quorumVotes": "8650384897208864492008593",
+        "quorumVotes": "8168781093311754111523488",
         "quorumNumerator": "100000000000000000",
         "quorumDenominator": "1000000000000000000",
         "isOptimistic": false,
@@ -116,14 +124,14 @@
         "name": "CF Large Cap Index",
         "symbol": "LCAP",
         "decimals": 18,
-        "totalSupply": "713251886224695414602890",
-        "currentHolderCount": "19588",
-        "cumulativeHolderCount": "30037",
-        "transferCount": "554475",
-        "mintCount": "10573",
-        "burnCount": "4353",
-        "totalBurned": "858836095439043101080623",
-        "totalMinted": "1572087981663738515683513"
+        "totalSupply": "604317446040887937147425",
+        "currentHolderCount": "19728",
+        "cumulativeHolderCount": "31115",
+        "transferCount": "598080",
+        "mintCount": "13425",
+        "burnCount": "6748",
+        "totalBurned": "1205304935293489685141225",
+        "totalMinted": "1809622381334377622288650"
       },
       "stToken": {
         "id": "0x45a96cd0e4d89a41eebf3cc4204b00b1cf1582fa",
@@ -133,18 +141,18 @@
           "name": "Vote Lock vlRSR-LCAP",
           "symbol": "vlRSR-LCAP",
           "decimals": 18,
-          "totalSupply": "86493475972088644920085934",
-          "currentHolderCount": "145",
-          "cumulativeHolderCount": "197",
+          "totalSupply": "81587810933117541115234888",
+          "currentHolderCount": "146",
+          "cumulativeHolderCount": "199",
           "transferCount": "157",
-          "mintCount": "283",
-          "burnCount": "66",
-          "totalBurned": "161200146569094397534430186",
-          "totalMinted": "247693622541183042454516120"
+          "mintCount": "291",
+          "burnCount": "68",
+          "totalBurned": "166311283569094397534430186",
+          "totalMinted": "247899094502211938649665074"
         },
-        "currentDelegates": "33",
-        "totalDelegates": "79",
-        "delegatedVotesRaw": "79168477972184852752535704",
+        "currentDelegates": "34",
+        "totalDelegates": "81",
+        "delegatedVotesRaw": "74262812933213748947684658",
         "currentOptimisticDelegates": "0",
         "totalOptimisticDelegates": "0",
         "optimisticDelegatedVotesRaw": "0",

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/dtf/exposure?chainId=56&address=0xa0fe4e0aeca5479705ce996615b2eacb6b6a10fb&period=7d",
-    "capturedAt": "2026-10-14T14:41:29.459Z",
+    "capturedAt": "2026-11-30T20:10:05.772Z",
     "dtf": "0xa0fe4e0aeca5479705ce996615b2eacb6b6a10fb",
     "chainId": 56,
     "window": {
@@ -23,10 +23,10 @@
           "address": "0x0C50323AF81D5C33822c6Add256Fb9093D42BC74",
           "symbol": "AXTIon",
           "ticker": "AXTI",
-          "weight": 1.31,
-          "change": -0.2143346837020878,
-          "marketCap": 127477,
-          "underlyingMarketCap": 4218324728,
+          "weight": 1.11,
+          "change": 0.038034759358288754,
+          "marketCap": 84814,
+          "underlyingMarketCap": 2526367172,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -48,10 +48,10 @@
           "address": "0x0fAcaFB97ffDbA3cAe88512070AF49bd30674cD9",
           "symbol": "LITEon",
           "ticker": "LITE",
-          "weight": 23.13,
-          "change": -0.1415458848902455,
-          "marketCap": 931236,
-          "underlyingMarketCap": 86342310179,
+          "weight": 18.89,
+          "change": 0.024764789831305804,
+          "marketCap": 792047,
+          "underlyingMarketCap": 49861739689,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -73,10 +73,10 @@
           "address": "0x1dCd320C5d7b84CD407437c58d56CbbDd0D9d8f3",
           "symbol": "MTSIon",
           "ticker": "MTSI",
-          "weight": 7.2,
-          "change": -0.1056663679666566,
-          "marketCap": 165028,
-          "underlyingMarketCap": 23077386075,
+          "weight": 7.57,
+          "change": -0.004955953771314227,
+          "marketCap": 138970,
+          "underlyingMarketCap": 17225241841,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -98,10 +98,10 @@
           "address": "0x343324170C91c4D8Cf4D439B3E5a619F50621aE7",
           "symbol": "TSEMon",
           "ticker": "TSEM",
-          "weight": 7.64,
-          "change": -0.12174389353241903,
-          "marketCap": 180551,
-          "underlyingMarketCap": 24529474549,
+          "weight": 6.72,
+          "change": -0.002088792117208661,
+          "marketCap": 127496,
+          "underlyingMarketCap": 15323749733,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -123,10 +123,10 @@
           "address": "0x149Bda9e7251DC36f536d1fE7F92A5ea203F4F3D",
           "symbol": "AAOIon",
           "ticker": "AAOI",
-          "weight": 2.14,
-          "change": -0.241119041758963,
-          "marketCap": 484148,
-          "underlyingMarketCap": 7844067509,
+          "weight": 1.38,
+          "change": 0.11092958283789206,
+          "marketCap": 196635,
+          "underlyingMarketCap": 3815807183,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -145,10 +145,10 @@
           }
         }
       ],
-      "totalWeight": 41.419999999999995,
-      "change": -0.1391031071577234,
+      "totalWeight": 35.67,
+      "change": 0.01714480050577144,
       "hasNewlyAdded": false,
-      "marketCap": 127477
+      "marketCap": 84814
     },
     {
       "native": {
@@ -163,10 +163,10 @@
           "address": "0x25a4DbAE9a0Cd8C75656D6b50FFDf4900CC20d8f",
           "symbol": "GLWon",
           "ticker": "GLW",
-          "weight": 19.94,
-          "change": -0.11620850779780319,
-          "marketCap": 940419,
-          "underlyingMarketCap": 126240766850,
+          "weight": 20.96,
+          "change": 0.0023443964328399066,
+          "marketCap": 1142612,
+          "underlyingMarketCap": 93289739780,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -188,10 +188,10 @@
           "address": "0x89a9F7114bE6b220fAe645ba0cbB720889867415",
           "symbol": "CIENon",
           "ticker": "CIEN",
-          "weight": 17.03,
-          "change": -0.1194921708589714,
-          "marketCap": 476538,
-          "underlyingMarketCap": 54534737225,
+          "weight": 17.21,
+          "change": 0.040411500765760396,
+          "marketCap": 780120,
+          "underlyingMarketCap": 39005852887,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -213,10 +213,10 @@
           "address": "0x0585756aAFB241b0f8A9Df62Db26c566091Bde0b",
           "symbol": "COHRon",
           "ticker": "COHR",
-          "weight": 16.99,
-          "change": -0.13964961288979152,
-          "marketCap": 1301745,
-          "underlyingMarketCap": 54973334989,
+          "weight": 21,
+          "change": 0.13999097212322598,
+          "marketCap": 1365920,
+          "underlyingMarketCap": 47818610453,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -238,10 +238,10 @@
           "address": "0xA1DaaB37dA2a29A1eC721922b55962eB8B481001",
           "symbol": "FNon",
           "ticker": "FN",
-          "weight": 4.62,
-          "change": -0.13744709203484104,
-          "marketCap": 183060,
-          "underlyingMarketCap": 14837425439,
+          "weight": 5.16,
+          "change": 0.009614994532856374,
+          "marketCap": 585475,
+          "underlyingMarketCap": 11646920703,
           "bridge": {
             "id": "ondo",
             "name": "Ondo Tokenized Stocks",
@@ -260,10 +260,10 @@
           }
         }
       ],
-      "totalWeight": 58.57999999999999,
-      "change": -0.12563676687290892,
+      "totalWeight": 64.33,
+      "change": 0.05804514633589842,
       "hasNewlyAdded": false,
-      "marketCap": 940419
+      "marketCap": 1142612
     }
   ]
 }

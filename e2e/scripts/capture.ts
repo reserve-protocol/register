@@ -103,6 +103,27 @@ const ERC20_META_ABI = [
   { type: 'function', name: 'decimals', stateMutability: 'view', inputs: [], outputs: [{ type: 'uint8' }] },
 ] as const satisfies Abi
 
+const LEGACY_VAULT_ABI = [
+  { type: 'function', name: 'owner', stateMutability: 'view', inputs: [], outputs: [{ type: 'address' }] },
+  { type: 'function', name: 'unstakingDelay', stateMutability: 'view', inputs: [], outputs: [{ type: 'uint256' }] },
+  { type: 'function', name: 'asset', stateMutability: 'view', inputs: [], outputs: [{ type: 'address' }] },
+] as const satisfies Abi
+
+// Vaults a DTF voted with before its governance migration: the vote-lock migration
+// and retire flows read their ownership, delay and asset on every governance view.
+function legacyVaultAddresses(dir: string): Address[] {
+  const path = [join(outputDir, dir, 'dtf.json'), join(snapshotsDir, dir, 'dtf.json')].find(existsSync)
+  if (!path) return []
+  const dtf = (JSON.parse(readFileSync(path, 'utf-8')) as {
+    data?: { dtf?: { stToken?: { id?: string }; legacyAdminGovernances?: Array<{ token?: { id?: string } }> } }
+  }).data?.dtf
+  const current = dtf?.stToken?.id?.toLowerCase()
+  const vaults = (dtf?.legacyAdminGovernances ?? [])
+    .map((governance) => governance.token?.id?.toLowerCase())
+    .filter((vault): vault is string => !!vault && vault !== current)
+  return [...new Set(vaults)] as Address[]
+}
+
 const subgraphUrlFor = (chainId: number) =>
   Object.values(CHAINS).find((c) => c.chainId === chainId)?.indexSubgraphUrl
 
@@ -556,6 +577,42 @@ async function captureChainState(dtf: RegistryDTF) {
       decimals: Number(meta[i * 3 + 2]),
     }))
 
+    const legacyVaults = await Promise.all(
+      legacyVaultAddresses(dir).map(async (address) => {
+        const vault = { address, abi: LEGACY_VAULT_ABI } as const
+        const [owner, unstakingDelay, asset] = await Promise.all([
+          client.readContract({ ...vault, functionName: 'owner' }),
+          client.readContract({ ...vault, functionName: 'unstakingDelay' }),
+          client.readContract({ ...vault, functionName: 'asset' }),
+        ])
+        const [vaultMeta, assetMeta] = await Promise.all(
+          [address, asset].map((token) =>
+            client.multicall({
+              multicallAddress: '0xcA11bde05977b3631167028862bE2a173976CA11',
+              allowFailure: false,
+              contracts: [
+                { address: token, abi: ERC20_META_ABI, functionName: 'name' } as const,
+                { address: token, abi: ERC20_META_ABI, functionName: 'symbol' } as const,
+                { address: token, abi: ERC20_META_ABI, functionName: 'decimals' } as const,
+              ],
+            })
+          )
+        )
+        const metaOf = (token: Address, [name, symbol, tokenDecimals]: readonly unknown[]) => ({
+          address: token.toLowerCase(),
+          name: name as string,
+          symbol: symbol as string,
+          decimals: Number(tokenDecimals),
+        })
+        return {
+          ...metaOf(address, vaultMeta),
+          owner: (owner as string).toLowerCase(),
+          unstakingDelay: '0x' + (unstakingDelay as bigint).toString(16),
+          asset: metaOf(asset as Address, assetMeta),
+        }
+      })
+    )
+
     const data = {
       totalAssets: {
         tokens: tokens.map((t) => t.toLowerCase()),
@@ -565,6 +622,7 @@ async function captureChainState(dtf: RegistryDTF) {
       decimals: Number(decimals),
       version: version as string,
       basketTokens,
+      legacyVaults,
     }
     saveSnapshot(`${dir}/chain-state.json`, rpcUrl, data, { dtf: addr, chainId: dtf.chainId })
   })
@@ -651,20 +709,26 @@ async function captureDtf(dtf: RegistryDTF, only?: OnlyMode) {
     saveSnapshot(`${dir}/transfer-events.json`, subgraphUrlFor(chainId)!, data, { dtf: addr, chainId, query: 'getTransferEvents' })
   })
 
-  let latestRebalanceTokens: string[] = []
+  let rebalanceTokens: string[] = []
   await tryCapture('rebalances', async () => {
     const data = await fetchSubgraph(chainId, QUERIES.getRebalances, { dtf: addr })
     saveSnapshot(`${dir}/rebalances.json`, subgraphUrlFor(chainId)!, data, { dtf: addr, chainId, query: 'getRebalances' })
     const rebalances = (data as { rebalances?: Array<{ tokens: Array<{ address: string }> }> }).rebalances
-    latestRebalanceTokens = (rebalances?.[0]?.tokens ?? []).map((t) => t.address)
+    rebalanceTokens = (rebalances ?? []).flatMap((rebalance) => rebalance.tokens.map((t) => t.address))
   })
 
-  // The auctions page prices every token in the latest rebalance, which can include tokens not yet in the basket
+  // Rebalance views price every token of the rebalances they show, which can include tokens no longer in the basket
   await tryCapture('token-prices', async () => {
     const basket = (currentPrice?.basket ?? []).map((t) => t.address).filter((a): a is string => !!a)
     if (!basket.length) throw new Error(`current-price returned no basket tokens for ${dtf.slug}`)
     const seen = new Set(basket.map((t) => t.toLowerCase()))
-    const tokens = [...basket, ...latestRebalanceTokens.filter((t) => !seen.has(t.toLowerCase()))]
+    const extra = rebalanceTokens.filter((t) => {
+      const key = t.toLowerCase()
+      if (seen.has(key)) return false
+      seen.add(key)
+      return true
+    })
+    const tokens = [...basket, ...extra]
     const url = `${RESERVE_API}/current/prices?chainId=${chainId}&tokens=${tokens.join(',')}`
     saveSnapshot(`${dir}/token-prices.json`, url, await fetchApi(url), { dtf: addr, chainId })
   })

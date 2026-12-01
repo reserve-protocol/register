@@ -105,7 +105,7 @@ interface ZapSnapshot {
   params: ZapQuoteParams
   data: ZapQuoteResponse
   // HTTP status the mock serves this fixture with (error captures keep their
-  // real 500 via _meta.httpStatus; quotes default to 200).
+  // real non-200 status via _meta.httpStatus; quotes default to 200).
   status: number
 }
 

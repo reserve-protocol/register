@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "https://api.reserve.org/api/zapper/8453/swap?chainId=8453&signer=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266&tokenIn=0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee&amountIn=1&tokenOut=0x4dA9A0f397dB1397902070f93a4D6ddBC0E0E6e8&slippage=100&trade=true&bypassCache=false&deepLiquidity=false",
-    "capturedAt": "2026-10-14T14:14:39.971Z",
+    "capturedAt": "2026-11-30T19:32:23.395Z",
     "dtf": "0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8",
     "chainId": 8453,
     "params": {
@@ -12,12 +12,13 @@
       "slippage": 100,
       "trade": true
     },
-    "httpStatus": 500
+    "httpStatus": 422
   },
   "data": {
     "status": "error",
-    "error": "Failed to construct swap",
-    "version": "d1c8ecc",
-    "worker": "f864be0e"
+    "error": "INSUFFICIENT_LIQUIDITY: every candidate transaction could not be built (requestId: a62c4716e879e01c-GIG)",
+    "requestId": "a62c4716e879e01c-GIG",
+    "worker": "00000625",
+    "version": "9455e3e"
   }
 }

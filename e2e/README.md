@@ -44,7 +44,12 @@ default-denies any non-local request that is not explicitly modeled:
   `totalAssets()` basket, `totalSupply`, `decimals`, the folio's actual
   protocol `version()` (v4 vs v5 gates write ABIs), and `name/symbol/decimals`
   for every basket token — this is what makes the SDK's basket derivation
-  (and the overview's data layer) resolve offline. Precedence: per-test
+  (and the overview's data layer) resolve offline. `legacyVaults` holds the
+  real `owner`, `unstakingDelay` and asset of each vault the DTF voted with
+  before its governance migration (the migration and retire flows read them);
+  the test wallet holds no shares there. Governors and timelocks of captured
+  proposals are known contracts too, so proposals of a replaced governor
+  still resolve. Precedence: per-test
   `overrides.ethCall` > address-specific > `*:` wildcard > fail-loud zero.
 - **`helpers/subgraph.ts`** — Goldsky, dispatched by GraphQL `operationName`
   (body-substring fallback), snapshot-backed per DTF. Yield subgraph → empty shape.
