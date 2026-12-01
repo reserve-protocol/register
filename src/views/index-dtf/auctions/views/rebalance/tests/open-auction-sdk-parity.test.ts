@@ -122,7 +122,8 @@ describe('openAuction parity: legacy Register calculation vs SDK', () => {
       isHybridDtf: isHybridDTF,
     })
 
-    expect(legacyArgs.tokens.length).toBe(17)
+    expect(tokens.length).toBeGreaterThan(1)
+    expect(legacyArgs.tokens.length).toBe(tokens.length)
     expect(sdk.args).toEqual(legacyArgs)
     expect(sdk.metrics).toEqual(legacyMetrics)
 
