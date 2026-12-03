@@ -15,7 +15,7 @@ interface Props {
   className?: string
 }
 
-const parseCallDatas = (
+export const parseCallDatas = (
   addresses: string[],
   calldatas: string[],
   interfaceMap: InterfaceMap
@@ -37,6 +37,7 @@ const parseCallDatas = (
         const result = getAbiItem({
           abi: contractDetail.interface,
           name: functionCall.functionName,
+          args: functionCall.args,
         })
 
         const call = {

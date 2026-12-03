@@ -62,6 +62,7 @@ import {
 } from '../atoms'
 import { revenueRouterChangesAtom } from '../revenue-router-atoms'
 import useUpgradeHelper from './useUpgradeHelper'
+import { encodeRefreshBasket } from '../utils/refresh-basket'
 import { isTimeunitGovernance } from '@/views/yield-dtf/governance/utils'
 import Spell3_4_0 from '@/abis/Spell3_4_0'
 import Spell4_2_0 from '@/abis/Spell4_2_0'
@@ -438,12 +439,7 @@ const useProposalTx = () => {
 
         if (rTokenConfig?.reweightable) {
           addresses.push(contracts.basketHandler.address)
-          calls.push(
-            encodeFunctionData({
-              abi: BasketHandler,
-              functionName: 'refreshBasket',
-            })
-          )
+          calls.push(encodeRefreshBasket(contracts.basketHandler.version))
         }
 
         // Set primeBasket with new collaterals and weights
@@ -457,12 +453,7 @@ const useProposalTx = () => {
         )
         // Refresh basket is needed for the action to take effect
         addresses.push(contracts.basketHandler.address)
-        calls.push(
-          encodeFunctionData({
-            abi: BasketHandler,
-            functionName: 'refreshBasket',
-          })
-        )
+        calls.push(encodeRefreshBasket(contracts.basketHandler.version))
       }
 
       /* ##########################
