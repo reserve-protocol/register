@@ -849,6 +849,10 @@ msgstr "30天平均 {0} APY"
 msgid "4.2.0 Upgrade spell"
 msgstr "4.2.0 升级咒语"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:92
+msgid "4.3.0 Upgrade spell"
+msgstr "4.3.0 升级咒语"
+
 #: src/views/index-dtf/factsheet/components/performance-table.tsx:31
 msgid "6 Month"
 msgstr "6 个月"
@@ -876,6 +880,10 @@ msgstr "开始为期 {delay} 天的 unstake 延迟期，且你将停止累积奖
 #: src/views/home/components/register-about.tsx:34
 msgid "A Brief DTF Introduction"
 msgstr "DTF 简介"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:66
+msgid "A deprecated asset is in the basket. Change the basket before the upgrade."
+msgstr "篮子中有已弃用的资产。请在升级前变更篮子。"
 
 #: src/views/yield-dtf/auctions/components/About.tsx:56
 msgid "A good explainer for how Gnosis auctions work can be found"
@@ -912,6 +920,10 @@ msgstr "DTF 根据合约中持有代币的总价值收取的百分比费用。�
 #: src/views/yield-dtf/deploy/components/TokenForm.tsx:68
 msgid "A re-weightable RToken can have its basket changed in terms of its target units (USD/ETH/BTC/etc…). This flexibility allows for the addition, removal, and update of target units in the basket via governance actions, and could result in drastic shifts in the $USD value of an RToken. RToken holders of re-weightable RTokens have fewer guarantees than holders of non-re-weightable RTokens. This option should only be used if an RToken must be re-weightable in order to accomplish its core goals."
 msgstr "可重新加权的 RToken 可以按其目标单位（USD/ETH/BTC 等）更改其篮子。这种灵活性允许通过治理操作在篮子中添加、移除和更新目标单位，并可能导致 RToken 的 $USD 价值发生剧烈变动。可重新加权 RToken 的持有者所获得的保障比不可重新加权 RToken 的持有者更少。仅当 RToken 必须可重新加权才能实现其核心目标时，才应使用此选项。"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:67
+msgid "A registered asset is not approved for 4.3.0. Swap it or unregister it before the upgrade."
+msgstr "某个已注册资产未获准用于 4.3.0。请在升级前将其替换或取消注册。"
 
 #: src/views/index-dtf/deploy/steps/roles/roles-form.tsx:46
 #: src/views/index-dtf/governance/views/propose/views/propose-dtf-settings/components/sections/propose-dtf-roles.tsx:46
@@ -1423,6 +1435,10 @@ msgstr "金额："
 #: src/views/index-dtf/auctions/views/rebalance/hooks/use-launch-preflight.ts:95
 msgid "An auction is already running for this rebalance"
 msgstr "此次再平衡已有一场拍卖正在进行"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:71
+msgid "An auction is open"
+msgstr "有拍卖正在进行"
 
 #: src/views/index-dtf/deploy/steps/basket/index.tsx:22
 msgid "An Index DTF is a tokenized basket of assets. Please add the tokens that will compose your index DTF basket at launch. The basket can be changed by governance in the future."
@@ -2439,6 +2455,7 @@ msgstr "K线图"
 msgid "Card spends"
 msgstr "刷卡消费"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:124
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade4_2_0.tsx:79
 msgid "Cast Spell"
 msgstr "施放咒语"
@@ -2458,6 +2475,10 @@ msgstr "正在施放 3.4.0 升级咒语"
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgradePreview4_2_0.tsx:32
 msgid "Casting 4.2.0 upgrade spell"
 msgstr "正在施放 4.2.0 升级咒语"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:39
+msgid "Casting 4.3.0 upgrade spell"
+msgstr "正在施放 4.3.0 升级咒语"
 
 #: src/views/index-dtf/deploy/components/toggle-group-with-custom.tsx:132
 msgid "Caution"
@@ -2566,6 +2587,10 @@ msgstr "正在检查流动性…"
 msgid "Checking proposal type..."
 msgstr "正在检查提案类型..."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:172
+msgid "Checking the DTF state on-chain..."
+msgstr "正在链上检查 DTF 状态……"
+
 #: src/views/index-dtf/governance/views/propose/basket/components/submit-proposal-button.tsx:118
 msgid "Checking trade allowlist..."
 msgstr "正在检查交易允许列表..."
@@ -2602,6 +2627,10 @@ msgstr "选择 Redemption 篮子"
 #: src/views/index-dtf/manage/components/manage-tags.tsx:51
 msgid "Choose tags..."
 msgstr "选择标签……"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:79
+msgid "Choose the trading delay to set with the upgrade (minimum {minTradingDelay}s)"
+msgstr "请选择随升级一并设置的交易延迟（最小 {minTradingDelay} 秒）"
 
 #: src/components/transactions/table/index.tsx:52
 #: src/views/explorer/components/filters/TransactionTypeFilter.tsx:16
@@ -3592,6 +3621,7 @@ msgid "Delay (in number of hours) since the proposal starts until voting ends."
 msgstr "从提案开始到投票结束之间的延迟（以小时数计）。"
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:33
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:137
 msgid "Delay in seconds"
 msgstr "延迟（秒）"
 
@@ -3722,6 +3752,10 @@ msgstr "存款"
 #: src/views/index-dtf/auctions/legacy/components/launch-trade-button.tsx:16
 msgid "DEPRECATED"
 msgstr "已弃用"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:61
+msgid "Deprecated assets to unregister"
+msgstr "待取消注册的已弃用资产"
 
 #: src/components/governance/proposal-description-form.tsx:74
 #: src/views/index-dtf/governance/views/proposal/components/proposal-detail-content.tsx:15
@@ -5947,6 +5981,7 @@ msgid "Invalid minimum range "
 msgstr "无效的最小范围 "
 
 #: src/components/field/index.tsx:37
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:80
 msgid "Invalid number"
 msgstr "无效数字"
 
@@ -6240,7 +6275,7 @@ msgstr "正在加载 DTF"
 msgid "Loading dust tokens..."
 msgstr "正在加载 dust 代币……"
 
-#: src/views/yield-dtf/governance/components/ProposalDetailPreview.tsx:90
+#: src/views/yield-dtf/governance/components/ProposalDetailPreview.tsx:91
 msgid "Loading execution details..."
 msgstr "正在加载执行详情……"
 
@@ -7100,6 +7135,14 @@ msgstr "新提案阈值："
 msgid "New redeem"
 msgstr "新建 Redeem"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:51
+msgid "New trading delay"
+msgstr "新的交易延迟"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:131
+msgid "New trading delay (s)"
+msgstr "新的交易延迟 (s)"
+
 #: src/views/index-dtf/governance/components/proposal-preview/dtf-settings-preview.tsx:555
 msgid "New TVL fee:"
 msgstr "新 TVL 费用："
@@ -7441,6 +7484,7 @@ msgstr ""
 
 #: src/views/earn/components/position-balance.tsx:84
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ContractProposalDetails.tsx:103
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:113
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade3_4_0.tsx:66
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade4_2_0.tsx:67
 #: src/views/yield-dtf/settings/components/roles-view.tsx:42
@@ -9666,6 +9710,10 @@ msgstr "质押合约持有的 RSR（已质押及处于解除质押冷却期）�
 msgid "RSR in {delay} Cooldown"
 msgstr "处于 {delay} 冷却中的 RSR"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:70
+msgid "RSR is not registered"
+msgstr "RSR 未注册"
+
 #: src/views/yield-dtf/overview/components/backing/backing-overview.tsx:112
 msgid "RSR staked"
 msgstr "已质押 RSR"
@@ -10418,6 +10466,7 @@ msgstr "指定仅拍卖发起者可发起拍卖的时长。"
 msgid "Specify the expected price volatility for the auction. This will be used to set the price range for the auction."
 msgstr "指定拍卖的预期价格波动率。该值将用于设定拍卖的价格区间。"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:45
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgradePreview4_2_0.tsx:38
 msgid "Spell"
 msgstr "Spell"
@@ -10721,6 +10770,10 @@ msgstr "成功！"
 #~ msgid "suffix"
 #~ msgstr "后缀"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:160
+msgid "Suggested: one full governance cycle plus one week ({suggestedTradingDelay}s)"
+msgstr "建议：一个完整的治理周期再加一周（{suggestedTradingDelay} 秒）"
+
 #: src/views/home/components/protocol-metrics.tsx:58
 msgid "Sum of all assets held in Reserve smart contracts."
 msgstr "Reserve 智能合约中持有的所有资产总和。"
@@ -10923,6 +10976,10 @@ msgstr "为你的产出而出售的篮子资产。"
 msgid "The basket governance provides a Guardian role that can improve the safety of DTF holders and governors. Guardians have the ability to veto any basket proposal prior to execution. This role is mutable and can be changed by governance in the future."
 msgstr "篮子治理设有守护者角色,可提升 DTF 持有者和治理者的安全性。守护者有权在执行前否决任何篮子提案。该角色可变,未来可由治理进行变更。"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:72
+msgid "The basket is not SOUND"
+msgstr "篮子不处于 SOUND 状态"
+
 #: src/components/account/index.tsx:57
 msgid "The configured network \"{currentChain}\" is different from the wallet selected network \"{chainId}\"\". Change your network in the connected wallet."
 msgstr "配置的 Network \"{currentChain}\" 与 Wallet 中所选的 Network \"{chainId}\"\" 不一致。请在已连接的 Wallet 中更改 Network。"
@@ -10946,6 +11003,14 @@ msgstr ""
 #: src/components/rtoken-setup/basket/EmergencyCollateral.tsx:160
 msgid "The diversity factor determines the amount of emergency collateral that will be deployed to the RToken basket in the case of a default."
 msgstr "多样性因子决定了在发生违约时将部署到 RToken 篮子中的紧急抵押品数量。"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:73
+msgid "The DTF is not fully collateralized"
+msgstr "DTF 未完全抵押"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:64
+msgid "The DTF state could not be read. Reload the page to try again."
+msgstr "无法读取 DTF 状态。请刷新页面后重试。"
 
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/confirm-manual-deploy-button.tsx:171
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:167
@@ -11086,6 +11151,14 @@ msgstr ""
 msgid "The price impact of this transaction is too high. Please consider using a smaller amount or a different token."
 msgstr "本次交易的价格影响过高。请考虑使用更小的金额或不同的代币。"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:188
+msgid "The proposal also unregisters these deprecated assets, because the upgrade reverts while they are registered:"
+msgstr "该提案还会取消注册以下已弃用的资产，因为只要它们仍处于注册状态，升级就会回滚："
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:165
+msgid "The proposal grants the OWNER role to the spell. The spell renounces it after casting."
+msgstr "该提案会向咒语授予 OWNER 角色。咒语施放后会放弃该角色。"
+
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:159
 msgid "The quote targets an unknown contract. Refresh the quote or use the manual deploy."
 msgstr "报价指向未知合约。请刷新报价或使用手动部署。"
@@ -11102,6 +11175,10 @@ msgstr "再平衡截止时间已过。如果此提案尚未执行，执行将回
 #: src/views/yield-dtf/issuance/components/issue/IssuanceInfo.tsx:186
 msgid "The redeem max charge is either {0}% of {1} supply or a lower bound of <0>{2}</0> {3}, whichever is the higher amount. If that exceeds the total supply, the limit is set to the total supply of {4}."
 msgstr "Redeem 上限为 {1} 供应量的 {0}% 或下限 <0>{2}</0> {3}，以较高者为准。若该值超过总供应量，则上限设为 {4} 的总供应量。"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:65
+msgid "The registered RSR asset is deprecated. Swap it for a supported RSR asset before the upgrade."
+msgstr "已注册的 RSR 资产已弃用。请在升级前将其替换为受支持的 RSR 资产。"
 
 #: src/views/home/components/highlighted-dtfs/transcript-copy.ts:11
 msgid "The Reserve AI Capacity & Neocloud DTF (NEOCLOUD) is a weighted basket of public, US-listed neocloud and AI data-center companies at the center of the AI buildout. Building an AI data center costs billions, so most companies that need AI computing rent it instead: a new industry of neoclouds and power-rich data-center operators raises the capital, secures the power, and rents out compute by the hour. The NEOCLOUD DTF gives you direct exposure to the companies turning capital, silicon, and electricity into the compute everyone needs: the GPU-cloud operators and the power-rich sites that host them. The basket is composed of companies with significant and growing revenue from AI compute demand, weighted by market capitalization with a 20% cap and a $10B minimum market cap, rebalanced quarterly. The NEOCLOUD DTF bundles Ondo Global Markets tokenized stocks, each of which represents an actual share held in a regulated US brokerage account."
@@ -11238,9 +11315,41 @@ msgstr ""
 "          设置治理参数\n"
 "          升级系统合约"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:82
+msgid "The trading delay cannot be longer than 1 year"
+msgstr "交易延迟不能超过 1 年"
+
 #: src/views/home/components/uglycash-card.tsx:25
 msgid "The UGLYCASH Visa card"
 msgstr "UGLYCASH Visa 卡"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:81
+msgid "The upgrade can only keep or increase the trading delay (minimum {minTradingDelay}s)"
+msgstr "升级只能保持或增加交易延迟（最小 {minTradingDelay} 秒）"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:132
+msgid "The upgrade changes what the trading delay does. From 4.3.0 it only delays rebalancing after a basket change, and governance can skip it for its own basket changes. In practice it applies after a collateral default, and gives governance time to choose a better basket before the protocol starts to trade."
+msgstr "此次升级会改变交易延迟的作用。自 4.3.0 起，它仅在篮子变更后延迟再平衡，且治理可以对自身发起的篮子变更跳过该延迟。实际上，它适用于抵押品违约之后，让治理有时间在协议开始交易之前选择更合适的篮子。"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:63
+msgid "The upgrade checks the assets that are registered now. Register or unregister assets in a separate proposal."
+msgstr "升级会检查当前已注册的资产。请在单独的提案中注册或取消注册资产。"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:65
+#~ msgid "The upgrade needs a fully collateralized basket. Propose the basket change in a separate proposal."
+#~ msgstr "升级需要篮子已完全抵押。请在单独的提案中提出篮子变更。"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:62
+msgid "The upgrade needs a fully collateralized basket. Propose the basket or backup change in a separate proposal."
+msgstr "升级需要篮子已完全抵押。请在单独的提案中提出篮子或备用配置变更。"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:218
+msgid "The upgrade reverts if an auction is open, the basket is not SOUND or the DTF is not fully collateralized when the proposal is executed."
+msgstr "如果提案执行时有拍卖在进行、篮子不处于 SOUND 状态或 DTF 未完全抵押，升级将回滚。"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:206
+msgid "The upgrade would revert if it were executed now. Make sure this is solved before the proposal is executed:"
+msgstr "如果现在执行，升级将回滚。请确保在提案执行前解决以下问题："
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:48
 msgid "The warmup period is how many seconds should pass after the basket regained the SOUND status before an RToken can be issued and/or a trade can be opened."
@@ -11815,8 +11924,12 @@ msgid "Trading delay"
 msgstr "交易延迟"
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:34
-msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity."
-msgstr "交易延迟——篮子变更后，须经过多少秒才能开启再平衡交易。为什么这很重要？为了避免因流动性不足而造成损失。"
+msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. From 4.3.0 governance can skip it for its own basket changes, so it applies after a collateral default and gives governance time to choose a better basket."
+msgstr "交易延迟——篮子变更后，须经过多少秒才能开启再平衡交易。自 4.3.0 起，治理可以对自身发起的篮子变更跳过该延迟，因此它适用于抵押品违约之后，让治理有时间选择更合适的篮子。"
+
+#: src/components/rtoken-setup/token/BackingForm.tsx:34
+#~ msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity."
+#~ msgstr "交易延迟——篮子变更后，须经过多少秒才能开启再平衡交易。为什么这很重要？为了避免因流动性不足而造成损失。"
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:32
 msgid "Trading delay (s)"

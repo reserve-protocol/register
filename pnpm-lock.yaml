@@ -122,8 +122,8 @@ importers:
         specifier: ^3.3.1
         version: 3.3.2(decimal.js-light@2.5.1)
       '@reserve-protocol/react-sdk':
-        specifier: 0.8.2
-        version: 0.8.2(@tanstack/react-query@5.105.1(@types/react@18.3.28)(react@18.3.1))(bufferutil@4.1.0)(react@18.3.1)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.13(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.3.6))
+        specifier: 0.9.0
+        version: 0.9.0(@tanstack/react-query@5.105.1(@types/react@18.3.28)(react@18.3.1))(bufferutil@4.1.0)(react@18.3.1)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.13(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.3.6))
       '@reserve-protocol/react-zapper':
         specifier: 3.0.0
         version: 3.0.0(22f441209e6009fa528b16bb43d7dac9)
@@ -2937,8 +2937,8 @@ packages:
     peerDependencies:
       decimal.js-light: ^2.5.1
 
-  '@reserve-protocol/react-sdk@0.8.2':
-    resolution: {integrity: sha512-+67wiZaaM5XS4cFh6ECTrclxuyglR86GRU+mKSIu27SW0O6pdgJHurzwc7GoaPcPJEOk0oqCAzlUjQXP0ahQew==}
+  '@reserve-protocol/react-sdk@0.9.0':
+    resolution: {integrity: sha512-+WaBQVSj9vGHrTUhT1W/0v1PjigWiKmvB41B54sZ3xNFyFzOLgwWtcMcTGb/hqQRHAuBvGem2A8nbqyn79xjKA==}
     engines: {node: '>=24'}
     peerDependencies:
       '@tanstack/react-query': ^5.102.7
@@ -2957,8 +2957,8 @@ packages:
   '@reserve-protocol/rtokens@1.1.23':
     resolution: {integrity: sha512-VYP0BNhULhFzAGpzaqe1pkuMpCvLmuNYsYHE0xkKgiqaMZdztSlnCNK2BRlsDbFD/HQZwcoAoYjFpEHQbq2GoA==}
 
-  '@reserve-protocol/sdk@0.8.2':
-    resolution: {integrity: sha512-ITITdQbVBoU42ZVMKizmWHhpKXzPLF+ZmD1L2WOcv05kBc7z55J51IEEXEd1Pzxw+yynrzyvW9AFZeyohOP2wQ==}
+  '@reserve-protocol/sdk@0.9.0':
+    resolution: {integrity: sha512-MdkgJCK9JRhs3DMK7lZJzBTIxXoIf9xTuz+6WBQjU6MXbwZVKsa5dZHkX5z4x0n8/N3H1OnAJbzTTelru+pq+Q==}
     engines: {node: '>=24'}
 
   '@reserve-protocol/trusted-fillers-sdk@0.11.2':
@@ -10395,9 +10395,9 @@ snapshots:
     dependencies:
       decimal.js-light: 2.5.1
 
-  '@reserve-protocol/react-sdk@0.8.2(@tanstack/react-query@5.105.1(@types/react@18.3.28)(react@18.3.1))(bufferutil@4.1.0)(react@18.3.1)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.13(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.3.6))':
+  '@reserve-protocol/react-sdk@0.9.0(@tanstack/react-query@5.105.1(@types/react@18.3.28)(react@18.3.1))(bufferutil@4.1.0)(react@18.3.1)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.57.13(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.3.6))':
     dependencies:
-      '@reserve-protocol/sdk': 0.8.2(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@reserve-protocol/sdk': 0.9.0(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)
       '@tanstack/react-query': 5.105.1(@types/react@18.3.28)(react@18.3.1)
       react: 18.3.1
       viem: 2.57.13(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.3.6)
@@ -10445,7 +10445,7 @@ snapshots:
 
   '@reserve-protocol/rtokens@1.1.23': {}
 
-  '@reserve-protocol/sdk@0.8.2(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+  '@reserve-protocol/sdk@0.9.0(bufferutil@4.1.0)(typescript@5.9.3)(utf-8-validate@5.0.10)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.13.2)
       '@reserve-protocol/dtf-catalog': 0.2.0

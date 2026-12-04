@@ -11,6 +11,7 @@ import RevenueRouter from '@/abis/RevenueRouter'
 import RevenueTrader from 'abis/RevenueTrader'
 import Spell3_4_0 from '@/abis/Spell3_4_0'
 import Spell4_2_0 from '@/abis/Spell4_2_0'
+import Spell4_3_0 from '@/abis/Spell4_3_0'
 import StRSR from 'abis/StRSR'
 import Timelock from 'abis/Timelock'
 import { atom } from 'jotai'
@@ -25,6 +26,7 @@ import { Abi, getAddress } from 'viem'
 import { isEusdRevenueRouter } from './utils'
 import { spell3_4_0AddressAtom } from './views/proposal/components/SpellUpgrade3_4_0'
 import { spell4_2_0AddressAtom } from './views/proposal/components/SpellUpgrade4_2_0'
+import { spell4_3_0AddressAtom } from './views/proposal/utils/spell-4-3-0'
 
 export interface ProposalCall {
   signature: string
@@ -101,6 +103,10 @@ export const contractDetails: InterfaceMap = {
     interface: Spell4_2_0,
     label: 'Upgrade 4.2.0',
   },
+  spell4_3_0: {
+    interface: Spell4_3_0,
+    label: 'Upgrade 4.3.0',
+  },
 }
 
 export const interfaceMapAtom = atom((get) => {
@@ -108,6 +114,7 @@ export const interfaceMapAtom = atom((get) => {
   const governance = get(rTokenGovernanceAtom)
   const spell3_4_0Address = get(spell3_4_0AddressAtom)
   const spell4_2_0Address = get(spell4_2_0AddressAtom)
+  const spell4_3_0Address = get(spell4_3_0AddressAtom)
   const rToken = get(rTokenAtom)
 
   if (!contracts) {
@@ -132,6 +139,10 @@ export const interfaceMapAtom = atom((get) => {
 
   if (spell4_2_0Address) {
     map[getAddress(spell4_2_0Address)] = contractDetails.spell4_2_0
+  }
+
+  if (spell4_3_0Address) {
+    map[getAddress(spell4_3_0Address)] = contractDetails.spell4_3_0
   }
 
   if (rToken) {
