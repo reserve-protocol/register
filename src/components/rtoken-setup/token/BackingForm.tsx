@@ -31,7 +31,7 @@ const BackingForm = ({ className }: BackingFormProps) => {
       <FormField
         label={t`Trading delay (s)`}
         placeholder={t`Delay in seconds`}
-        help={t`Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity.`}
+        help={t`Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. From 4.3.0 governance can skip it for its own basket changes, so it applies after a collateral default and gives governance time to choose a better basket.`}
         className="mb-4"
         helper={tradingDelayHelp}
         name="tradingDelay"
@@ -39,7 +39,7 @@ const BackingForm = ({ className }: BackingFormProps) => {
           required: true,
           pattern: numberPattern,
           min: 0,
-          max: 86400,
+          max: 31536000,
         }}
       />
       <FormField

@@ -2,9 +2,13 @@ import { cn } from '@/lib/utils'
 import { Trans, useLingui } from '@lingui/react/macro'
 import { useAtomValue } from 'jotai'
 import { useResetAtom } from 'jotai/utils'
-import { parseDuration } from 'utils'
+import { rTokenAssetsAtom } from 'state/atoms'
+import { parseDuration, shortenAddress } from 'utils'
 import { spell4_3_0TradingDelayAtom, spell4_3_0UpgradeAtom } from '../atoms'
-import { spell4_3_0TradingDelayErrorAtom } from '../utils/spell-4-3-0'
+import {
+  spell4_3_0TradingDelayErrorAtom,
+  spell4_3_0UnregistersAtom,
+} from '../utils/spell-4-3-0'
 import { ListChangePreview } from './ItemPreview'
 import PreviewBox from './PreviewBox'
 
@@ -17,6 +21,8 @@ const SpellUpgradePreview4_3_0 = ({ className }: Props) => {
   const spell = useAtomValue(spell4_3_0UpgradeAtom)
   const tradingDelay = useAtomValue(spell4_3_0TradingDelayAtom)
   const tradingDelayError = useAtomValue(spell4_3_0TradingDelayErrorAtom)
+  const unregisters = useAtomValue(spell4_3_0UnregistersAtom)
+  const assets = useAtomValue(rTokenAssetsAtom)
   const resetSpell = useResetAtom(spell4_3_0UpgradeAtom)
   const resetTradingDelay = useResetAtom(spell4_3_0TradingDelayAtom)
 
@@ -29,7 +35,7 @@ const SpellUpgradePreview4_3_0 = ({ className }: Props) => {
 
   return (
     <PreviewBox
-      count={1}
+      count={1 + unregisters.length}
       title={t`Casting 4.3.0 upgrade spell`}
       className={cn('border border-border rounded-xl p-6', className)}
     >
@@ -46,6 +52,21 @@ const SpellUpgradePreview4_3_0 = ({ className }: Props) => {
           </span>
           <span>
             {`${tradingDelay.trim()}s (${parseDuration(Number(tradingDelay))})`}
+          </span>
+        </div>
+      )}
+      {!!unregisters.length && (
+        <div className="mt-4 ml-[26px]">
+          <span className="text-legend text-xs block">
+            <Trans>Deprecated assets to unregister</Trans>
+          </span>
+          <span>
+            {unregisters
+              .map(
+                ({ erc20 }) =>
+                  assets?.[erc20]?.token.symbol ?? shortenAddress(erc20)
+              )
+              .join(', ')}
           </span>
         </div>
       )}

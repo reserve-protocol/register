@@ -34,7 +34,10 @@ import {
   spell4_3_0UpgradeAtom,
   unregisterAssetsAtom,
 } from './atoms'
-import { spell4_3_0TradingDelayErrorAtom } from './utils/spell-4-3-0'
+import {
+  spell4_3_0BlockAtom,
+  spell4_3_0TradingDelayErrorAtom,
+} from './utils/spell-4-3-0'
 import RevenueRouterUpdater from './revenue-router-updater'
 import { revenueRouterChangesAtom } from './revenue-router-atoms'
 import useBackupChanges from './hooks/useBackupChanges'
@@ -124,6 +127,7 @@ export const ChangesUpdater = () => {
   const spell4_3_0TradingDelayError = useAtomValue(
     spell4_3_0TradingDelayErrorAtom
   )
+  const spell4_3_0Block = useAtomValue(spell4_3_0BlockAtom)
   const hasSpell =
     spell3_4_0Upgrade !== 'none' ||
     spell4_2_0Upgrade !== 'none' ||
@@ -192,6 +196,7 @@ export const ChangesUpdater = () => {
       setValidState(
         !mandateError &&
           !spell4_3_0TradingDelayError &&
+          !spell4_3_0Block &&
           routerChanges.valid &&
           (!isNewBasket || isBasketValid) &&
           isRevenueSplitValid &&
@@ -212,6 +217,7 @@ export const ChangesUpdater = () => {
     hasPauseIssuance,
     mandateError,
     spell4_3_0TradingDelayError,
+    spell4_3_0Block,
     routerChanges,
   ])
 

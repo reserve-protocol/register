@@ -74,6 +74,7 @@ import { spell4_2_0AddressAtom } from '../components/SpellUpgrade4_2_0'
 import {
   buildSpell4_3_0Calls,
   spell4_3_0AddressAtom,
+  spell4_3_0UnregistersAtom,
 } from '../utils/spell-4-3-0'
 
 const paramParse: { [x: string]: (v: string) => bigint | number | boolean } = {
@@ -169,6 +170,7 @@ const useProposalTx = () => {
   const spell4_3_0 = useAtomValue(spell4_3_0UpgradeAtom)
   const spell4_3_0TradingDelay = useAtomValue(spell4_3_0TradingDelayAtom)
   const spell4_3_0Contract = useAtomValue(spell4_3_0AddressAtom)
+  const spell4_3_0Unregisters = useAtomValue(spell4_3_0UnregistersAtom)
   const pauseAction = useAtomValue(pauseIssuanceAtom)
   const routerChanges = useAtomValue(revenueRouterChangesAtom)
   const rTokenManagers = useAtomValue(rTokenManagersAtom)
@@ -660,9 +662,11 @@ const useProposalTx = () => {
       if (spell4_3_0 !== 'none' && spell4_3_0Contract && rToken) {
         const spellCalls = buildSpell4_3_0Calls({
           main: contracts.main.address,
+          assetRegistry: contracts.assetRegistry.address,
           spell: spell4_3_0Contract,
           rToken: rToken.address,
           tradingDelay: spell4_3_0TradingDelay,
+          deprecatedAssets: spell4_3_0Unregisters.map(({ asset }) => asset),
         })
 
         for (const call of spellCalls) {
@@ -749,6 +753,7 @@ const useProposalTx = () => {
     spell4_3_0,
     spell4_3_0TradingDelay,
     spell4_3_0Contract,
+    spell4_3_0Unregisters,
   ])
 }
 

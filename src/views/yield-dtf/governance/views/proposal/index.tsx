@@ -15,6 +15,7 @@ import {
   proposedRolesAtom,
   spell3_4_0UpgradeAtom,
   spell4_2_0UpgradeAtom,
+  spell4_3_0PreflightAtom,
   spell4_3_0TradingDelayAtom,
   spell4_3_0UpgradeAtom,
 } from './atoms'
@@ -66,6 +67,7 @@ const GovernanceProposal = () => {
   const resetSpell4_2_0Upgrade = useResetAtom(spell4_2_0UpgradeAtom)
   const resetSpell4_3_0Upgrade = useResetAtom(spell4_3_0UpgradeAtom)
   const resetSpell4_3_0TradingDelay = useResetAtom(spell4_3_0TradingDelayAtom)
+  const resetSpell4_3_0Preflight = useResetAtom(spell4_3_0PreflightAtom)
 
   useEffect(() => {
     return () => {
@@ -75,6 +77,7 @@ const GovernanceProposal = () => {
       resetSpell4_2_0Upgrade()
       resetSpell4_3_0Upgrade()
       resetSpell4_3_0TradingDelay()
+      resetSpell4_3_0Preflight()
       setEditing(true)
       setDescription('')
     }
