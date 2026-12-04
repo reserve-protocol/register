@@ -90,7 +90,11 @@ export const getSpell4_3_0SuggestedTradingDelay = (
 
   if (!Number.isFinite(cycle) || cycle <= 0) return undefined
 
-  return Math.min(Math.max(cycle + WEEK, minimum), MAX_TRADING_DELAY)
+  const suggested = cycle + WEEK
+
+  return suggested >= minimum && suggested <= MAX_TRADING_DELAY
+    ? suggested
+    : undefined
 }
 
 export const getSpell4_3_0Preflight = ({

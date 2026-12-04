@@ -254,9 +254,22 @@ describe('Yield DTF 4.3.0 upgrade spell', () => {
     }
 
     expect(getSpell4_3_0SuggestedTradingDelay(governance, 0)).toBe(1296000)
-    expect(getSpell4_3_0SuggestedTradingDelay(governance, 2000000)).toBe(
-      2000000
+    expect(getSpell4_3_0SuggestedTradingDelay(governance, 1296000)).toBe(
+      1296000
     )
+  })
+
+  it('suggests nothing when the minimum is above the cycle-based value', () => {
+    const governance = {
+      name: 'Governor Anastasius',
+      votingDelay: '172800',
+      votingPeriod: '259200',
+      executionDelay: '259200',
+    }
+
+    expect(
+      getSpell4_3_0SuggestedTradingDelay(governance, 2592000)
+    ).toBeUndefined()
   })
 
   it('suggests nothing when the governance times are in blocks or not loaded', () => {
