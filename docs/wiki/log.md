@@ -1,6 +1,6 @@
 ---
 title: Log
-updated: 2026-11-23
+updated: 2026-12-04
 type: log
 ---
 
@@ -309,3 +309,17 @@ PR #1094 merged on 2026-08-28. The following records the original stage evidence
 - The exploration branch was 207 commits behind master. Merge first, take master's `.po` files on conflict, then `pnpm extract` and fill; resolving catalog conflicts by hand is not worth it.
 - Dark mode: `--border-secondary` is near-black, and `--tvl` is near-white, so neither works as a chart or map color in both themes. The home uses `--primary` and opacity steps, and switches the land color in dark.
 - Independent review, reconciled. Fixed: tooltip clamp on phones, counts under 1000 without a forced decimal, empty onchain series now an error instead of `$0`, map dots no longer flash before the reveal, short tickers repeat to cover wide cards, globe repaints on resize. Kept by decision: one failed UGLYCASH endpoint puts the three data cards in the error state (one query, as designed in the approved variant).
+
+## 2026-11-19
+
+- Yield 4.3.0 upgrade spell, local branch `feat/yield-4-3-0-spell`. The protocol change is small (see [[yield-protocol]]); the subgraph and the SDK need no change because the spell keeps governor and timelock and adds no event. The spell is not deployed, so `SPELL_4_3_0_ADDRESS` is empty and the proposal section is hidden; the form was checked on eUSD with a stand-in address that was removed again.
+- Review reconciliation (Dark + Light), each finding checked against the code. Adopted: (1) the 4.2.0 pattern writes the spell into `proposedRolesAtom` to get the OWNER grant, but `RolesProposal` overwrites that atom when roles reload and the roles preview can revert the entry, so `castSpell` could be proposed without the grant; 4.3.0 emits `grantRole(OWNER, spell)` together with the cast (`buildSpell4_3_0Calls`). The 4.2.0 section still has that weakness. (2) The encoder throws on a delay that did not pass validation, so an empty field cannot encode 0. (3) `useParametersChanges` reports an emptied field as `'Invalid'`, which made the minimum `NaN`; the minimum now falls back to the on-chain delay, and the spell stays blocked while the configuration is not loaded. (4) The section is gated on the address in `ProposalForm`, so no empty wrapper renders. (5) The copy names the SOUND basket check and the OWNER grant. Not adopted: a call-order test inside `useProposalTx` (no pure seam; the order was read on the confirm step).
+- Open for the deploy: add the addresses, compare the hand-written ABI with the audited contract, and decide on a preflight for open trades and for assets not valid for 4.3.0 (the reference script unregisters deprecated assets itself).
+
+## 2026-12-04
+
+- Yield 4.3.0 after the audit. The protocol design changed (see [[yield-protocol]]): governance must call `refreshBasket(true)` to skip the delay (PR #1178), and the spell got three more checks (RSR registered, fully collateralized, TrustedFillerRegistry). The spells are deployed, so the branch was rebased on master and the addresses added. The hand-written `Spell4_3_0` ABI matches the audited source and the deployed contracts answer its getters.
+- Lesson: check the protocol's own proposal script before calling a spell form complete. `tasks/validation/proposals/4_3_0.ts` unregisters the deprecated assets first, and the first version of the form left that to the user. On a mainnet fork the ETH+ cast reverts without the unregisters of its two deprecated assets (ETHx, KING) and succeeds with the calls the form builds now; eUSD needs none and also succeeds.
+- Review reconciliation (one independent pass, each finding checked against the code). Adopted: the spell is blocked together with register, unregister and backup changes, because `swapRegistered` of a deprecated asset's replacement made the automatic `unregister` revert with "asset not found", and a swap of a basket collateral disables the basket; a failed read shows an error instead of an endless "checking"; the hook reads `getRegistry()` itself instead of the session-long `rTokenAssetsAtom`; a reverting `quantity()` counts as "in the basket". Not adopted: letting one proposal fix an unsupported asset and cast the spell (two proposals are the safe path, and the protocol script throws too).
+- The suggested delay (one full governance cycle plus one week) is the protocol team's proposal; it is computed only for timeunit governors, because block-based ones store the voting times in blocks.
+- The "Trading delay" field of the shared backing form had a 1 day maximum while the contract allows 1 year, so the 15 day value showed a range error. The maximum is now the contract's.
