@@ -11,6 +11,7 @@ import PauseIssuancePreview from './PauseIssuancePreview'
 import ProposedUnregisterPreview from './ProposedUnregisterPreview'
 import SpellUpgradePreview3_4_0 from './SpellUpgradePreview3_4_0'
 import SpellUpgradePreview4_2_0 from './SpellUpgradePreview4_2_0'
+import SpellUpgradePreview4_3_0 from './spell-upgrade-preview-4-3-0'
 
 interface Props {
   className?: string
@@ -30,6 +31,7 @@ const ProposalPreview = ({ className }: Props) => (
     <ContractUpgradesPreview className="mt-6" />
     <SpellUpgradePreview3_4_0 className="mt-6" />
     <SpellUpgradePreview4_2_0 className="mt-6" />
+    <SpellUpgradePreview4_3_0 className="mt-6" />
   </div>
 )
 

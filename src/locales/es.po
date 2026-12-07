@@ -849,6 +849,10 @@ msgstr "APY promedio de {0} en 30d"
 msgid "4.2.0 Upgrade spell"
 msgstr "Spell de actualización 4.2.0"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:92
+msgid "4.3.0 Upgrade spell"
+msgstr "Spell de actualización 4.3.0"
+
 #: src/views/index-dtf/factsheet/components/performance-table.tsx:31
 msgid "6 Month"
 msgstr "6 meses"
@@ -876,6 +880,10 @@ msgstr "Comienza un período de retraso de Unstake de {delay} días y dejas de a
 #: src/views/home/components/register-about.tsx:34
 msgid "A Brief DTF Introduction"
 msgstr "Una breve introducción a los DTF"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:66
+msgid "A deprecated asset is in the basket. Change the basket before the upgrade."
+msgstr "Hay un activo obsoleto en la cesta. Cambia la cesta antes de la actualización."
 
 #: src/views/yield-dtf/auctions/components/About.tsx:56
 msgid "A good explainer for how Gnosis auctions work can be found"
@@ -912,6 +920,10 @@ msgstr "Una comisión porcentual que cobra el DTF según el valor total de los t
 #: src/views/yield-dtf/deploy/components/TokenForm.tsx:68
 msgid "A re-weightable RToken can have its basket changed in terms of its target units (USD/ETH/BTC/etc…). This flexibility allows for the addition, removal, and update of target units in the basket via governance actions, and could result in drastic shifts in the $USD value of an RToken. RToken holders of re-weightable RTokens have fewer guarantees than holders of non-re-weightable RTokens. This option should only be used if an RToken must be re-weightable in order to accomplish its core goals."
 msgstr "Un RToken con pesos ajustables puede modificar su cesta en términos de sus unidades objetivo (USD/ETH/BTC/etc…). Esta flexibilidad permite agregar, eliminar y actualizar unidades objetivo en la cesta mediante acciones de gobernanza, y podría provocar cambios drásticos en el valor en $USD de un RToken. Los titulares de RTokens con pesos ajustables tienen menos garantías que los titulares de RTokens sin pesos ajustables. Esta opción solo debe usarse si un RToken debe tener pesos ajustables para cumplir sus objetivos principales."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:67
+msgid "A registered asset is not approved for 4.3.0. Swap it or unregister it before the upgrade."
+msgstr "Un activo registrado no está aprobado para 4.3.0. Reemplázalo o dalo de baja antes de la actualización."
 
 #: src/views/index-dtf/deploy/steps/roles/roles-form.tsx:46
 #: src/views/index-dtf/governance/views/propose/views/propose-dtf-settings/components/sections/propose-dtf-roles.tsx:46
@@ -1423,6 +1435,10 @@ msgstr "Monto:"
 #: src/views/index-dtf/auctions/views/rebalance/hooks/use-launch-preflight.ts:95
 msgid "An auction is already running for this rebalance"
 msgstr "Ya hay una subasta en curso para este reequilibrio"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:71
+msgid "An auction is open"
+msgstr "Hay una subasta abierta"
 
 #: src/views/index-dtf/deploy/steps/basket/index.tsx:22
 msgid "An Index DTF is a tokenized basket of assets. Please add the tokens that will compose your index DTF basket at launch. The basket can be changed by governance in the future."
@@ -2439,6 +2455,7 @@ msgstr "Gráfico de velas"
 msgid "Card spends"
 msgstr "Gastos con tarjeta"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:124
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade4_2_0.tsx:79
 msgid "Cast Spell"
 msgstr "Lanzar Spell"
@@ -2458,6 +2475,10 @@ msgstr "Lanzando el spell de actualización 3.4.0"
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgradePreview4_2_0.tsx:32
 msgid "Casting 4.2.0 upgrade spell"
 msgstr "Lanzando el spell de actualización 4.2.0"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:39
+msgid "Casting 4.3.0 upgrade spell"
+msgstr "Lanzando el spell de actualización 4.3.0"
 
 #: src/views/index-dtf/deploy/components/toggle-group-with-custom.tsx:132
 msgid "Caution"
@@ -2566,6 +2587,10 @@ msgstr "Verificando liquidez..."
 msgid "Checking proposal type..."
 msgstr "Verificando el tipo de propuesta..."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:172
+msgid "Checking the DTF state on-chain..."
+msgstr "Comprobando el estado del DTF on-chain..."
+
 #: src/views/index-dtf/governance/views/propose/basket/components/submit-proposal-button.tsx:118
 msgid "Checking trade allowlist..."
 msgstr "Verificando la lista de tokens permitidos..."
@@ -2602,6 +2627,10 @@ msgstr "Elegir cesta de redemption"
 #: src/views/index-dtf/manage/components/manage-tags.tsx:51
 msgid "Choose tags..."
 msgstr "Elige etiquetas..."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:79
+msgid "Choose the trading delay to set with the upgrade (minimum {minTradingDelay}s)"
+msgstr "Elige el retraso de operación que se fijará con la actualización (mínimo {minTradingDelay}s)"
 
 #: src/components/transactions/table/index.tsx:52
 #: src/views/explorer/components/filters/TransactionTypeFilter.tsx:16
@@ -3592,6 +3621,7 @@ msgid "Delay (in number of hours) since the proposal starts until voting ends."
 msgstr "Retraso (en número de horas) desde que comienza la propuesta hasta que termina la votación."
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:33
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:137
 msgid "Delay in seconds"
 msgstr "Retraso en segundos"
 
@@ -3722,6 +3752,10 @@ msgstr "Depósitos"
 #: src/views/index-dtf/auctions/legacy/components/launch-trade-button.tsx:16
 msgid "DEPRECATED"
 msgstr "OBSOLETO"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:61
+msgid "Deprecated assets to unregister"
+msgstr "Activos obsoletos a dar de baja"
 
 #: src/components/governance/proposal-description-form.tsx:74
 #: src/views/index-dtf/governance/views/proposal/components/proposal-detail-content.tsx:15
@@ -5947,6 +5981,7 @@ msgid "Invalid minimum range "
 msgstr "Rango mínimo inválido "
 
 #: src/components/field/index.tsx:37
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:80
 msgid "Invalid number"
 msgstr "Número inválido"
 
@@ -6240,7 +6275,7 @@ msgstr "Cargando DTF"
 msgid "Loading dust tokens..."
 msgstr "Cargando tokens residuales..."
 
-#: src/views/yield-dtf/governance/components/ProposalDetailPreview.tsx:90
+#: src/views/yield-dtf/governance/components/ProposalDetailPreview.tsx:91
 msgid "Loading execution details..."
 msgstr "Cargando detalles de ejecución..."
 
@@ -7100,6 +7135,14 @@ msgstr "Nuevo umbral de propuesta:"
 msgid "New redeem"
 msgstr "Nuevo Redeem"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:51
+msgid "New trading delay"
+msgstr "Nuevo retraso de operación"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:131
+msgid "New trading delay (s)"
+msgstr "Nuevo retraso de operación (s)"
+
 #: src/views/index-dtf/governance/components/proposal-preview/dtf-settings-preview.tsx:555
 msgid "New TVL fee:"
 msgstr "Nueva comisión de TVL:"
@@ -7441,6 +7484,7 @@ msgstr ""
 
 #: src/views/earn/components/position-balance.tsx:84
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ContractProposalDetails.tsx:103
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:113
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade3_4_0.tsx:66
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade4_2_0.tsx:67
 #: src/views/yield-dtf/settings/components/roles-view.tsx:42
@@ -9666,6 +9710,10 @@ msgstr "RSR en el contrato de staking (en staking y en el período de espera de 
 msgid "RSR in {delay} Cooldown"
 msgstr "RSR en enfriamiento de {delay}"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:70
+msgid "RSR is not registered"
+msgstr "RSR no está registrado"
+
 #: src/views/yield-dtf/overview/components/backing/backing-overview.tsx:112
 msgid "RSR staked"
 msgstr "RSR en staking"
@@ -10418,6 +10466,7 @@ msgstr "Especifica durante cuánto tiempo solo los lanzadores de subastas podrá
 msgid "Specify the expected price volatility for the auction. This will be used to set the price range for the auction."
 msgstr "Especifica la volatilidad de precio esperada para la subasta. Esto se usará para establecer el rango de precio de la subasta."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:45
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgradePreview4_2_0.tsx:38
 msgid "Spell"
 msgstr "Spell"
@@ -10721,6 +10770,10 @@ msgstr "¡Listo!"
 #~ msgid "suffix"
 #~ msgstr "sufijo"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:160
+msgid "Suggested: one full governance cycle plus one week ({suggestedTradingDelay}s)"
+msgstr "Sugerido: un ciclo completo de gobernanza más una semana ({suggestedTradingDelay}s)"
+
 #: src/views/home/components/protocol-metrics.tsx:58
 msgid "Sum of all assets held in Reserve smart contracts."
 msgstr "Suma de todos los activos mantenidos en los contratos inteligentes de Reserve."
@@ -10923,6 +10976,10 @@ msgstr "Los activos del basket vendidos por tu salida."
 msgid "The basket governance provides a Guardian role that can improve the safety of DTF holders and governors. Guardians have the ability to veto any basket proposal prior to execution. This role is mutable and can be changed by governance in the future."
 msgstr "La gobernanza de la cesta proporciona un rol de guardián que puede mejorar la seguridad de los titulares y gobernadores del DTF. Los guardianes tienen la capacidad de vetar cualquier propuesta de cesta antes de su ejecución. Este rol es mutable y la gobernanza puede modificarlo en el futuro."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:72
+msgid "The basket is not SOUND"
+msgstr "La cesta no está en estado SOUND"
+
 #: src/components/account/index.tsx:57
 msgid "The configured network \"{currentChain}\" is different from the wallet selected network \"{chainId}\"\". Change your network in the connected wallet."
 msgstr "El Network configurado \"{currentChain}\" es diferente del Network seleccionado en la Wallet \"{chainId}\". Cambia el Network en la Wallet conectada."
@@ -10946,6 +11003,14 @@ msgstr ""
 #: src/components/rtoken-setup/basket/EmergencyCollateral.tsx:160
 msgid "The diversity factor determines the amount of emergency collateral that will be deployed to the RToken basket in the case of a default."
 msgstr "El factor de diversidad determina la cantidad de colateral de emergencia que se desplegará en la cesta del RToken en caso de un impago."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:73
+msgid "The DTF is not fully collateralized"
+msgstr "El DTF no está totalmente colateralizado"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:64
+msgid "The DTF state could not be read. Reload the page to try again."
+msgstr "No se pudo leer el estado del DTF. Recarga la página para volver a intentarlo."
 
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/confirm-manual-deploy-button.tsx:171
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:167
@@ -11086,6 +11151,14 @@ msgstr ""
 msgid "The price impact of this transaction is too high. Please consider using a smaller amount or a different token."
 msgstr "El impacto en el precio de esta transacción es demasiado alto. Considera usar un monto menor o un token diferente."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:188
+msgid "The proposal also unregisters these deprecated assets, because the upgrade reverts while they are registered:"
+msgstr "La propuesta también da de baja estos activos obsoletos, porque la actualización revierte mientras están registrados:"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:165
+msgid "The proposal grants the OWNER role to the spell. The spell renounces it after casting."
+msgstr "La propuesta otorga el rol OWNER al spell. El spell renuncia a él después de lanzarse."
+
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:159
 msgid "The quote targets an unknown contract. Refresh the quote or use the manual deploy."
 msgstr "La cotización apunta a un contrato desconocido. Actualiza la cotización o usa el deploy manual."
@@ -11102,6 +11175,10 @@ msgstr "Pasó el plazo del rebalanceo. Si esta propuesta todavía no se ejecutó
 #: src/views/yield-dtf/issuance/components/issue/IssuanceInfo.tsx:186
 msgid "The redeem max charge is either {0}% of {1} supply or a lower bound of <0>{2}</0> {3}, whichever is the higher amount. If that exceeds the total supply, the limit is set to the total supply of {4}."
 msgstr "El cargo máximo de Redeem es el {0}% del suministro de {1} o un límite inferior de <0>{2}</0> {3}, el que sea mayor. Si eso supera el suministro total, el límite se fija en el suministro total de {4}."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:65
+msgid "The registered RSR asset is deprecated. Swap it for a supported RSR asset before the upgrade."
+msgstr "El activo de RSR registrado está obsoleto. Reemplázalo por un activo de RSR compatible antes de la actualización."
 
 #: src/views/home/components/highlighted-dtfs/transcript-copy.ts:11
 msgid "The Reserve AI Capacity & Neocloud DTF (NEOCLOUD) is a weighted basket of public, US-listed neocloud and AI data-center companies at the center of the AI buildout. Building an AI data center costs billions, so most companies that need AI computing rent it instead: a new industry of neoclouds and power-rich data-center operators raises the capital, secures the power, and rents out compute by the hour. The NEOCLOUD DTF gives you direct exposure to the companies turning capital, silicon, and electricity into the compute everyone needs: the GPU-cloud operators and the power-rich sites that host them. The basket is composed of companies with significant and growing revenue from AI compute demand, weighted by market capitalization with a 20% cap and a $10B minimum market cap, rebalanced quarterly. The NEOCLOUD DTF bundles Ondo Global Markets tokenized stocks, each of which represents an actual share held in a regulated US brokerage account."
@@ -11238,9 +11315,41 @@ msgstr ""
 "          establecer los parámetros de gobernanza\n"
 "          actualizar los contratos del sistema"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:82
+msgid "The trading delay cannot be longer than 1 year"
+msgstr "El retraso de operación no puede superar 1 año"
+
 #: src/views/home/components/uglycash-card.tsx:25
 msgid "The UGLYCASH Visa card"
 msgstr "La tarjeta Visa de UGLYCASH"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:81
+msgid "The upgrade can only keep or increase the trading delay (minimum {minTradingDelay}s)"
+msgstr "La actualización solo puede mantener o aumentar el retraso de operación (mínimo {minTradingDelay}s)"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:132
+msgid "The upgrade changes what the trading delay does. From 4.3.0 it only delays rebalancing after a basket change, and governance can skip it for its own basket changes. In practice it applies after a collateral default, and gives governance time to choose a better basket before the protocol starts to trade."
+msgstr "La actualización cambia lo que hace el retraso de operación. Desde la versión 4.3.0 solo retrasa el reequilibrio después de un cambio de cesta, y la gobernanza puede omitirlo en sus propios cambios de cesta. En la práctica se aplica después del default de un colateral, y da tiempo a la gobernanza para elegir una cesta mejor antes de que el protocolo empiece a operar."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:63
+msgid "The upgrade checks the assets that are registered now. Register or unregister assets in a separate proposal."
+msgstr "La actualización comprueba los activos que están registrados ahora. Registra o da de baja activos en una propuesta aparte."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:65
+#~ msgid "The upgrade needs a fully collateralized basket. Propose the basket change in a separate proposal."
+#~ msgstr "La actualización necesita una cesta totalmente colateralizada. Propón el cambio de cesta en una propuesta aparte."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:62
+msgid "The upgrade needs a fully collateralized basket. Propose the basket or backup change in a separate proposal."
+msgstr "La actualización necesita una cesta totalmente colateralizada. Propón el cambio de cesta o de respaldo en una propuesta aparte."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:218
+msgid "The upgrade reverts if an auction is open, the basket is not SOUND or the DTF is not fully collateralized when the proposal is executed."
+msgstr "La actualización revierte si hay una subasta abierta, la cesta no está en estado SOUND o el DTF no está totalmente colateralizado cuando se ejecuta la propuesta."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:206
+msgid "The upgrade would revert if it were executed now. Make sure this is solved before the proposal is executed:"
+msgstr "La actualización revertiría si se ejecutara ahora. Asegúrate de que esto esté resuelto antes de que se ejecute la propuesta:"
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:48
 msgid "The warmup period is how many seconds should pass after the basket regained the SOUND status before an RToken can be issued and/or a trade can be opened."
@@ -11815,8 +11924,12 @@ msgid "Trading delay"
 msgstr "Retraso de operaciones"
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:34
-msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity."
-msgstr "Retraso de operación: cuántos segundos deben transcurrir después de que la cesta haya cambiado, antes de que se abra una operación de reequilibrio. ¿Por qué importa? Para evitar pérdidas debidas a poca liquidez."
+msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. From 4.3.0 governance can skip it for its own basket changes, so it applies after a collateral default and gives governance time to choose a better basket."
+msgstr "Retraso de operación: cuántos segundos deben transcurrir después de que la cesta haya cambiado, antes de que se abra una operación de reequilibrio. Desde la versión 4.3.0 la gobernanza puede omitirlo en sus propios cambios de cesta, así que se aplica después del default de un colateral y da tiempo a la gobernanza para elegir una cesta mejor."
+
+#: src/components/rtoken-setup/token/BackingForm.tsx:34
+#~ msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity."
+#~ msgstr "Retraso de operación: cuántos segundos deben transcurrir después de que la cesta haya cambiado, antes de que se abra una operación de reequilibrio. ¿Por qué importa? Para evitar pérdidas debidas a poca liquidez."
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:32
 msgid "Trading delay (s)"

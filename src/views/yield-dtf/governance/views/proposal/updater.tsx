@@ -31,8 +31,13 @@ import {
   roleChangesAtom,
   spell3_4_0UpgradeAtom,
   spell4_2_0UpgradeAtom,
+  spell4_3_0UpgradeAtom,
   unregisterAssetsAtom,
 } from './atoms'
+import {
+  spell4_3_0BlockAtom,
+  spell4_3_0TradingDelayErrorAtom,
+} from './utils/spell-4-3-0'
 import RevenueRouterUpdater from './revenue-router-updater'
 import { revenueRouterChangesAtom } from './revenue-router-atoms'
 import useBackupChanges from './hooks/useBackupChanges'
@@ -118,7 +123,15 @@ export const ChangesUpdater = () => {
   const routerChanges = useAtomValue(revenueRouterChangesAtom)
 
   const hasUpgrades = !!Object.keys(contractUpgrades).length
-  const hasSpell = spell3_4_0Upgrade !== 'none' || spell4_2_0Upgrade !== 'none'
+  const spell4_3_0Upgrade = useAtomValue(spell4_3_0UpgradeAtom)
+  const spell4_3_0TradingDelayError = useAtomValue(
+    spell4_3_0TradingDelayErrorAtom
+  )
+  const spell4_3_0Block = useAtomValue(spell4_3_0BlockAtom)
+  const hasSpell =
+    spell3_4_0Upgrade !== 'none' ||
+    spell4_2_0Upgrade !== 'none' ||
+    spell4_3_0Upgrade !== 'none'
   const hasPauseIssuance = pauseIssuance !== 'none'
 
   // Valid listeners
@@ -182,6 +195,8 @@ export const ChangesUpdater = () => {
     } else {
       setValidState(
         !mandateError &&
+          !spell4_3_0TradingDelayError &&
+          !spell4_3_0Block &&
           routerChanges.valid &&
           (!isNewBasket || isBasketValid) &&
           isRevenueSplitValid &&
@@ -201,6 +216,8 @@ export const ChangesUpdater = () => {
     hasSpell,
     hasPauseIssuance,
     mandateError,
+    spell4_3_0TradingDelayError,
+    spell4_3_0Block,
     routerChanges,
   ])
 

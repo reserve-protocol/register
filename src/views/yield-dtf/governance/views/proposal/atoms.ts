@@ -19,6 +19,7 @@ import Main from 'abis/Main'
 import BrokerLegacy from 'abis/BrokerLegacy'
 import BasketHandler from 'abis/BasketHandler'
 import { RegisterAsset } from './hooks/useRegisterAssets'
+import type { Spell4_3_0Preflight } from './utils/spell-4-3-0'
 import { Address } from 'viem'
 import Governance from 'abis/Governance'
 import Timelock from 'abis/Timelock'
@@ -53,6 +54,11 @@ export const spell3_4_0UpgradeAtom = atomWithReset<
   'none' | 'spell1' | 'spell2'
 >('none')
 export const spell4_2_0UpgradeAtom = atomWithReset<'none' | 'spell'>('none')
+export const spell4_3_0UpgradeAtom = atomWithReset<'none' | 'spell'>('none')
+export const spell4_3_0TradingDelayAtom = atomWithReset('')
+export const spell4_3_0PreflightAtom = atomWithReset<
+  Spell4_3_0Preflight | 'error' | undefined
+>(undefined)
 
 export const unregisterAssetsAtom = atomWithReset<string[]>([])
 

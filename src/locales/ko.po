@@ -849,6 +849,10 @@ msgstr "30일 평균 {0} APY"
 msgid "4.2.0 Upgrade spell"
 msgstr "4.2.0 업그레이드 spell"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:92
+msgid "4.3.0 Upgrade spell"
+msgstr "4.3.0 업그레이드 spell"
+
 #: src/views/index-dtf/factsheet/components/performance-table.tsx:31
 msgid "6 Month"
 msgstr "6개월"
@@ -876,6 +880,10 @@ msgstr "{delay}일의 Unstake 지연 기간이 시작되며 리워드 적립이 
 #: src/views/home/components/register-about.tsx:34
 msgid "A Brief DTF Introduction"
 msgstr "DTF 간략 소개"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:66
+msgid "A deprecated asset is in the basket. Change the basket before the upgrade."
+msgstr "바스켓에 지원 중단된 자산이 있습니다. 업그레이드 전에 바스켓을 변경하세요."
 
 #: src/views/yield-dtf/auctions/components/About.tsx:56
 msgid "A good explainer for how Gnosis auctions work can be found"
@@ -912,6 +920,10 @@ msgstr "컨트랙트에 보유된 토큰의 총 가치를 기준으로 DTF가 �
 #: src/views/yield-dtf/deploy/components/TokenForm.tsx:68
 msgid "A re-weightable RToken can have its basket changed in terms of its target units (USD/ETH/BTC/etc…). This flexibility allows for the addition, removal, and update of target units in the basket via governance actions, and could result in drastic shifts in the $USD value of an RToken. RToken holders of re-weightable RTokens have fewer guarantees than holders of non-re-weightable RTokens. This option should only be used if an RToken must be re-weightable in order to accomplish its core goals."
 msgstr "재가중 가능한 RToken은 목표 단위(USD/ETH/BTC 등) 기준으로 바스켓을 변경할 수 있습니다. 이러한 유연성 덕분에 거버넌스 조치를 통해 바스켓의 목표 단위를 추가, 제거, 업데이트할 수 있으며, 이로 인해 RToken의 $USD 가치가 급격히 변동될 수 있습니다. 재가중 가능한 RToken의 보유자는 재가중 불가능한 RToken의 보유자보다 보장 사항이 적습니다. 이 옵션은 핵심 목표를 달성하기 위해 RToken이 반드시 재가중되어야 하는 경우에만 사용해야 합니다."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:67
+msgid "A registered asset is not approved for 4.3.0. Swap it or unregister it before the upgrade."
+msgstr "등록된 자산이 4.3.0용으로 승인되지 않았습니다. 업그레이드 전에 교체하거나 등록 해제하세요."
 
 #: src/views/index-dtf/deploy/steps/roles/roles-form.tsx:46
 #: src/views/index-dtf/governance/views/propose/views/propose-dtf-settings/components/sections/propose-dtf-roles.tsx:46
@@ -1423,6 +1435,10 @@ msgstr "수량:"
 #: src/views/index-dtf/auctions/views/rebalance/hooks/use-launch-preflight.ts:95
 msgid "An auction is already running for this rebalance"
 msgstr "이 리밸런싱에 이미 진행 중인 경매가 있습니다"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:71
+msgid "An auction is open"
+msgstr "진행 중인 경매가 있습니다"
 
 #: src/views/index-dtf/deploy/steps/basket/index.tsx:22
 msgid "An Index DTF is a tokenized basket of assets. Please add the tokens that will compose your index DTF basket at launch. The basket can be changed by governance in the future."
@@ -2439,6 +2455,7 @@ msgstr "캔들 차트"
 msgid "Card spends"
 msgstr "카드 결제"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:124
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade4_2_0.tsx:79
 msgid "Cast Spell"
 msgstr "Spell 시전"
@@ -2458,6 +2475,10 @@ msgstr "3.4.0 업그레이드 spell 시전 중"
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgradePreview4_2_0.tsx:32
 msgid "Casting 4.2.0 upgrade spell"
 msgstr "4.2.0 업그레이드 spell 시전 중"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:39
+msgid "Casting 4.3.0 upgrade spell"
+msgstr "4.3.0 업그레이드 spell 시전 중"
 
 #: src/views/index-dtf/deploy/components/toggle-group-with-custom.tsx:132
 msgid "Caution"
@@ -2566,6 +2587,10 @@ msgstr "유동성 확인 중..."
 msgid "Checking proposal type..."
 msgstr "제안 유형 확인 중..."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:172
+msgid "Checking the DTF state on-chain..."
+msgstr "온체인에서 DTF 상태를 확인하는 중..."
+
 #: src/views/index-dtf/governance/views/propose/basket/components/submit-proposal-button.tsx:118
 msgid "Checking trade allowlist..."
 msgstr "거래 허용 목록 확인 중..."
@@ -2602,6 +2627,10 @@ msgstr "Redemption 바스켓 선택"
 #: src/views/index-dtf/manage/components/manage-tags.tsx:51
 msgid "Choose tags..."
 msgstr "태그 선택..."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:79
+msgid "Choose the trading delay to set with the upgrade (minimum {minTradingDelay}s)"
+msgstr "업그레이드와 함께 설정할 거래 지연을 선택하세요 (최소 {minTradingDelay}초)"
 
 #: src/components/transactions/table/index.tsx:52
 #: src/views/explorer/components/filters/TransactionTypeFilter.tsx:16
@@ -3592,6 +3621,7 @@ msgid "Delay (in number of hours) since the proposal starts until voting ends."
 msgstr "제안이 시작된 시점부터 투표가 종료되기까지의 지연(시간 수)입니다."
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:33
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:137
 msgid "Delay in seconds"
 msgstr "지연 시간(초)"
 
@@ -3722,6 +3752,10 @@ msgstr "입금"
 #: src/views/index-dtf/auctions/legacy/components/launch-trade-button.tsx:16
 msgid "DEPRECATED"
 msgstr "DEPRECATED"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:61
+msgid "Deprecated assets to unregister"
+msgstr "등록 해제할 지원 중단 자산"
 
 #: src/components/governance/proposal-description-form.tsx:74
 #: src/views/index-dtf/governance/views/proposal/components/proposal-detail-content.tsx:15
@@ -5947,6 +5981,7 @@ msgid "Invalid minimum range "
 msgstr "유효하지 않은 최소 범위 "
 
 #: src/components/field/index.tsx:37
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:80
 msgid "Invalid number"
 msgstr "유효하지 않은 숫자"
 
@@ -6240,7 +6275,7 @@ msgstr "DTF 로딩 중"
 msgid "Loading dust tokens..."
 msgstr "더스트 토큰 불러오는 중..."
 
-#: src/views/yield-dtf/governance/components/ProposalDetailPreview.tsx:90
+#: src/views/yield-dtf/governance/components/ProposalDetailPreview.tsx:91
 msgid "Loading execution details..."
 msgstr "실행 세부 정보 로딩 중..."
 
@@ -7100,6 +7135,14 @@ msgstr "새 제안 임계값:"
 msgid "New redeem"
 msgstr "새 Redeem"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:51
+msgid "New trading delay"
+msgstr "새 거래 지연"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:131
+msgid "New trading delay (s)"
+msgstr "새 거래 지연 (초)"
+
 #: src/views/index-dtf/governance/components/proposal-preview/dtf-settings-preview.tsx:555
 msgid "New TVL fee:"
 msgstr "새 TVL 수수료:"
@@ -7441,6 +7484,7 @@ msgstr ""
 
 #: src/views/earn/components/position-balance.tsx:84
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ContractProposalDetails.tsx:103
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:113
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade3_4_0.tsx:66
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade4_2_0.tsx:67
 #: src/views/yield-dtf/settings/components/roles-view.tsx:42
@@ -9666,6 +9710,10 @@ msgstr "스테이킹 컨트랙트가 보유한 RSR(스테이킹 중 및 언스�
 msgid "RSR in {delay} Cooldown"
 msgstr "{delay} 쿨다운 중인 RSR"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:70
+msgid "RSR is not registered"
+msgstr "RSR이 등록되어 있지 않습니다"
+
 #: src/views/yield-dtf/overview/components/backing/backing-overview.tsx:112
 msgid "RSR staked"
 msgstr "스테이킹된 RSR"
@@ -10418,6 +10466,7 @@ msgstr "경매 실행자만 경매를 시작할 수 있는 기간을 지정합�
 msgid "Specify the expected price volatility for the auction. This will be used to set the price range for the auction."
 msgstr "경매의 예상 가격 변동성을 지정합니다. 이 값은 경매의 가격 범위를 설정하는 데 사용됩니다."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:45
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgradePreview4_2_0.tsx:38
 msgid "Spell"
 msgstr "Spell"
@@ -10721,6 +10770,10 @@ msgstr "성공!"
 #~ msgid "suffix"
 #~ msgstr "접미사"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:160
+msgid "Suggested: one full governance cycle plus one week ({suggestedTradingDelay}s)"
+msgstr "권장: 전체 거버넌스 주기 1회에 1주를 더한 값 ({suggestedTradingDelay}초)"
+
 #: src/views/home/components/protocol-metrics.tsx:58
 msgid "Sum of all assets held in Reserve smart contracts."
 msgstr "Reserve 스마트 컨트랙트에 보유된 모든 자산의 합계입니다."
@@ -10923,6 +10976,10 @@ msgstr "출력을 위해 매도한 바스켓 자산입니다."
 msgid "The basket governance provides a Guardian role that can improve the safety of DTF holders and governors. Guardians have the ability to veto any basket proposal prior to execution. This role is mutable and can be changed by governance in the future."
 msgstr "바스켓 거버넌스는 DTF 보유자와 거버너의 안전성을 높일 수 있는 가디언 역할을 제공합니다. 가디언은 실행 전 모든 바스켓 제안을 거부할 수 있는 권한을 가집니다. 이 역할은 변경 가능하며 향후 거버넌스를 통해 변경될 수 있습니다."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:72
+msgid "The basket is not SOUND"
+msgstr "바스켓이 SOUND 상태가 아닙니다"
+
 #: src/components/account/index.tsx:57
 msgid "The configured network \"{currentChain}\" is different from the wallet selected network \"{chainId}\"\". Change your network in the connected wallet."
 msgstr "설정된 Network \"{currentChain}\"이(가) Wallet에서 선택한 Network \"{chainId}\"와(과) 다릅니다. 연결된 Wallet에서 Network를 변경하세요."
@@ -10946,6 +11003,14 @@ msgstr ""
 #: src/components/rtoken-setup/basket/EmergencyCollateral.tsx:160
 msgid "The diversity factor determines the amount of emergency collateral that will be deployed to the RToken basket in the case of a default."
 msgstr "다양성 계수는 디폴트 발생 시 RToken 바스켓에 배포될 비상 담보의 양을 결정합니다."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:73
+msgid "The DTF is not fully collateralized"
+msgstr "DTF가 완전히 담보화되어 있지 않습니다"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:64
+msgid "The DTF state could not be read. Reload the page to try again."
+msgstr "DTF 상태를 읽을 수 없습니다. 페이지를 새로고침하여 다시 시도하세요."
 
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/confirm-manual-deploy-button.tsx:171
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:167
@@ -11086,6 +11151,14 @@ msgstr ""
 msgid "The price impact of this transaction is too high. Please consider using a smaller amount or a different token."
 msgstr "이 트랜잭션의 가격 영향이 너무 큽니다. 더 적은 금액 또는 다른 토큰 사용을 고려하세요."
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:188
+msgid "The proposal also unregisters these deprecated assets, because the upgrade reverts while they are registered:"
+msgstr "이 자산들이 등록되어 있는 동안에는 업그레이드가 리버트되므로, 이 제안은 다음의 지원 중단된 자산도 함께 등록 해제합니다:"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:165
+msgid "The proposal grants the OWNER role to the spell. The spell renounces it after casting."
+msgstr "이 제안은 spell에 OWNER 역할을 부여합니다. spell은 시전 후 해당 역할을 포기합니다."
+
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:159
 msgid "The quote targets an unknown contract. Refresh the quote or use the manual deploy."
 msgstr "견적이 알 수 없는 컨트랙트를 대상으로 합니다. 견적을 새로 고치거나 수동 배포를 사용하세요."
@@ -11102,6 +11175,10 @@ msgstr "리밸런싱 기한이 지났습니다. 이 제안이 아직 실행되�
 #: src/views/yield-dtf/issuance/components/issue/IssuanceInfo.tsx:186
 msgid "The redeem max charge is either {0}% of {1} supply or a lower bound of <0>{2}</0> {3}, whichever is the higher amount. If that exceeds the total supply, the limit is set to the total supply of {4}."
 msgstr "Redeem 최대 한도는 {1} 공급량의 {0}% 또는 하한선 <0>{2}</0> {3} 중 더 큰 금액입니다. 이 값이 총 공급량을 초과하면 한도는 {4}의 총 공급량으로 설정됩니다."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:65
+msgid "The registered RSR asset is deprecated. Swap it for a supported RSR asset before the upgrade."
+msgstr "등록된 RSR 자산은 지원 중단되었습니다. 업그레이드 전에 지원되는 RSR 자산으로 교체하세요."
 
 #: src/views/home/components/highlighted-dtfs/transcript-copy.ts:11
 msgid "The Reserve AI Capacity & Neocloud DTF (NEOCLOUD) is a weighted basket of public, US-listed neocloud and AI data-center companies at the center of the AI buildout. Building an AI data center costs billions, so most companies that need AI computing rent it instead: a new industry of neoclouds and power-rich data-center operators raises the capital, secures the power, and rents out compute by the hour. The NEOCLOUD DTF gives you direct exposure to the companies turning capital, silicon, and electricity into the compute everyone needs: the GPU-cloud operators and the power-rich sites that host them. The basket is composed of companies with significant and growing revenue from AI compute demand, weighted by market capitalization with a 20% cap and a $10B minimum market cap, rebalanced quarterly. The NEOCLOUD DTF bundles Ondo Global Markets tokenized stocks, each of which represents an actual share held in a regulated US brokerage account."
@@ -11238,9 +11315,41 @@ msgstr ""
 "          거버넌스 파라미터 설정\n"
 "          시스템 컨트랙트 업그레이드"
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:82
+msgid "The trading delay cannot be longer than 1 year"
+msgstr "거래 지연은 1년을 초과할 수 없습니다"
+
 #: src/views/home/components/uglycash-card.tsx:25
 msgid "The UGLYCASH Visa card"
 msgstr "UGLYCASH Visa 카드"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:81
+msgid "The upgrade can only keep or increase the trading delay (minimum {minTradingDelay}s)"
+msgstr "업그레이드는 거래 지연을 유지하거나 늘릴 수만 있습니다 (최소 {minTradingDelay}초)"
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:132
+msgid "The upgrade changes what the trading delay does. From 4.3.0 it only delays rebalancing after a basket change, and governance can skip it for its own basket changes. In practice it applies after a collateral default, and gives governance time to choose a better basket before the protocol starts to trade."
+msgstr "이 업그레이드는 거래 지연의 역할을 변경합니다. 4.3.0부터 거래 지연은 바스켓 변경 후의 리밸런싱만 지연시키며, 거버넌스는 자체 바스켓 변경에 대해 이를 건너뛸 수 있습니다. 실제로는 담보 디폴트 이후에 적용되며, 프로토콜이 거래를 시작하기 전에 거버넌스가 더 나은 바스켓을 선택할 시간을 줍니다."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:63
+msgid "The upgrade checks the assets that are registered now. Register or unregister assets in a separate proposal."
+msgstr "업그레이드는 현재 등록된 자산을 확인합니다. 자산 등록 또는 등록 해제는 별도의 제안으로 제출하세요."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:65
+#~ msgid "The upgrade needs a fully collateralized basket. Propose the basket change in a separate proposal."
+#~ msgstr "업그레이드에는 완전히 담보화된 바스켓이 필요합니다. 바스켓 변경은 별도의 제안으로 제출하세요."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:62
+msgid "The upgrade needs a fully collateralized basket. Propose the basket or backup change in a separate proposal."
+msgstr "업그레이드에는 완전히 담보화된 바스켓이 필요합니다. 바스켓 또는 백업 변경은 별도의 제안으로 제출하세요."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:218
+msgid "The upgrade reverts if an auction is open, the basket is not SOUND or the DTF is not fully collateralized when the proposal is executed."
+msgstr "제안이 실행될 때 진행 중인 경매가 있거나 바스켓이 SOUND 상태가 아니거나 DTF가 완전히 담보화되어 있지 않은 경우 업그레이드는 리버트됩니다."
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:206
+msgid "The upgrade would revert if it were executed now. Make sure this is solved before the proposal is executed:"
+msgstr "지금 실행하면 업그레이드가 리버트됩니다. 제안이 실행되기 전에 다음 문제가 해결되었는지 확인하세요:"
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:48
 msgid "The warmup period is how many seconds should pass after the basket regained the SOUND status before an RToken can be issued and/or a trade can be opened."
@@ -11815,8 +11924,12 @@ msgid "Trading delay"
 msgstr "거래 지연"
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:34
-msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity."
-msgstr "거래 지연 - 바스켓이 변경된 후 리밸런싱 거래가 개시되기까지 경과해야 하는 시간(초)입니다. 왜 중요할까요? 낮은 유동성으로 인한 손실을 방지하기 위해서입니다."
+msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. From 4.3.0 governance can skip it for its own basket changes, so it applies after a collateral default and gives governance time to choose a better basket."
+msgstr "거래 지연 - 바스켓이 변경된 후 리밸런싱 거래가 개시되기까지 경과해야 하는 시간(초)입니다. 4.3.0부터 거버넌스는 자체 바스켓 변경에 대해 이를 건너뛸 수 있으므로, 담보 디폴트 이후에 적용되어 거버넌스가 더 나은 바스켓을 선택할 시간을 줍니다."
+
+#: src/components/rtoken-setup/token/BackingForm.tsx:34
+#~ msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity."
+#~ msgstr "거래 지연 - 바스켓이 변경된 후 리밸런싱 거래가 개시되기까지 경과해야 하는 시간(초)입니다. 왜 중요할까요? 낮은 유동성으로 인한 손실을 방지하기 위해서입니다."
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:32
 msgid "Trading delay (s)"

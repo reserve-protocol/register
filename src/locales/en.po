@@ -849,6 +849,10 @@ msgstr ""
 msgid "4.2.0 Upgrade spell"
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:92
+msgid "4.3.0 Upgrade spell"
+msgstr ""
+
 #: src/views/index-dtf/factsheet/components/performance-table.tsx:31
 msgid "6 Month"
 msgstr ""
@@ -875,6 +879,10 @@ msgstr ""
 
 #: src/views/home/components/register-about.tsx:34
 msgid "A Brief DTF Introduction"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:66
+msgid "A deprecated asset is in the basket. Change the basket before the upgrade."
 msgstr ""
 
 #: src/views/yield-dtf/auctions/components/About.tsx:56
@@ -911,6 +919,10 @@ msgstr ""
 
 #: src/views/yield-dtf/deploy/components/TokenForm.tsx:68
 msgid "A re-weightable RToken can have its basket changed in terms of its target units (USD/ETH/BTC/etc…). This flexibility allows for the addition, removal, and update of target units in the basket via governance actions, and could result in drastic shifts in the $USD value of an RToken. RToken holders of re-weightable RTokens have fewer guarantees than holders of non-re-weightable RTokens. This option should only be used if an RToken must be re-weightable in order to accomplish its core goals."
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:67
+msgid "A registered asset is not approved for 4.3.0. Swap it or unregister it before the upgrade."
 msgstr ""
 
 #: src/views/index-dtf/deploy/steps/roles/roles-form.tsx:46
@@ -1422,6 +1434,10 @@ msgstr ""
 
 #: src/views/index-dtf/auctions/views/rebalance/hooks/use-launch-preflight.ts:95
 msgid "An auction is already running for this rebalance"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:71
+msgid "An auction is open"
 msgstr ""
 
 #: src/views/index-dtf/deploy/steps/basket/index.tsx:22
@@ -2439,6 +2455,7 @@ msgstr ""
 msgid "Card spends"
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:124
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade4_2_0.tsx:79
 msgid "Cast Spell"
 msgstr ""
@@ -2457,6 +2474,10 @@ msgstr ""
 
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgradePreview4_2_0.tsx:32
 msgid "Casting 4.2.0 upgrade spell"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:39
+msgid "Casting 4.3.0 upgrade spell"
 msgstr ""
 
 #: src/views/index-dtf/deploy/components/toggle-group-with-custom.tsx:132
@@ -2566,6 +2587,10 @@ msgstr ""
 msgid "Checking proposal type..."
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:172
+msgid "Checking the DTF state on-chain..."
+msgstr ""
+
 #: src/views/index-dtf/governance/views/propose/basket/components/submit-proposal-button.tsx:118
 msgid "Checking trade allowlist..."
 msgstr ""
@@ -2601,6 +2626,10 @@ msgstr ""
 
 #: src/views/index-dtf/manage/components/manage-tags.tsx:51
 msgid "Choose tags..."
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:79
+msgid "Choose the trading delay to set with the upgrade (minimum {minTradingDelay}s)"
 msgstr ""
 
 #: src/components/transactions/table/index.tsx:52
@@ -3592,6 +3621,7 @@ msgid "Delay (in number of hours) since the proposal starts until voting ends."
 msgstr ""
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:33
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:137
 msgid "Delay in seconds"
 msgstr ""
 
@@ -3721,6 +3751,10 @@ msgstr ""
 
 #: src/views/index-dtf/auctions/legacy/components/launch-trade-button.tsx:16
 msgid "DEPRECATED"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:61
+msgid "Deprecated assets to unregister"
 msgstr ""
 
 #: src/components/governance/proposal-description-form.tsx:74
@@ -5947,6 +5981,7 @@ msgid "Invalid minimum range "
 msgstr ""
 
 #: src/components/field/index.tsx:37
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:80
 msgid "Invalid number"
 msgstr ""
 
@@ -6240,7 +6275,7 @@ msgstr ""
 msgid "Loading dust tokens..."
 msgstr ""
 
-#: src/views/yield-dtf/governance/components/ProposalDetailPreview.tsx:90
+#: src/views/yield-dtf/governance/components/ProposalDetailPreview.tsx:91
 msgid "Loading execution details..."
 msgstr ""
 
@@ -7100,6 +7135,14 @@ msgstr ""
 msgid "New redeem"
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:51
+msgid "New trading delay"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:131
+msgid "New trading delay (s)"
+msgstr ""
+
 #: src/views/index-dtf/governance/components/proposal-preview/dtf-settings-preview.tsx:555
 msgid "New TVL fee:"
 msgstr ""
@@ -7441,6 +7484,7 @@ msgstr ""
 
 #: src/views/earn/components/position-balance.tsx:84
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ContractProposalDetails.tsx:103
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:113
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade3_4_0.tsx:66
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgrade4_2_0.tsx:67
 #: src/views/yield-dtf/settings/components/roles-view.tsx:42
@@ -9666,6 +9710,10 @@ msgstr ""
 msgid "RSR in {delay} Cooldown"
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:70
+msgid "RSR is not registered"
+msgstr ""
+
 #: src/views/yield-dtf/overview/components/backing/backing-overview.tsx:112
 msgid "RSR staked"
 msgstr ""
@@ -10418,6 +10466,7 @@ msgstr ""
 msgid "Specify the expected price volatility for the auction. This will be used to set the price range for the auction."
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-preview-4-3-0.tsx:45
 #: src/views/yield-dtf/governance/views/proposal/components/SpellUpgradePreview4_2_0.tsx:38
 msgid "Spell"
 msgstr ""
@@ -10721,6 +10770,10 @@ msgstr ""
 #~ msgid "suffix"
 #~ msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:160
+msgid "Suggested: one full governance cycle plus one week ({suggestedTradingDelay}s)"
+msgstr ""
+
 #: src/views/home/components/protocol-metrics.tsx:58
 msgid "Sum of all assets held in Reserve smart contracts."
 msgstr ""
@@ -10923,6 +10976,10 @@ msgstr ""
 msgid "The basket governance provides a Guardian role that can improve the safety of DTF holders and governors. Guardians have the ability to veto any basket proposal prior to execution. This role is mutable and can be changed by governance in the future."
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:72
+msgid "The basket is not SOUND"
+msgstr ""
+
 #: src/components/account/index.tsx:57
 msgid "The configured network \"{currentChain}\" is different from the wallet selected network \"{chainId}\"\". Change your network in the connected wallet."
 msgstr ""
@@ -10945,6 +11002,14 @@ msgstr ""
 
 #: src/components/rtoken-setup/basket/EmergencyCollateral.tsx:160
 msgid "The diversity factor determines the amount of emergency collateral that will be deployed to the RToken basket in the case of a default."
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:73
+msgid "The DTF is not fully collateralized"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:64
+msgid "The DTF state could not be read. Reload the page to try again."
 msgstr ""
 
 #: src/views/index-dtf/deploy/steps/confirm-deploy/manual/components/confirm-manual-deploy-button.tsx:171
@@ -11086,6 +11151,14 @@ msgstr ""
 msgid "The price impact of this transaction is too high. Please consider using a smaller amount or a different token."
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:188
+msgid "The proposal also unregisters these deprecated assets, because the upgrade reverts while they are registered:"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:165
+msgid "The proposal grants the OWNER role to the spell. The spell renounces it after casting."
+msgstr ""
+
 #: src/views/index-dtf/deploy/steps/confirm-deploy/simple/simple-deploy-button.tsx:159
 msgid "The quote targets an unknown contract. Refresh the quote or use the manual deploy."
 msgstr ""
@@ -11101,6 +11174,10 @@ msgstr ""
 #. placeholder {4}: rToken?.symbol
 #: src/views/yield-dtf/issuance/components/issue/IssuanceInfo.tsx:186
 msgid "The redeem max charge is either {0}% of {1} supply or a lower bound of <0>{2}</0> {3}, whichever is the higher amount. If that exceeds the total supply, the limit is set to the total supply of {4}."
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:65
+msgid "The registered RSR asset is deprecated. Swap it for a supported RSR asset before the upgrade."
 msgstr ""
 
 #: src/views/home/components/highlighted-dtfs/transcript-copy.ts:11
@@ -11227,8 +11304,40 @@ msgid ""
 "          upgrade system contracts"
 msgstr ""
 
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:82
+msgid "The trading delay cannot be longer than 1 year"
+msgstr ""
+
 #: src/views/home/components/uglycash-card.tsx:25
 msgid "The UGLYCASH Visa card"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:81
+msgid "The upgrade can only keep or increase the trading delay (minimum {minTradingDelay}s)"
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:132
+msgid "The upgrade changes what the trading delay does. From 4.3.0 it only delays rebalancing after a basket change, and governance can skip it for its own basket changes. In practice it applies after a collateral default, and gives governance time to choose a better basket before the protocol starts to trade."
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:63
+msgid "The upgrade checks the assets that are registered now. Register or unregister assets in a separate proposal."
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:65
+#~ msgid "The upgrade needs a fully collateralized basket. Propose the basket change in a separate proposal."
+#~ msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:62
+msgid "The upgrade needs a fully collateralized basket. Propose the basket or backup change in a separate proposal."
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:218
+msgid "The upgrade reverts if an auction is open, the basket is not SOUND or the DTF is not fully collateralized when the proposal is executed."
+msgstr ""
+
+#: src/views/yield-dtf/governance/views/proposal/components/spell-upgrade-4-3-0.tsx:206
+msgid "The upgrade would revert if it were executed now. Make sure this is solved before the proposal is executed:"
 msgstr ""
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:48
@@ -11804,8 +11913,12 @@ msgid "Trading delay"
 msgstr ""
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:34
-msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity."
+msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. From 4.3.0 governance can skip it for its own basket changes, so it applies after a collateral default and gives governance time to choose a better basket."
 msgstr ""
+
+#: src/components/rtoken-setup/token/BackingForm.tsx:34
+#~ msgid "Trading delay - how many seconds should pass after the basket has been changed, before a rebalancing trade is opened. Why does this matter? To avoid losses due to poor liquidity."
+#~ msgstr ""
 
 #: src/components/rtoken-setup/token/BackingForm.tsx:32
 msgid "Trading delay (s)"
