@@ -7,6 +7,7 @@ import { Trans, useLingui } from '@lingui/react/macro'
 import { useAtomValue } from 'jotai'
 import {
   ArrowUpRight,
+  CalendarClock,
   CheckCircle,
   Circle,
   Clock,
@@ -174,6 +175,28 @@ export const TimelineItemVotingPeriod = () => {
       showProgress={enabled && inProgress}
       progress={(duration > 0 ? elapsed / duration : 0) * 100}
       enabled={enabled}
+    />
+  )
+}
+
+export const TimelineItemVotingExtended = () => {
+  const proposal = useAtomValue(proposalDetailAtom)
+  const originalVoteEnd = proposal?.originalVoteEnd
+
+  if (!originalVoteEnd) return null
+
+  const originalEnd = formatDate(originalVoteEnd * 1000)
+
+  return (
+    <TimelineItem
+      icon={<CalendarClock size={18} />}
+      title={
+        <span data-testid="proposal-voting-extended">
+          <Trans>Voting extended</Trans>
+        </span>
+      }
+      surtitle={<Trans>Quorum reached late</Trans>}
+      subtitle={<Trans>Originally {originalEnd}</Trans>}
     />
   )
 }
@@ -387,6 +410,7 @@ const ProposalDetailTimeline = () => {
             <TimelineItemCreated />
             <TimelineItemVotingDelay />
             <TimelineItemVotingPeriod />
+            <TimelineItemVotingExtended />
             <TimelineItemVotingPeriodEnds />
             <TimelineItemVotingResult />
             <TimelineItemQueued />

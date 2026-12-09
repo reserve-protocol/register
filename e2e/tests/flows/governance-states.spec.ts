@@ -15,6 +15,7 @@ import type { BoundaryRequest } from '../../helpers/requests'
 //   - DEFEATED           -> clock after voteEnd + against > for (vote totals)
 //   - QUORUM_NOT_REACHED -> clock after voteEnd + for wins but misses quorum
 //   - EXECUTED           -> raw state EXECUTED + execution fields set
+//   - ACTIVE (extended)  -> voteEnd moved forward + originalVoteEnd, clock between them
 // No wallet needed — states and their CTAs render for a disconnected visitor.
 
 const DTF_ADDRESS = '0x4dA9A0f397dB1397902070f93a4D6ddBC0E0E6e8' // base/lcap
@@ -135,6 +136,45 @@ test('ended proposal with more against votes derives DEFEATED', async ({
   await expect(page.getByTestId('proposal-vote-btn')).toHaveCount(0)
   await expect(page.getByTestId('proposal-queue-btn')).toHaveCount(0)
   await expect(page.getByTestId('proposal-execute-btn')).toHaveCount(0)
+})
+
+test('proposal extended for a late quorum stays active past its original end', async ({
+  page,
+  overrides,
+  boundaryRequests,
+}) => {
+  const proposal = loadProposal()
+  const originalEnd = Number(proposal.voteEnd)
+  const extended = {
+    state: 'ACTIVE',
+    voteEnd: String(originalEnd + 172_800),
+    originalVoteEnd: proposal.voteEnd,
+  }
+
+  overrides.subgraph(
+    { operationName: 'GetIndexDtfProposal', variables: { proposalId: PROPOSAL_ID } },
+    proposalDetailOverlay(extended)
+  )
+  // An active proposal overlays the voting snapshot onto the detail.
+  overrides.subgraph(
+    {
+      operationName: 'GetIndexDtfProposalVotingSnapshot',
+      variables: { proposalId: PROPOSAL_ID },
+    },
+    { proposal: { ...loadEnrichedProposal(PROPOSAL_ID)!.proposal, ...extended } }
+  )
+  await freezeTime(page, originalEnd + 3_600)
+
+  await page.goto(dtfPath(dtf, `governance/proposal/${PROPOSAL_ID}`))
+
+  await settleProposal(page, boundaryRequests)
+
+  await expect(page.getByTestId('proposal-voting-extended')).toBeVisible()
+
+  // Still voting: no result yet and nothing to queue.
+  await expect(page.getByTestId('proposal-vote-btn')).toBeVisible()
+  await expect(page.getByTestId('proposal-result-succeeded')).toHaveCount(0)
+  await expect(page.getByTestId('proposal-queue-btn')).toHaveCount(0)
 })
 
 test('ended proposal below quorum derives QUORUM_NOT_REACHED', async ({
