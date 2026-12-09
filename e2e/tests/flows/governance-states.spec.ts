@@ -1,6 +1,7 @@
 import { maxUint256 } from 'viem'
 import { expect, test } from '../../fixtures/base'
 import { advanceTime, freezeTime, proposalTime } from '../../helpers/clock'
+import { expectStablePosition } from '../../harness/lifecycle'
 import { dtfPath, findDtfByAddress } from '../../helpers/registry'
 import { loadSnapshot } from '../../helpers/snapshots'
 import { loadEnrichedProposal } from '../../helpers/subgraph'
@@ -138,14 +139,13 @@ test('ended proposal with more against votes derives DEFEATED', async ({
   await expect(page.getByTestId('proposal-execute-btn')).toHaveCount(0)
 })
 
-test('proposal extended for a late quorum stays active past its original end', async ({
+test('proposal extended for a late quorum stays active past its original end @mobile', async ({
   page,
   overrides,
-  boundaryRequests,
 }) => {
   const proposal = loadProposal()
   const originalEnd = Number(proposal.voteEnd)
-  const extended = {
+  const extension = {
     state: 'ACTIVE',
     voteEnd: String(originalEnd + 172_800),
     originalVoteEnd: proposal.voteEnd,
@@ -153,7 +153,7 @@ test('proposal extended for a late quorum stays active past its original end', a
 
   overrides.subgraph(
     { operationName: 'GetIndexDtfProposal', variables: { proposalId: PROPOSAL_ID } },
-    proposalDetailOverlay(extended)
+    proposalDetailOverlay(extension)
   )
   // An active proposal overlays the voting snapshot onto the detail.
   overrides.subgraph(
@@ -161,15 +161,40 @@ test('proposal extended for a late quorum stays active past its original end', a
       operationName: 'GetIndexDtfProposalVotingSnapshot',
       variables: { proposalId: PROPOSAL_ID },
     },
-    { proposal: { ...loadEnrichedProposal(PROPOSAL_ID)!.proposal, ...extended } }
+    { proposal: { ...loadEnrichedProposal(PROPOSAL_ID)!.proposal, ...extension } }
   )
+  const detailHold = overrides.holds.add({
+    boundary: 'subgraph',
+    operationName: 'GetIndexDtfProposal',
+  })
+  const snapshotHold = overrides.holds.add({
+    boundary: 'subgraph',
+    operationName: 'GetIndexDtfProposalVotingSnapshot',
+  })
   await freezeTime(page, originalEnd + 3_600)
 
   await page.goto(dtfPath(dtf, `governance/proposal/${PROPOSAL_ID}`))
 
-  await settleProposal(page, boundaryRequests)
+  const extended = page.getByTestId('proposal-voting-extended')
 
-  await expect(page.getByTestId('proposal-voting-extended')).toBeVisible()
+  // L1: the detail is parked, so the timeline is a skeleton without the step.
+  await advanceTime(page, 5_000)
+  await expect.poll(() => detailHold.hits).toBeGreaterThan(0)
+  await expect(page.getByTestId('proposal-timeline-skeleton')).toBeVisible()
+  await expect(extended).toHaveCount(0)
+
+  // L2: the detail resolves while the voting snapshot is still parked.
+  detailHold.release()
+  await advanceTime(page, 5_000)
+  await expect(extended).toBeVisible()
+  await expect.poll(() => snapshotHold.hits).toBeGreaterThan(0)
+
+  // L3: the snapshot keeps the extension and does not move the step.
+  await expectStablePosition(extended, async () => {
+    snapshotHold.release()
+    await advanceTime(page, 5_000)
+  })
+  await expect(extended).toBeVisible()
 
   // Still voting: no result yet and nothing to queue.
   await expect(page.getByTestId('proposal-vote-btn')).toBeVisible()
