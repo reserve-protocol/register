@@ -1,6 +1,7 @@
 import { maxUint256 } from 'viem'
 import { expect, test } from '../../fixtures/base'
 import { advanceTime, freezeTime, proposalTime } from '../../helpers/clock'
+import { expectStablePosition } from '../../harness/lifecycle'
 import { dtfPath, findDtfByAddress } from '../../helpers/registry'
 import { loadSnapshot } from '../../helpers/snapshots'
 import { loadEnrichedProposal } from '../../helpers/subgraph'
@@ -15,6 +16,7 @@ import type { BoundaryRequest } from '../../helpers/requests'
 //   - DEFEATED           -> clock after voteEnd + against > for (vote totals)
 //   - QUORUM_NOT_REACHED -> clock after voteEnd + for wins but misses quorum
 //   - EXECUTED           -> raw state EXECUTED + execution fields set
+//   - ACTIVE (extended)  -> voteEnd moved forward + originalVoteEnd, clock between them
 // No wallet needed — states and their CTAs render for a disconnected visitor.
 
 const DTF_ADDRESS = '0x4dA9A0f397dB1397902070f93a4D6ddBC0E0E6e8' // base/lcap
@@ -135,6 +137,69 @@ test('ended proposal with more against votes derives DEFEATED', async ({
   await expect(page.getByTestId('proposal-vote-btn')).toHaveCount(0)
   await expect(page.getByTestId('proposal-queue-btn')).toHaveCount(0)
   await expect(page.getByTestId('proposal-execute-btn')).toHaveCount(0)
+})
+
+test('proposal extended for a late quorum stays active past its original end @mobile', async ({
+  page,
+  overrides,
+}) => {
+  const proposal = loadProposal()
+  const originalEnd = Number(proposal.voteEnd)
+  const extension = {
+    state: 'ACTIVE',
+    voteEnd: String(originalEnd + 172_800),
+    originalVoteEnd: proposal.voteEnd,
+  }
+
+  overrides.subgraph(
+    { operationName: 'GetIndexDtfProposal', variables: { proposalId: PROPOSAL_ID } },
+    proposalDetailOverlay(extension)
+  )
+  // An active proposal overlays the voting snapshot onto the detail.
+  overrides.subgraph(
+    {
+      operationName: 'GetIndexDtfProposalVotingSnapshot',
+      variables: { proposalId: PROPOSAL_ID },
+    },
+    { proposal: { ...loadEnrichedProposal(PROPOSAL_ID)!.proposal, ...extension } }
+  )
+  const detailHold = overrides.holds.add({
+    boundary: 'subgraph',
+    operationName: 'GetIndexDtfProposal',
+  })
+  const snapshotHold = overrides.holds.add({
+    boundary: 'subgraph',
+    operationName: 'GetIndexDtfProposalVotingSnapshot',
+  })
+  await freezeTime(page, originalEnd + 3_600)
+
+  await page.goto(dtfPath(dtf, `governance/proposal/${PROPOSAL_ID}`))
+
+  const extended = page.getByTestId('proposal-voting-extended')
+
+  // L1: the detail is parked, so the timeline is a skeleton without the step.
+  await advanceTime(page, 5_000)
+  await expect.poll(() => detailHold.hits).toBeGreaterThan(0)
+  await expect(page.getByTestId('proposal-timeline-skeleton')).toBeVisible()
+  await expect(extended).toHaveCount(0)
+
+  // L2: the detail resolves while the voting snapshot is still parked.
+  detailHold.release()
+  await advanceTime(page, 5_000)
+  await expect(extended).toBeVisible()
+  await expect.poll(() => snapshotHold.hits).toBeGreaterThan(0)
+
+  // L3: the snapshot keeps the extension and does not move the step.
+  await expectStablePosition(extended, async () => {
+    snapshotHold.release()
+    await advanceTime(page, 5_000)
+  })
+  await expect(extended).toBeVisible()
+
+  // Still voting: no result yet and nothing to queue.
+  await expect(page.getByTestId('proposal-vote-btn')).toBeVisible()
+  await expect(page.getByTestId('proposal-result-succeeded')).toHaveCount(0)
+  await expect(page.getByTestId('proposal-queue-btn')).toHaveCount(0)
 })
 
 test('ended proposal below quorum derives QUORUM_NOT_REACHED', async ({
