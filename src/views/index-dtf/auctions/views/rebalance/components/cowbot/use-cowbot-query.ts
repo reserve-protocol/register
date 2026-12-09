@@ -9,7 +9,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useCallback, useRef, useState } from 'react'
 import { toast } from 'sonner'
 import { PublicClient } from 'viem'
-import { getCowbotParams, getReportableCowbotErrors } from './cowbot-params'
+import { getCowbotParams } from './cowbot-params'
 import { CowbotConfig, CowbotStatus } from './types'
 
 const SUPPORTED_CHAINS: SupportedChainId[] = [1, 8453, 56]
@@ -83,7 +83,7 @@ export const useCowbotQuery = ({ config, client }: UseCowbotQueryProps) => {
       }
 
       // Handle SDK-level errors (per-order errors, not fatal)
-      const errors = getReportableCowbotErrors(result.errors)
+      const { errors } = result
       if (errors.length > 0) {
         console.error('CowBot errors:', errors)
         toast.error(t`CowBot encountered errors`, {
