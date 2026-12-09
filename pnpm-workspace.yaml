@@ -20,6 +20,7 @@ minimumReleaseAgeExclude:
   - '@reserve-protocol/react-sdk'
   - '@reserve-protocol/sdk'
   - '@reserve-protocol/dtf-catalog'
+  - '@reserve-protocol/dtf-rebalance-lib'
   - '@reserve-protocol/async-zap-sdk'
   - '@reserve-protocol/dtf-chat'
   - '@reserve-protocol/trusted-fillers-sdk'
