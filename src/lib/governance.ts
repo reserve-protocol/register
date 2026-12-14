@@ -24,6 +24,7 @@ export interface PartialProposal {
   quorumVotes: Amount
   voteStart: number
   voteEnd: number
+  originalVoteEnd?: number
   executionBlock?: string
   isOptimistic?: boolean
   wasChallenged?: boolean

@@ -49,6 +49,7 @@ const mapProposalDetail = (
     quorumVotes: proposal.quorumVotes,
     voteStart: proposal.voteStart,
     voteEnd: proposal.voteEnd,
+    originalVoteEnd: proposal.originalVoteEnd,
     executionETA: proposal.executionETA,
     executionTime: proposal.executionTime?.toString(),
     executionBlock: proposal.executionBlock?.toString(),

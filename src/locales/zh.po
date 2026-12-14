@@ -2362,7 +2362,7 @@ msgstr "启用此选项后，zapper 将仅尝试 Mint RToken，而不会进行�
 msgid "By using"
 msgstr "使用"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:119
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:120
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:82
 msgid "By:"
 msgstr "由："
@@ -2429,7 +2429,7 @@ msgstr "取消 Unstake"
 
 #: src/views/explorer/components/governance/filters.tsx:44
 #: src/views/index-dtf/governance/views/proposal/components/proposal-deadline-alert.tsx:41
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:303
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:326
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:258
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalAlert.tsx:62
 msgid "Canceled"
@@ -4647,8 +4647,8 @@ msgstr "可执行代码"
 msgid "Executable until {deadlineDate}"
 msgstr "可执行至 {deadlineDate}"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:300
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:301
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:323
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:324
 #: src/views/index-dtf/governance/views/proposal/components/proposal-execute-button.tsx:94
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:256
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalExecute.tsx:31
@@ -4659,7 +4659,7 @@ msgstr "执行提案"
 #: src/views/explorer/components/governance/filters.tsx:42
 #: src/views/index-dtf/governance/components/proposal-list-item.tsx:103
 #: src/views/index-dtf/governance/views/proposal/components/proposal-deadline-alert.tsx:23
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:302
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:325
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:257
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalAlert.tsx:44
 msgid "Executed"
@@ -5693,7 +5693,7 @@ msgid "Immediate"
 msgstr "立即"
 
 #. placeholder {0}: parseDuration(elapsed)
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:199
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:222
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:158
 msgid "in {0}"
 msgstr "{0} 后"
@@ -7801,6 +7801,10 @@ msgstr "Orders 将于 {0} 后过期"
 msgid "Original whitepaper documentation"
 msgstr "原始白皮书文档"
 
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:199
+msgid "Originally {originalEnd}"
+msgstr "原定 {originalEnd}"
+
 #: src/views/earn/views/index-dtf/components/vote-lock-positions.tsx:196
 msgid "other"
 msgstr "其他"
@@ -8473,7 +8477,7 @@ msgstr ""
 msgid "Proposal"
 msgstr "提案"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:221
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:244
 msgid "Proposal canceled"
 msgstr "提案已取消"
 
@@ -8481,7 +8485,7 @@ msgstr "提案已取消"
 msgid "Proposal cannot be executed while another auction is currently running"
 msgstr "在另一场拍卖进行期间，提案无法执行"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:111
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:112
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:77
 msgid "Proposal created"
 msgstr "提案已创建"
@@ -8499,7 +8503,7 @@ msgstr "提案已创建"
 msgid "Proposal created!"
 msgstr "提案已创建！"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:215
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:238
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:174
 msgid "Proposal defeated"
 msgstr "提案被否决"
@@ -8509,7 +8513,7 @@ msgid "Proposal execution delay (hours)"
 msgstr "提案执行延迟（小时）"
 
 #: src/views/index-dtf/governance/components/proposal-list-item.tsx:106
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:217
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:240
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:176
 msgid "Proposal expired"
 msgstr "提案已过期"
@@ -8522,9 +8526,9 @@ msgstr "提案已模拟"
 msgid "Proposal Simulation"
 msgstr "提案模拟"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:218
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:219
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:220
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:241
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:242
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:243
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:177
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:178
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:179
@@ -8717,7 +8721,7 @@ msgid "Queue proposal"
 msgstr "将提案加入队列"
 
 #: src/views/explorer/components/governance/filters.tsx:46
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:281
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:304
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:241
 msgid "Queued"
 msgstr "已入队"
@@ -8735,11 +8739,15 @@ msgstr "法定人数 (%)"
 #: src/views/explorer/components/governance/filters.tsx:43
 #: src/views/index-dtf/governance/components/proposal-list-item.tsx:107
 #: src/views/index-dtf/governance/views/proposal/components/proposal-deadline-alert.tsx:47
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:216
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:239
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:175
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalAlert.tsx:68
 msgid "Quorum not reached"
 msgstr "未达到法定人数"
+
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:198
+msgid "Quorum reached late"
+msgstr "法定人数较晚达到"
 
 #: src/views/portfolio-page/components/active-proposals.tsx:87
 msgid "Quorum?"
@@ -10655,7 +10663,7 @@ msgstr "在当前周期结束后启动下一个 {0} 奖励周期。在此之前�
 #: src/views/explorer/components/governance/filters.tsx:65
 #: src/views/explorer/components/governance/filters.tsx:97
 #: src/views/explorer/components/governance/index.tsx:281
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:377
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:400
 #: src/views/portfolio-page/components/active-proposals.tsx:139
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/index.tsx:16
 msgid "Status"
@@ -13187,7 +13195,7 @@ msgstr "投票地址"
 msgid "Voting begins in"
 msgstr "投票开始于"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:146
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:147
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:106
 msgid "Voting delay"
 msgstr "投票延迟"
@@ -13222,12 +13230,16 @@ msgstr "投票结束"
 msgid "Voting ends in:"
 msgstr "投票结束于："
 
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:195
+msgid "Voting extended"
+msgstr "投票已延长"
+
 #: src/views/yield-dtf/governance/components/AccountVotes.tsx:60
 msgid "Voting on the RToken you are staked on requires you to delegate your vote to yourself or another Eth address."
 msgstr "在你所 Stake 的 RToken 上投票，需要你将投票权委托给自己或其他 Eth 地址。"
 
 #: src/views/index-dtf/deploy/steps/governance-settings/voting-presets.tsx:25
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:172
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:173
 #: src/views/index-dtf/governance/views/propose/views/propose-basket-settings/atoms.ts:193
 #: src/views/index-dtf/governance/views/propose/views/propose-basket-settings/components/basket-settings-proposal-section.tsx:46
 #: src/views/index-dtf/governance/views/propose/views/propose-basket-settings/components/sections/propose-basket-governance.tsx:35
@@ -13249,7 +13261,7 @@ msgstr "投票周期（区块）"
 msgid "Voting period (hours)"
 msgstr "投票周期（小时）"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:197
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:220
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:156
 msgid "Voting Period Ends"
 msgstr "投票期结束"

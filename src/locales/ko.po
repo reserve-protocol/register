@@ -2362,7 +2362,7 @@ msgstr "이 옵션을 활성화하면 zapper가 RToken을 거래하는 대신 Mi
 msgid "By using"
 msgstr "귀하는"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:119
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:120
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:82
 msgid "By:"
 msgstr "제안자:"
@@ -2429,7 +2429,7 @@ msgstr "Unstake 취소"
 
 #: src/views/explorer/components/governance/filters.tsx:44
 #: src/views/index-dtf/governance/views/proposal/components/proposal-deadline-alert.tsx:41
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:303
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:326
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:258
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalAlert.tsx:62
 msgid "Canceled"
@@ -4647,8 +4647,8 @@ msgstr "실행 가능한 코드"
 msgid "Executable until {deadlineDate}"
 msgstr "{deadlineDate}까지 실행 가능"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:300
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:301
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:323
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:324
 #: src/views/index-dtf/governance/views/proposal/components/proposal-execute-button.tsx:94
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:256
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalExecute.tsx:31
@@ -4659,7 +4659,7 @@ msgstr "제안 실행"
 #: src/views/explorer/components/governance/filters.tsx:42
 #: src/views/index-dtf/governance/components/proposal-list-item.tsx:103
 #: src/views/index-dtf/governance/views/proposal/components/proposal-deadline-alert.tsx:23
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:302
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:325
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:257
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalAlert.tsx:44
 msgid "Executed"
@@ -5693,7 +5693,7 @@ msgid "Immediate"
 msgstr "즉시"
 
 #. placeholder {0}: parseDuration(elapsed)
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:199
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:222
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:158
 msgid "in {0}"
 msgstr "{0} 후"
@@ -7801,6 +7801,10 @@ msgstr "주문이 {0} 후 만료됩니다"
 msgid "Original whitepaper documentation"
 msgstr "원본 백서 문서"
 
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:199
+msgid "Originally {originalEnd}"
+msgstr "원래 {originalEnd}"
+
 #: src/views/earn/views/index-dtf/components/vote-lock-positions.tsx:196
 msgid "other"
 msgstr "기타"
@@ -8473,7 +8477,7 @@ msgstr ""
 msgid "Proposal"
 msgstr "제안"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:221
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:244
 msgid "Proposal canceled"
 msgstr "제안이 취소됨"
 
@@ -8481,7 +8485,7 @@ msgstr "제안이 취소됨"
 msgid "Proposal cannot be executed while another auction is currently running"
 msgstr "다른 경매가 진행 중인 동안에는 제안을 실행할 수 없습니다"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:111
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:112
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:77
 msgid "Proposal created"
 msgstr "제안 생성됨"
@@ -8499,7 +8503,7 @@ msgstr "제안 생성됨"
 msgid "Proposal created!"
 msgstr "제안이 생성되었습니다!"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:215
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:238
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:174
 msgid "Proposal defeated"
 msgstr "제안이 부결됨"
@@ -8509,7 +8513,7 @@ msgid "Proposal execution delay (hours)"
 msgstr "제안 실행 지연(시간)"
 
 #: src/views/index-dtf/governance/components/proposal-list-item.tsx:106
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:217
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:240
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:176
 msgid "Proposal expired"
 msgstr "제안이 만료됨"
@@ -8522,9 +8526,9 @@ msgstr "제안 시뮬레이션 완료"
 msgid "Proposal Simulation"
 msgstr "제안 시뮬레이션"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:218
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:219
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:220
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:241
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:242
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:243
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:177
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:178
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:179
@@ -8717,7 +8721,7 @@ msgid "Queue proposal"
 msgstr "제안 큐에 등록"
 
 #: src/views/explorer/components/governance/filters.tsx:46
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:281
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:304
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:241
 msgid "Queued"
 msgstr "큐 등록됨"
@@ -8735,11 +8739,15 @@ msgstr "정족수 (%)"
 #: src/views/explorer/components/governance/filters.tsx:43
 #: src/views/index-dtf/governance/components/proposal-list-item.tsx:107
 #: src/views/index-dtf/governance/views/proposal/components/proposal-deadline-alert.tsx:47
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:216
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:239
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:175
 #: src/views/yield-dtf/governance/views/proposal-detail/components/ProposalAlert.tsx:68
 msgid "Quorum not reached"
 msgstr "정족수 미달"
+
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:198
+msgid "Quorum reached late"
+msgstr "정족수 늦게 도달"
 
 #: src/views/portfolio-page/components/active-proposals.tsx:87
 msgid "Quorum?"
@@ -10655,7 +10663,7 @@ msgstr "현재 기간이 종료되면 다음 {0} 보상 기간을 시작합니�
 #: src/views/explorer/components/governance/filters.tsx:65
 #: src/views/explorer/components/governance/filters.tsx:97
 #: src/views/explorer/components/governance/index.tsx:281
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:377
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:400
 #: src/views/portfolio-page/components/active-proposals.tsx:139
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/index.tsx:16
 msgid "Status"
@@ -13187,7 +13195,7 @@ msgstr "투표 주소"
 msgid "Voting begins in"
 msgstr "투표 시작까지"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:146
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:147
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:106
 msgid "Voting delay"
 msgstr "투표 지연"
@@ -13222,12 +13230,16 @@ msgstr "투표 종료"
 msgid "Voting ends in:"
 msgstr "투표 종료까지:"
 
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:195
+msgid "Voting extended"
+msgstr "투표 연장됨"
+
 #: src/views/yield-dtf/governance/components/AccountVotes.tsx:60
 msgid "Voting on the RToken you are staked on requires you to delegate your vote to yourself or another Eth address."
 msgstr "Stake한 RToken에 대해 투표하려면 자신 또는 다른 Eth 주소에 투표권을 위임해야 합니다."
 
 #: src/views/index-dtf/deploy/steps/governance-settings/voting-presets.tsx:25
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:172
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:173
 #: src/views/index-dtf/governance/views/propose/views/propose-basket-settings/atoms.ts:193
 #: src/views/index-dtf/governance/views/propose/views/propose-basket-settings/components/basket-settings-proposal-section.tsx:46
 #: src/views/index-dtf/governance/views/propose/views/propose-basket-settings/components/sections/propose-basket-governance.tsx:35
@@ -13249,7 +13261,7 @@ msgstr "투표 기간 (블록)"
 msgid "Voting period (hours)"
 msgstr "투표 기간 (시간)"
 
-#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:197
+#: src/views/index-dtf/governance/views/proposal/components/proposal-detail-timeline.tsx:220
 #: src/views/yield-dtf/governance/views/proposal-detail/components/proposal-timeline/TimelineItem.tsx:156
 msgid "Voting Period Ends"
 msgstr "투표 기간 종료"
