@@ -11,6 +11,11 @@ describe('isChunkLoadError', () => {
     expect(
       isChunkLoadError(new Error('Unable to preload CSS for /assets/a.css'))
     ).toBe(true)
+    expect(
+      isChunkLoadError(
+        new TypeError("'text/html' is not a valid JavaScript MIME type.")
+      )
+    ).toBe(true)
   })
 
   it('ignores other errors', () => {

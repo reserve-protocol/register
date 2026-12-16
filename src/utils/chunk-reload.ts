@@ -2,6 +2,7 @@ const CHUNK_ERRORS = [
   'Failed to fetch dynamically imported module',
   'Importing a module script failed',
   'Unable to preload CSS',
+  "'text/html' is not a valid JavaScript MIME type",
 ]
 const RELOAD_KEY = 'chunk-error-reload-at'
 const RELOAD_COOLDOWN_MS = 60_000
