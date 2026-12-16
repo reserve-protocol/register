@@ -17,9 +17,9 @@ export const DEPLOYER_ADDRESS: AddressMap = {
 }
 
 export const FACADE_ADDRESS: AddressMap = {
-  [ChainId.Mainnet]: '0x2C7ca56342177343A2954C250702Fd464f4d0613',
-  [ChainId.Base]: '0xeb2071e9b542555e90e6e4e1f83fa17423583991',
-  [ChainId.Arbitrum]: '0x387A0C36681A22F728ab54426356F4CAa6bB48a9',
+  [ChainId.Mainnet]: '0x9d49b363d492725412bf8350bBb525B7a80a7470',
+  [ChainId.Base]: '0xE41416d8dC94ac1F6d12282d6D46B714F39a87d9',
+  [ChainId.Arbitrum]: '0xb48a407e225b4764fD3BCc2a2329fF7745af7e64',
 }
 
 export const FACADE_ACT_ADDRESS: AddressMap = {
