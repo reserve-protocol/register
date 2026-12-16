@@ -228,7 +228,7 @@ describe('yield record/replay', () => {
       // test is a pre-switch transient — absorbed, not logged, regardless of
       // which contract it targets.
       const ctx = { ...context(), chainId: 1 }
-      call('0x2c7ca56342177343a2954c250702fd464f4d0613', '0xa2f38585', ctx)
+      call('0x9d49b363d492725412bf8350bbb525b7a80a7470', '0xa2f38585', ctx)
       expect(ctx.log).not.toHaveBeenCalled()
     } finally {
       setYieldReplay(false)
@@ -254,7 +254,7 @@ describe('connected-wallet yield defaults (KNOWN → silent zero, UNKNOWN → fa
   // An address that is NOT a captured/known token — must fail loud.
   const UNKNOWN_TOKEN = '0x00000000000000000000000000000000deadbe10'
   // The eUSD FacadeRead — present in the yield replay map (known).
-  const FACADE = '0x2c7ca56342177343a2954c250702fd464f4d0613'
+  const FACADE = '0x9d49b363d492725412bf8350bbb525b7a80a7470'
 
   it('KNOWN token: test-wallet balanceOf → 0, silently (no fail-loud storm)', () => {
     setYieldReplay(1)

@@ -16,6 +16,8 @@ Legacy-but-live protocol behind `src/views/yield-dtf/**`. Maintenance mode: rele
 
 Modern (3.x+) design is one diamond-style `Facade` with facets: **ReadFacet** (`issue()`, `redeem()`, `basketBreakdown()`, `backingOverview()`, `pendingUnstakings()`, `price()`, `auctionsSettleable()`, `primeBasket()`), **ActFacet** (`claimRewards`, `runRevenueAuctions`, `revenueOverview`, `nextRecollateralizationAuction`), **MaxIssuableFacet**, plus FacadeWrite (one-tx RToken + governance deploy) and FacadeMonitor. Pre-3.x had separate FacadeRead/FacadeAct monoliths — register's vendored `src/abis/FacadeRead/Act/Write.ts` reflect this; resolve the right facade per RToken version, don't assume one global.
 
+`FACADE_ADDRESS` is the Facade owned by the protocol dev multisig (mainnet `0x9d49b363d492725412bf8350bBb525B7a80a7470`, Base `0xE41416d8dC94ac1F6d12282d6D46B714F39a87d9`, Arbitrum `0xb48a407e225b4764fD3BCc2a2329fF7745af7e64`), the one the protocol repo's deployment files record. Until 2026-12 register used an older Facade per chain, owned by a deployer account (`0x2C7c…0613`, `0xeb20…3991`, `0x387A…48a9`); both route every function register calls to the same facets. E2E yield snapshots are keyed by Facade address, so a Facade change must re-key or re-capture them.
+
 ## Version facts that shape UI
 
 - **Issuance/redemption throttles** (per-block amount+percent, refilling): read `issuanceAvailable()`/`redemptionAvailable()` before enabling buttons.
