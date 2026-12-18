@@ -17,6 +17,10 @@ export interface ProposalRecord {
   creationTime: string
   userVote: string | null
   votingState: VotingState
+  optimistic?: {
+    againstPercent?: number
+    thresholdPercent?: number
+  }
   governance: string
   forWeightedVotes: string
   againstWeightedVotes: string

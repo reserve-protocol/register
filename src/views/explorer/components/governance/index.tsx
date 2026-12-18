@@ -19,6 +19,7 @@ import { useAtomValue } from 'jotai'
 import { useMemo, useState } from 'react'
 import { walletAtom } from 'state/atoms'
 import {
+  formatPercentage,
   getFolioRoute,
   getProposalTitle,
   getTokenRoute,
@@ -129,16 +130,26 @@ const ProposalTokenCell = ({ proposal }: { proposal: ProposalRecord }) => {
   )
 }
 
-const StatusBadge = ({ status }: { status: string }) => (
-  <span
-    className={cn(
-      'inline-block shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-semibold sm:px-3.5 sm:text-sm',
-      badgeClasses[BADGE_VARIANT[status] || 'muted']
-    )}
-  >
-    {formatConstant(status)}
-  </span>
-)
+const StatusBadge = ({ proposal }: { proposal: ProposalRecord }) => {
+  const { t } = useLingui()
+  const { status, optimistic } = proposal
+  let label = formatConstant(status)
+  if (optimistic) {
+    if (status === PROPOSAL_STATES.ACTIVE) label = t`Veto open`
+    if (status === PROPOSAL_STATES.DEFEATED) label = t`Vetoed`
+    if (status === PROPOSAL_STATES.SUCCEEDED) label = t`Ready to execute`
+  }
+  return (
+    <span
+      className={cn(
+        'inline-block shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-[13px] font-semibold sm:px-3.5 sm:text-sm',
+        badgeClasses[BADGE_VARIANT[status] || 'muted']
+      )}
+    >
+      {label}
+    </span>
+  )
+}
 
 const ProposerButton = ({ proposal }: { proposal: ProposalRecord }) => {
   if (!proposal.proposer) return null
@@ -163,20 +174,61 @@ const ProposerButton = ({ proposal }: { proposal: ProposalRecord }) => {
 }
 
 const ProposalLink = ({ proposal }: { proposal: ProposalRecord }) => (
-  <a
-    href={getProposalRoute(proposal)}
-    target="_blank"
-    rel="noreferrer"
-    className="font-medium text-foreground hover:text-primary"
-  >
-    <span className="capitalize">{getProposalTitle(proposal.description)}</span>
-  </a>
+  <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5">
+    <a
+      href={getProposalRoute(proposal)}
+      target="_blank"
+      rel="noreferrer"
+      className="min-w-0 break-words font-medium text-foreground hover:text-primary"
+    >
+      <span className="capitalize">{getProposalTitle(proposal.description)}</span>
+    </a>
+    {proposal.optimistic && (
+      <span className="rounded-full bg-muted px-2 py-0.5 text-xs font-medium text-muted-foreground">
+        <Trans>Optimistic</Trans>
+      </span>
+    )}
+  </div>
 )
+
+const ProposalTally = ({ proposal }: { proposal: ProposalRecord }) => {
+  const { optimistic } = proposal
+  if (!optimistic) return <ProposalVotingState data={proposal.votingState} />
+  const { againstPercent, thresholdPercent } = optimistic
+  if (againstPercent === undefined || thresholdPercent === undefined) {
+    return (
+      <span className="text-[13px] text-legend">
+        <Trans>Veto tally unavailable</Trans>
+      </span>
+    )
+  }
+  const threshold = formatPercentage(thresholdPercent)
+  const against = formatPercentage(againstPercent)
+  // Preserve the exact veto result when display rounding hides the difference.
+  const roundedToThreshold =
+    against === threshold &&
+    proposal.votingState.vetoReached === false
+  return (
+    <span className="text-[13px] text-legend">
+      {roundedToThreshold ? (
+        <Trans>{against} Against · {threshold} veto threshold (not reached)</Trans>
+      ) : (
+        <Trans>{against} Against · {threshold} veto threshold</Trans>
+      )}
+    </span>
+  )
+}
 
 const formatCreated = (proposal: ProposalRecord) =>
   dayjs.unix(+proposal.creationTime).format('MMM D, YYYY')
 
-const VotingEnds = ({ proposal }: { proposal: ProposalRecord }) => {
+const VotingEnds = ({
+  proposal,
+  mobile = false,
+}: {
+  proposal: ProposalRecord
+  mobile?: boolean
+}) => {
   const { t } = useLingui()
   const { status, votingEndsIn } = proposal
 
@@ -185,7 +237,12 @@ const VotingEnds = ({ proposal }: { proposal: ProposalRecord }) => {
   if (status !== PROPOSAL_STATES.PENDING && status !== PROPOSAL_STATES.ACTIVE) {
     return <>—</>
   }
-  return <>{parseDuration(votingEndsIn, { units: ['d', 'h'], round: true })}</>
+  const duration = parseDuration(votingEndsIn, { units: ['d', 'h'], round: true })
+  return proposal.optimistic && !mobile ? (
+    <Trans>Veto ends in {duration}</Trans>
+  ) : (
+    <>{duration}</>
+  )
 }
 
 const formatVoteChoice = (choice: string | null) =>
@@ -200,7 +257,7 @@ const ProposalItem = ({ proposal }: { proposal: ProposalRecord }) => {
       <div className="flex items-center gap-3">
         <ProposalTokenCell proposal={proposal} />
         <span className="ml-auto">
-          <StatusBadge status={proposal.status} />
+          <StatusBadge proposal={proposal} />
         </span>
       </div>
       <ProposalLink proposal={proposal} />
@@ -211,11 +268,16 @@ const ProposalItem = ({ proposal }: { proposal: ProposalRecord }) => {
         <MobileField label={<Trans>Created</Trans>} className="text-right">
           {formatCreated(proposal)}
         </MobileField>
-        <MobileField label={<Trans>Voting ends</Trans>} className="text-right">
-          <VotingEnds proposal={proposal} />
+        <MobileField
+          label={
+            proposal.optimistic ? <Trans>Veto window</Trans> : <Trans>Voting ends</Trans>
+          }
+          className="text-right"
+        >
+          <VotingEnds proposal={proposal} mobile />
         </MobileField>
       </div>
-      <ProposalVotingState data={proposal.votingState} />
+      <ProposalTally proposal={proposal} />
       {wallet && (
         <span className="text-[13px] text-legend">
           <Trans>Your vote</Trans>{' '}
@@ -260,7 +322,7 @@ const ExploreGovernance = () => {
               <Trans>by</Trans>
               <ProposerButton proposal={row.original} />
             </span>
-            <ProposalVotingState data={row.original.votingState} />
+            <ProposalTally proposal={row.original} />
           </div>
         ),
       },
@@ -279,7 +341,7 @@ const ExploreGovernance = () => {
       {
         id: 'status',
         header: t`Status`,
-        cell: ({ row }) => <StatusBadge status={row.original.status} />,
+        cell: ({ row }) => <StatusBadge proposal={row.original} />,
       },
       {
         id: 'userVote',
