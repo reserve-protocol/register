@@ -492,6 +492,20 @@ const useProposalsData = () => {
 
           const state = getIndexProposalState(entry)
           if (!state) continue
+          const snapshotSupply = Number(entry.optimisticSnapshotSupply)
+          const thresholdVotes = Number(entry.vetoThresholdVotes)
+          const optimistic = entry.isOptimistic
+            ? snapshotSupply > 0 && Number.isFinite(snapshotSupply)
+              ? {
+                  againstPercent:
+                    (Number(entry.againstWeightedVotes) / snapshotSupply) * 100,
+                  thresholdPercent:
+                    thresholdVotes > 0 && Number.isFinite(thresholdVotes)
+                      ? (thresholdVotes / snapshotSupply) * 100
+                      : undefined,
+                }
+              : {}
+            : undefined
 
           // Shared governance renders once, under the filtered DTF when there is one.
           const dtfInfo =
@@ -512,6 +526,7 @@ const useProposalsData = () => {
             status: state.state,
             votingEndsIn: +entry.voteEnd - timestamp,
             votingState: state,
+            optimistic,
             chain: result.chainId,
             tokenAddress: dtfInfo.address,
             tokenSymbol: dtfInfo.symbol,
