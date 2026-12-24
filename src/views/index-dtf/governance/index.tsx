@@ -2,7 +2,7 @@ import DtfVoteLockMigration, {
   useDtfVoteLockMigration,
 } from '../components/vote-lock-migration'
 import UpcomingVoteLock from '../components/vote-lock-migration/upcoming-vote-lock'
-import { ungovernedKindAtom } from '../components/ungoverned/atoms'
+import { isOwnerControlledAtom } from '../components/ungoverned/atoms'
 import useTrackIndexDTFPage from '../hooks/useTrackIndexDTFPage'
 import GovernanceAccountInfo from './components/governance-account-info'
 import GovernanceDelegateList from './components/governance-delegate-list'
@@ -11,15 +11,18 @@ import GovernanceRoles from './components/governance-roles'
 import GovernanceStats from './components/governance-stats'
 import GovernanceUngoverned from './components/governance-ungoverned'
 import GovernanceVoteLock from './components/governance-vote-lock'
+import { indexDTFAtom } from '@/state/dtf/atoms'
 import { useAtomValue } from 'jotai'
 
 // Updater lives in the main container!
 const IndexDTFGovernance = () => {
   useTrackIndexDTFPage('governance')
   const { isActive: isMigrating } = useDtfVoteLockMigration()
-  const ungovernedKind = useAtomValue(ungovernedKindAtom)
+  const dtf = useAtomValue(indexDTFAtom)
+  const isOwnerControlled = useAtomValue(isOwnerControlledAtom)
 
-  if (ungovernedKind) return <GovernanceUngoverned kind={ungovernedKind} />
+  // Holders unlock from this page, so a DTF with a vault keeps it.
+  if (isOwnerControlled && !dtf?.stToken) return <GovernanceUngoverned />
 
   return (
     <div

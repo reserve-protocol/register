@@ -11436,10 +11436,6 @@ msgstr ""
 msgid "This DTF has no governor. Its owner controls the basket, fees and roles directly, without a holder vote."
 msgstr ""
 
-#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:13
-msgid "This DTF has no governor and no owner. Nobody can change its basket, fees or roles."
-msgstr ""
-
 #: src/components/inactive-badge.tsx:22
 msgid "This DTF is inactive. New issuance and governance proposals are disabled, but holders can still redeem their tokens and stakers can unstake."
 msgstr ""

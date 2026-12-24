@@ -11447,10 +11447,6 @@ msgstr "此 DTF 未配置交易治理。"
 msgid "This DTF has no governor. Its owner controls the basket, fees and roles directly, without a holder vote."
 msgstr "此 DTF 没有治理者。其 Owner 直接控制篮子、费用和角色，无需持有者投票。"
 
-#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:13
-msgid "This DTF has no governor and no owner. Nobody can change its basket, fees or roles."
-msgstr "此 DTF 没有治理者，也没有 Owner。任何人都无法更改其篮子、费用或角色。"
-
 #: src/components/inactive-badge.tsx:22
 msgid "This DTF is inactive. New issuance and governance proposals are disabled, but holders can still redeem their tokens and stakers can unstake."
 msgstr "此 DTF 已停用。新的发行和治理提案已禁用，但持有者仍可 Redeem 其代币，stakers 仍可 Unstake。"

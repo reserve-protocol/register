@@ -1,56 +1,29 @@
 import type { IndexDTF } from '@/types'
 import { padHex, zeroAddress } from 'viem'
 import { describe, expect, it } from 'vitest'
-import { getUngovernedKind } from '../atoms'
+import { isOwnerControlled } from '../atoms'
 
 const OWNER = padHex('0x1', { size: 20 })
-const MANAGER = padHex('0x2', { size: 20 })
 const governance = { id: OWNER } as unknown as IndexDTF['ownerGovernance']
 
-const dtf = (overrides: Partial<IndexDTF>) =>
-  ({
-    ownerAddress: OWNER,
-    auctionApprovers: [MANAGER],
-    ...overrides,
-  }) as IndexDTF
-
-describe('getUngovernedKind', () => {
-  it('is undefined when a governor owns the DTF', () => {
-    expect(getUngovernedKind(dtf({ ownerGovernance: governance }))).toBe(
-      undefined
-    )
+describe('isOwnerControlled', () => {
+  it('is true when an address without a governor owns the DTF', () => {
+    expect(isOwnerControlled({ ownerAddress: OWNER })).toBe(true)
   })
 
-  it('is owner when an address without a governor owns the DTF', () => {
-    expect(getUngovernedKind(dtf({}))).toBe('owner')
-  })
-
-  it('is owner even if a separate governor controls the basket', () => {
-    expect(getUngovernedKind(dtf({ tradingGovernance: governance }))).toBe(
-      'owner'
-    )
-  })
-
-  it('is ownerless when no address holds any role', () => {
+  it('is false when a governor owns the DTF', () => {
     expect(
-      getUngovernedKind(
-        dtf({ ownerAddress: zeroAddress, auctionApprovers: [] })
-      )
-    ).toBe('ownerless')
+      isOwnerControlled({ ownerAddress: OWNER, ownerGovernance: governance })
+    ).toBe(false)
   })
 
-  it('never claims ownerless while a basket role remains', () => {
-    const ownerless = { ownerAddress: zeroAddress }
-
-    expect(getUngovernedKind(dtf(ownerless))).toBe(undefined)
+  it('is false when a governor controls only the basket', () => {
     expect(
-      getUngovernedKind(
-        dtf({
-          ...ownerless,
-          auctionApprovers: [],
-          tradingGovernance: governance,
-        })
-      )
-    ).toBe(undefined)
+      isOwnerControlled({ ownerAddress: OWNER, tradingGovernance: governance })
+    ).toBe(false)
+  })
+
+  it('is false when the DTF has no owner', () => {
+    expect(isOwnerControlled({ ownerAddress: zeroAddress })).toBe(false)
   })
 })

@@ -1,4 +1,5 @@
 import { test, expect } from '../../../harness'
+import type { DtfHarness } from '../../../harness'
 import type { MockOverrides } from '../../../helpers/overrides'
 import { REGISTRY } from '../../../helpers/registry'
 import { loadSnapshot } from '../../../helpers/snapshots'
@@ -6,7 +7,7 @@ import { zeroAddress } from 'viem'
 
 const cmc20 = REGISTRY.find((d) => d.slug === 'cmc20')!
 const { dtf: snapshot } = loadSnapshot<{
-  dtf: { deployer: string; auctionLaunchers: string[] }
+  dtf: { deployer: string; auctionLaunchers: string[]; stToken: object }
 }>(`${cmc20.snapshotDir}/dtf.json`)
 const owner = snapshot.deployer
 const manager = snapshot.auctionLaunchers[0]
@@ -38,13 +39,29 @@ function seedUngoverned(
   )
 }
 
+async function gotoWhileLoading(harness: DtfHarness, path: string) {
+  const hold = harness.mock.hold({
+    boundary: 'subgraph',
+    operationName: 'GetIndexDTF',
+  })
+  await harness.goto(cmc20, path)
+  await expect.poll(() => hold.hits, { timeout: 10_000 }).toBeGreaterThan(0)
+
+  return hold
+}
+
 test('ungoverned overview: badge, notice and zero TVL fee @smoke @mobile', async ({
   harness,
   overrides,
 }) => {
   const page = harness.page
   seedUngoverned(overrides)
-  await harness.goto(cmc20, 'overview')
+  const hold = await gotoWhileLoading(harness, 'overview')
+
+  await expect(page.getByTestId('overview-name-skeleton').first()).toBeVisible()
+  await expect(page.getByTestId('overview-ungoverned')).toHaveCount(0)
+  await expect(page.getByTestId('overview-owner-controlled-badge')).toHaveCount(0)
+  hold.release()
 
   await expect(page.getByTestId('overview-owner-controlled-badge')).toBeVisible({
     timeout: 15_000,
@@ -61,7 +78,11 @@ test('ungoverned settings: notice, owner and rebalance manager @smoke @mobile', 
 }) => {
   const page = harness.page
   seedUngoverned(overrides)
-  await harness.goto(cmc20, 'settings')
+  const hold = await gotoWhileLoading(harness, 'settings')
+
+  await expect(page.getByTestId('settings-roles-skeleton').first()).toBeVisible()
+  await expect(page.getByTestId('settings-ungoverned')).toHaveCount(0)
+  hold.release()
 
   await expect(page.getByTestId('settings-ungoverned')).toBeVisible({
     timeout: 15_000,
@@ -80,7 +101,11 @@ test('ungoverned governance: explains instead of loading forever @smoke @mobile'
 }) => {
   const page = harness.page
   seedUngoverned(overrides)
-  await harness.goto(cmc20, 'governance')
+  const hold = await gotoWhileLoading(harness, 'governance')
+
+  await expect(page.getByTestId('governance-list-skeleton').first()).toBeVisible()
+  await expect(page.getByTestId('governance-ungoverned')).toHaveCount(0)
+  hold.release()
 
   await expect(page.getByTestId('governance-ungoverned')).toBeVisible({
     timeout: 15_000,
@@ -89,7 +114,21 @@ test('ungoverned governance: explains instead of loading forever @smoke @mobile'
   await expect(page.getByTestId('governance-proposals')).toHaveCount(0)
 })
 
-test('ownerless DTF: notice without the owner badge or roles link @smoke', async ({
+test('owner-controlled DTF with a vault: keeps the vote-lock card @smoke', async ({
+  harness,
+  overrides,
+}) => {
+  const page = harness.page
+  seedUngoverned(overrides, { stToken: snapshot.stToken })
+  await harness.goto(cmc20, 'governance')
+
+  await expect(page.getByTestId('vote-lock-open-btn')).toBeVisible({
+    timeout: 15_000,
+  })
+  await expect(page.getByTestId('governance-ungoverned')).toHaveCount(0)
+})
+
+test('ownerless DTF with a vault: keeps the vote-lock card, no notice @smoke', async ({
   harness,
   overrides,
 }) => {
@@ -99,12 +138,20 @@ test('ownerless DTF: notice without the owner badge or roles link @smoke', async
     admins: [],
     auctionApprovers: [],
     auctionLaunchers: [],
+    stToken: snapshot.stToken,
   })
-  await harness.goto(cmc20, 'overview')
+  await harness.goto(cmc20, 'governance')
 
-  const notice = page.getByTestId('overview-ungoverned')
-  await expect(notice).toBeVisible({ timeout: 15_000 })
-  await expect(notice.getByRole('link', { includeHidden: false })).toHaveCount(0)
+  await expect(page.getByTestId('vote-lock-open-btn')).toBeVisible({
+    timeout: 15_000,
+  })
+  await expect(page.getByTestId('governance-ungoverned')).toHaveCount(0)
+
+  await harness.goto(cmc20, 'overview')
+  await expect(page.getByTestId('overview-dtf-name')).toBeVisible({
+    timeout: 15_000,
+  })
+  await expect(page.getByTestId('overview-ungoverned')).toHaveCount(0)
   await expect(page.getByTestId('overview-owner-controlled-badge')).toHaveCount(0)
 })
 

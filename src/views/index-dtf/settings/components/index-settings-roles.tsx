@@ -11,7 +11,7 @@ import {
   ShieldHalf,
   UserRoundKey,
 } from 'lucide-react'
-import { ungovernedKindAtom } from '../../components/ungoverned/atoms'
+import { isOwnerControlledAtom } from '../../components/ungoverned/atoms'
 import { IconWrapper, InfoCard, InfoCardItem } from './settings-info-card'
 import { useMemo } from 'react'
 
@@ -42,7 +42,7 @@ const RolesInfo = () => {
   const { t } = useLingui()
   const indexDTF = useAtomValue(indexDTFAtom)
   const guardians = useAtomValue(guardiansAtom)
-  const isOwnerControlled = useAtomValue(ungovernedKindAtom) === 'owner'
+  const isOwnerControlled = useAtomValue(isOwnerControlledAtom)
   const optimisticProposers = useMemo(() => {
     if (indexDTF?.ownerGovernance?.optimistic) return indexDTF?.ownerGovernance.optimistic.proposers
 

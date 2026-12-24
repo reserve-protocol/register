@@ -11447,10 +11447,6 @@ msgstr "Este DTF no tiene configurada la gobernanza de trading."
 msgid "This DTF has no governor. Its owner controls the basket, fees and roles directly, without a holder vote."
 msgstr "Este DTF no tiene governor. Su propietario controla directamente la cesta, las comisiones y los roles, sin una votación de los holders."
 
-#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:13
-msgid "This DTF has no governor and no owner. Nobody can change its basket, fees or roles."
-msgstr "Este DTF no tiene governor ni propietario. Nadie puede cambiar su cesta, sus comisiones ni sus roles."
-
 #: src/components/inactive-badge.tsx:22
 msgid "This DTF is inactive. New issuance and governance proposals are disabled, but holders can still redeem their tokens and stakers can unstake."
 msgstr "Este DTF está inactivo. La nueva emisión y las propuestas de gobernanza están deshabilitadas, pero los titulares aún pueden hacer Redeem de sus tokens y los stakers pueden hacer Unstake."

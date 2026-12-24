@@ -5,13 +5,13 @@ import {
 } from '@/components/ui/tooltip'
 import { Trans } from '@lingui/react/macro'
 import { useAtomValue } from 'jotai'
-import { ungovernedKindAtom } from './atoms'
+import { isOwnerControlledAtom } from './atoms'
 import { UngovernedDescription } from './ungoverned-copy'
 
 const OwnerControlledBadge = () => {
-  const kind = useAtomValue(ungovernedKindAtom)
+  const isOwnerControlled = useAtomValue(isOwnerControlledAtom)
 
-  if (kind !== 'owner') return null
+  if (!isOwnerControlled) return null
 
   return (
     <Tooltip>
@@ -24,7 +24,7 @@ const OwnerControlledBadge = () => {
         </span>
       </TooltipTrigger>
       <TooltipContent className="max-w-xs">
-        <UngovernedDescription kind={kind} />
+        <UngovernedDescription />
       </TooltipContent>
     </Tooltip>
   )

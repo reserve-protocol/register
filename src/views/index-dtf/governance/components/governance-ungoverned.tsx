@@ -1,11 +1,10 @@
 import { Landmark } from 'lucide-react'
-import type { UngovernedKind } from '../../components/ungoverned/atoms'
 import {
   UngovernedDescription,
   UngovernedTitle,
 } from '../../components/ungoverned/ungoverned-copy'
 
-const GovernanceUngoverned = ({ kind }: { kind: UngovernedKind }) => (
+const GovernanceUngoverned = () => (
   <div
     data-testid="governance-ungoverned"
     className="rounded-4xl bg-secondary p-1 lg:mr-2"
@@ -16,7 +15,7 @@ const GovernanceUngoverned = ({ kind }: { kind: UngovernedKind }) => (
         <UngovernedTitle />
       </h1>
       <p className="max-w-md text-legend">
-        <UngovernedDescription kind={kind} />
+        <UngovernedDescription />
       </p>
     </div>
   </div>
