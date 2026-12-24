@@ -7320,6 +7320,11 @@ msgstr ""
 msgid "No matches"
 msgstr ""
 
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:4
+#: src/views/index-dtf/settings/components/index-settings-ungoverned.tsx:14
+msgid "No onchain governance"
+msgstr ""
+
 #. placeholder {0}: rToken?.symbol ?? 'rtoken'
 #: src/views/yield-dtf/auctions/components/OngoingAuctionsSkeleton.tsx:13
 msgid "No ongoing {0}-related auctions. Check for available auctions/unrealized revenue <0>here</0> if you want to poke the protocol to start the next auction."
@@ -7867,6 +7872,10 @@ msgstr ""
 
 #: src/views/yield-dtf/settings/components/basic-info.tsx:33
 msgid "Owner Address"
+msgstr ""
+
+#: src/views/index-dtf/components/ungoverned/owner-controlled-badge.tsx:23
+msgid "Owner-controlled"
 msgstr ""
 
 #: src/views/yield-dtf/governance/views/proposal/components/RolesProposal.tsx:17
@@ -11423,6 +11432,10 @@ msgstr ""
 msgid "This DTF does not have trading governance configured."
 msgstr ""
 
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:8
+msgid "This DTF has no governor. Its owner controls the basket, fees and roles directly, without a holder vote."
+msgstr ""
+
 #: src/components/inactive-badge.tsx:22
 msgid "This DTF is inactive. New issuance and governance proposals are disabled, but holders can still redeem their tokens and stakers can unstake."
 msgstr ""
@@ -12909,6 +12922,10 @@ msgstr ""
 
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:505
 msgid "View orders"
+msgstr ""
+
+#: src/views/index-dtf/overview/components/index-ungoverned-overview.tsx:39
+msgid "View owner and roles"
 msgstr ""
 
 #: src/views/index-dtf/overview/components/index-disclousure.tsx:180

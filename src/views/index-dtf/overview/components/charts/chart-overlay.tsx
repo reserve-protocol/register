@@ -14,6 +14,7 @@ import { formatPercentage, formatToSignificantDigits } from '@/utils'
 import { stripIndexDtfChainSuffix } from '@/utils/dtf-names'
 import { Trans } from '@lingui/react/macro'
 import { useAtomValue } from 'jotai'
+import OwnerControlledBadge from '../../../components/ungoverned/owner-controlled-badge'
 import { IndexDTFPerformance } from '../../hooks/use-dtf-price-history'
 import IndexTokenAddress from '../index-token-address'
 import PercentageChange from './percentage-change'
@@ -39,6 +40,7 @@ const OverlayTitle = () => {
             <InactiveBadge />
           </span>
         )}
+        <OwnerControlledBadge />
       </div>
     </h2>
   )

@@ -16,9 +16,11 @@ import FeesStats from './components/fees-stats'
 import IndexCreatorNotes from './components/index-creator-notes'
 import IndexDisclousure from './components/index-disclousure'
 import IndexGovernanceOverview from './components/index-governance-overview'
+import IndexUngovernedOverview from './components/index-ungoverned-overview'
 import IndexTransactionTable from './components/index-transaction-table-with-swaps'
 import LandingMint from './components/landing-mint'
 import { watchedCoverDtfAtom } from './components/landing-mint/dtf-cover'
+import { isOwnerControlledAtom } from '../components/ungoverned/atoms'
 import DtfVoteLockMigration from '../components/vote-lock-migration'
 import YieldIndexAbout from './components/yield-index/yield-index-about'
 import YieldIndexAssetExposure from './components/yield-index/yield-index-asset-exposure'
@@ -92,6 +94,7 @@ const AboutSection = () => {
 
 const Content = () => {
   const indexDTF = useAtomValue(indexDTFAtom)
+  const isOwnerControlled = useAtomValue(isOwnerControlledAtom)
   const isLargeDesktop = useIsLargeDesktop()
   useScrollToHash()
 
@@ -102,6 +105,7 @@ const Content = () => {
         {!isLargeDesktop && <DtfVoteLockMigration page="overview" />}
         <PriceChart />
         <AboutSection />
+        {isOwnerControlled && <IndexUngovernedOverview />}
         {!!indexDTF?.stToken && <IndexGovernanceOverview />}
         <IndexCreatorNotes />
         <IndexTransactionTable />
