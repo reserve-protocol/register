@@ -20,6 +20,7 @@ time.
 | You changed | Run / extend |
 |---|---|
 | Proposal list, filters, pagination | `e2e/tests/smoke/governance.spec.ts` |
+| Ungoverned DTFs (`components/ungoverned/`, shared with Overview and Settings: `owner` = an address without a governor owns the DTF, `ownerless` = no role left; this page renders only the notice) | `e2e/tests/index-dtf/governance/ungoverned.spec.ts` + `components/ungoverned/tests/atoms.test.ts` |
 | Proposal detail, state banners/CTAs | `e2e/tests/flows/governance-states.spec.ts` |
 | Vote UI/submission | `e2e/tests/flows/governance-vote.spec.ts` + `flows/failures-governance.spec.ts` (reject/revert) + `index-dtf/governance/vote-modal-long-title.spec.ts` (modal layout) |
 | Propose flow — DAO settings | `e2e/tests/flows/governance-propose.spec.ts` |

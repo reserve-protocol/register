@@ -7320,6 +7320,11 @@ msgstr "未设置使命"
 msgid "No matches"
 msgstr "没有匹配项"
 
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:4
+#: src/views/index-dtf/settings/components/index-settings-ungoverned.tsx:14
+msgid "No onchain governance"
+msgstr "无链上治理"
+
 #. placeholder {0}: rToken?.symbol ?? 'rtoken'
 #: src/views/yield-dtf/auctions/components/OngoingAuctionsSkeleton.tsx:13
 msgid "No ongoing {0}-related auctions. Check for available auctions/unrealized revenue <0>here</0> if you want to poke the protocol to start the next auction."
@@ -7868,6 +7873,10 @@ msgstr "所有者地址"
 #: src/views/yield-dtf/settings/components/basic-info.tsx:33
 msgid "Owner Address"
 msgstr "所有者地址"
+
+#: src/views/index-dtf/components/ungoverned/owner-controlled-badge.tsx:23
+msgid "Owner-controlled"
+msgstr "Owner 控制"
 
 #: src/views/yield-dtf/governance/views/proposal/components/RolesProposal.tsx:17
 msgid "Owners"
@@ -11434,6 +11443,14 @@ msgstr "此 DTF 未配置所有者治理。"
 msgid "This DTF does not have trading governance configured."
 msgstr "此 DTF 未配置交易治理。"
 
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:8
+msgid "This DTF has no governor. Its owner controls the basket, fees and roles directly, without a holder vote."
+msgstr "此 DTF 没有治理者。其 Owner 直接控制篮子、费用和角色，无需持有者投票。"
+
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:13
+msgid "This DTF has no governor and no owner. Nobody can change its basket, fees or roles."
+msgstr "此 DTF 没有治理者，也没有 Owner。任何人都无法更改其篮子、费用或角色。"
+
 #: src/components/inactive-badge.tsx:22
 msgid "This DTF is inactive. New issuance and governance proposals are disabled, but holders can still redeem their tokens and stakers can unstake."
 msgstr "此 DTF 已停用。新的发行和治理提案已禁用，但持有者仍可 Redeem 其代币，stakers 仍可 Unstake。"
@@ -12921,6 +12938,10 @@ msgstr "在 Tenderly 上查看"
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:505
 msgid "View orders"
 msgstr "查看 Orders"
+
+#: src/views/index-dtf/overview/components/index-ungoverned-overview.tsx:39
+msgid "View owner and roles"
+msgstr "查看 Owner 和角色"
 
 #: src/views/index-dtf/overview/components/index-disclousure.tsx:180
 msgid "View PDF →"

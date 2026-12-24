@@ -62,6 +62,7 @@ stock-specific Ask Reserve AI chips; other DTFs get the generic chips.
 | Price chart, time-range selector, ranges                                           | `e2e/tests/flows/overview.spec.ts` (chart test)                                                          |
 | Degenerate chart/holdings data (empty/single-point history, 0-supply, zeroed mcap) | `e2e/tests/flows/overview-edge.spec.ts`, `e2e/tests/index-dtf/overview/edge-cases.spec.ts`               |
 | Deprecated/inactive-state rendering                                                | `e2e/tests/index-dtf/overview/state-space.spec.ts`, `e2e/tests/flows/overview.spec.ts` (deprecated test) |
+| Ungoverned DTF notice, owner-controlled badge, zero fees | `e2e/tests/index-dtf/governance/ungoverned.spec.ts` |
 | Unbranded DTF / cover slot                                                         | `e2e/tests/index-dtf/overview/edge-cases.spec.ts`                                                        |
 | Anything in hooks/atoms shared across the above                                    | smoke + full: `pnpm exec playwright test e2e/tests/flows/overview.spec.ts`                               |
 

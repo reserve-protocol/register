@@ -7320,6 +7320,11 @@ msgstr "설정된 권한 없음"
 msgid "No matches"
 msgstr "일치하는 항목 없음"
 
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:4
+#: src/views/index-dtf/settings/components/index-settings-ungoverned.tsx:14
+msgid "No onchain governance"
+msgstr "온체인 거버넌스 없음"
+
 #. placeholder {0}: rToken?.symbol ?? 'rtoken'
 #: src/views/yield-dtf/auctions/components/OngoingAuctionsSkeleton.tsx:13
 msgid "No ongoing {0}-related auctions. Check for available auctions/unrealized revenue <0>here</0> if you want to poke the protocol to start the next auction."
@@ -7868,6 +7873,10 @@ msgstr "소유자 주소"
 #: src/views/yield-dtf/settings/components/basic-info.tsx:33
 msgid "Owner Address"
 msgstr "Owner 주소"
+
+#: src/views/index-dtf/components/ungoverned/owner-controlled-badge.tsx:23
+msgid "Owner-controlled"
+msgstr "Owner 관리"
 
 #: src/views/yield-dtf/governance/views/proposal/components/RolesProposal.tsx:17
 msgid "Owners"
@@ -11434,6 +11443,14 @@ msgstr "이 DTF에는 owner 거버넌스가 구성되어 있지 않습니다."
 msgid "This DTF does not have trading governance configured."
 msgstr "이 DTF에는 trading 거버넌스가 구성되어 있지 않습니다."
 
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:8
+msgid "This DTF has no governor. Its owner controls the basket, fees and roles directly, without a holder vote."
+msgstr "이 DTF에는 거버너가 없습니다. Owner가 보유자 투표 없이 바스켓, 수수료, 역할을 직접 관리합니다."
+
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:13
+msgid "This DTF has no governor and no owner. Nobody can change its basket, fees or roles."
+msgstr "이 DTF에는 거버너도 Owner도 없습니다. 누구도 바스켓, 수수료, 역할을 변경할 수 없습니다."
+
 #: src/components/inactive-badge.tsx:22
 msgid "This DTF is inactive. New issuance and governance proposals are disabled, but holders can still redeem their tokens and stakers can unstake."
 msgstr "이 DTF는 비활성 상태입니다. 신규 발행 및 거버넌스 제안은 비활성화되지만, 보유자는 여전히 토큰을 Redeem할 수 있고 staker는 Unstake할 수 있습니다."
@@ -12921,6 +12938,10 @@ msgstr "Tenderly에서 보기"
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:505
 msgid "View orders"
 msgstr "주문 보기"
+
+#: src/views/index-dtf/overview/components/index-ungoverned-overview.tsx:39
+msgid "View owner and roles"
+msgstr "Owner 및 역할 보기"
 
 #: src/views/index-dtf/overview/components/index-disclousure.tsx:180
 msgid "View PDF →"

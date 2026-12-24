@@ -7320,6 +7320,11 @@ msgstr "Sin mandato establecido"
 msgid "No matches"
 msgstr "Sin coincidencias"
 
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:4
+#: src/views/index-dtf/settings/components/index-settings-ungoverned.tsx:14
+msgid "No onchain governance"
+msgstr "Sin gobernanza on-chain"
+
 #. placeholder {0}: rToken?.symbol ?? 'rtoken'
 #: src/views/yield-dtf/auctions/components/OngoingAuctionsSkeleton.tsx:13
 msgid "No ongoing {0}-related auctions. Check for available auctions/unrealized revenue <0>here</0> if you want to poke the protocol to start the next auction."
@@ -7868,6 +7873,10 @@ msgstr "Dirección del propietario"
 #: src/views/yield-dtf/settings/components/basic-info.tsx:33
 msgid "Owner Address"
 msgstr "Dirección del propietario"
+
+#: src/views/index-dtf/components/ungoverned/owner-controlled-badge.tsx:23
+msgid "Owner-controlled"
+msgstr "Controlado por el propietario"
 
 #: src/views/yield-dtf/governance/views/proposal/components/RolesProposal.tsx:17
 msgid "Owners"
@@ -11434,6 +11443,14 @@ msgstr "Este DTF no tiene configurada la gobernanza del propietario."
 msgid "This DTF does not have trading governance configured."
 msgstr "Este DTF no tiene configurada la gobernanza de trading."
 
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:8
+msgid "This DTF has no governor. Its owner controls the basket, fees and roles directly, without a holder vote."
+msgstr "Este DTF no tiene governor. Su propietario controla directamente la cesta, las comisiones y los roles, sin una votación de los holders."
+
+#: src/views/index-dtf/components/ungoverned/ungoverned-copy.tsx:13
+msgid "This DTF has no governor and no owner. Nobody can change its basket, fees or roles."
+msgstr "Este DTF no tiene governor ni propietario. Nadie puede cambiar su cesta, sus comisiones ni sus roles."
+
 #: src/components/inactive-badge.tsx:22
 msgid "This DTF is inactive. New issuance and governance proposals are disabled, but holders can still redeem their tokens and stakers can unstake."
 msgstr "Este DTF está inactivo. La nueva emisión y las propuestas de gobernanza están deshabilitadas, pero los titulares aún pueden hacer Redeem de sus tokens y los stakers pueden hacer Unstake."
@@ -12921,6 +12938,10 @@ msgstr "Ver en Tenderly"
 #: src/views/index-dtf/issuance/async-mint/steps/quote-summary.tsx:505
 msgid "View orders"
 msgstr "Ver órdenes"
+
+#: src/views/index-dtf/overview/components/index-ungoverned-overview.tsx:39
+msgid "View owner and roles"
+msgstr "Ver propietario y roles"
 
 #: src/views/index-dtf/overview/components/index-disclousure.tsx:180
 msgid "View PDF →"

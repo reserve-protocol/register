@@ -3,7 +3,15 @@ import EnsName from '@/components/utils/ens-name'
 import { indexDTFAtom } from '@/state/dtf/atoms'
 import { useLingui } from '@lingui/react/macro'
 import { atom, useAtomValue } from 'jotai'
-import { Image, MousePointerClick, ShieldHalf, UserRoundKey } from 'lucide-react'
+import {
+  Crown,
+  Image,
+  MousePointerClick,
+  Scale,
+  ShieldHalf,
+  UserRoundKey,
+} from 'lucide-react'
+import { ungovernedKindAtom } from '../../components/ungoverned/atoms'
 import { IconWrapper, InfoCard, InfoCardItem } from './settings-info-card'
 import { useMemo } from 'react'
 
@@ -34,6 +42,7 @@ const RolesInfo = () => {
   const { t } = useLingui()
   const indexDTF = useAtomValue(indexDTFAtom)
   const guardians = useAtomValue(guardiansAtom)
+  const isOwnerControlled = useAtomValue(ungovernedKindAtom) === 'owner'
   const optimisticProposers = useMemo(() => {
     if (indexDTF?.ownerGovernance?.optimistic) return indexDTF?.ownerGovernance.optimistic.proposers
 
@@ -50,6 +59,27 @@ const RolesInfo = () => {
             <Skeleton className="h-4 w-24 mt-1" />
           </div>
         </div>
+      )}
+      {isOwnerControlled && indexDTF && (
+        <>
+          <InfoCardItem
+            label={t`Owner`}
+            icon={<IconWrapper Component={Crown} />}
+            address={indexDTF.ownerAddress}
+            value={<EnsName address={indexDTF.ownerAddress} />}
+            testId="settings-owner"
+          />
+          {indexDTF.auctionApprovers.map((manager) => (
+            <InfoCardItem
+              key={manager}
+              label={t`Rebalance Manager`}
+              icon={<IconWrapper Component={Scale} />}
+              address={manager}
+              value={<EnsName address={manager} />}
+              testId="settings-rebalance-manager"
+            />
+          ))}
+        </>
       )}
       {guardians?.map((guardian) => (
         <InfoCardItem

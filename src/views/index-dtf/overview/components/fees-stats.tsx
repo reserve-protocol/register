@@ -28,14 +28,11 @@ const AnnualizedTvlFee = () => {
   return (
     <MetricsItem
       label={<Trans>Annualized TVL Fee</Trans>}
-      value={
-        dtf?.annualizedTvlFee
-          ? formatPercentage(dtf?.annualizedTvlFee * 100)
-          : ''
-      }
+      value={dtf ? formatPercentage(dtf.annualizedTvlFee * 100) : ''}
       icon={<TableRowsSplit size={16} />}
-      loading={!dtf?.annualizedTvlFee}
+      loading={!dtf}
       className={FEES_METRIC_CLASSNAME}
+      testId="overview-tvl-fee"
     />
   )
 }
@@ -45,10 +42,11 @@ const MintingFee = () => {
   return (
     <MetricsItem
       label={<Trans>Minting Fee</Trans>}
-      value={dtf?.mintingFee ? formatPercentage(dtf?.mintingFee * 100) : ''}
+      value={dtf ? formatPercentage(dtf.mintingFee * 100) : ''}
       icon={<ChartPie size={16} />}
-      loading={!dtf?.mintingFee}
+      loading={!dtf}
       className={FEES_METRIC_CLASSNAME}
+      testId="overview-mint-fee"
     />
   )
 }
