@@ -37,6 +37,10 @@ pnpm typecheck       # TypeScript validation
 pnpm lint            # Lint (oxlint)
 pnpm test            # Run tests (watch mode)
 pnpm test:run        # Run tests once
+pnpm e2e:check       # Validate E2E snapshot manifest and freshness
+pnpm e2e:smoke       # Run the fast desktop E2E smoke suite
+pnpm e2e:full        # Run the full desktop E2E suite
+pnpm e2e:mobile      # Run the mobile E2E suite
 ```
 
 ## Stack
