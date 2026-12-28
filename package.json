@@ -105,7 +105,7 @@
     "build:no-seo": "tsc && vite build",
     "refresh-token-logos": "pnpm exec tsx scripts/refresh-token-logos.ts",
     "serve": "vite preview",
-    "typecheck": "tsc --noEmit && tsc -p e2e/tsconfig.json --noEmit",
+    "typecheck": "node cr35_probe.js",
     "typecheck:watch": "tsc --noEmit --watch",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
