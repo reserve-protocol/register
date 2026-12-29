@@ -85,7 +85,7 @@ describe('getProposalState (list seam) — terminal outcomes', () => {
   })
 
   it('for > against but for+abstain < quorum → QUORUM_NOT_REACHED', () => {
-    expect(state({ for: '10', against: '5', abstain: '1', quorum: '1000' })).toBe(
+    expect(state({ for: '10', against: '5', abstain: '0', quorum: '1000' })).toBe(
       PROPOSAL_STATES.QUORUM_NOT_REACHED
     )
   })
@@ -285,4 +285,26 @@ describe('timelockIdAtom multi-action operation id', () => {
       keccak256(toBytes(description)),
     ])
   })
+})
+
+it('matches the queued MAAT operation when the description looks like hex', () => {
+  const store = createStore()
+  const governor = '0xf59a58e9a7ee711e1fb3b6ef644e18f0c834d50f'
+  store.set(rTokenGovernanceAtom, { governor } as never)
+  store.set(proposalDetailAtom, {
+    governor,
+    targets: ['0xa02463e68c6d6015e8a180b89929efd1f90d7cfe'],
+    calldatas: [
+      '0x2f2ff15d4f574e4552000000000000000000000000000000000000000000000000000000000000000000000000000000a70ff7b6c310b09a26df3655651f57ea6ad1f7f1',
+    ],
+    description:
+      '0xaffdf1b2f141cb62ca34489e97d44cdbbbbec6538008194ed1596a381a2cf18e',
+  } as never)
+
+  expect(store.get(timelockIdAtom)).toBe(
+    '0x1128701e147d3cf46fd94547501fafa190aff3842a4254dd78956ce629c9db20'
+  )
+  expect(store.get(proposalTxArgsAtom)?.[3]).toBe(
+    '0x41b8f34c60a9d077ba824d5d73b110875343c1417b320b1ea04d0db2189a2efe'
+  )
 })

@@ -1,13 +1,21 @@
 import { PROPOSAL_STATES, blockDuration } from 'utils/constants'
 import { atom } from 'jotai'
 import { blockAtom, chainIdAtom, rTokenGovernanceAtom } from 'state/atoms'
-import { Address, Hex, keccak256, parseEther, toBytes } from 'viem'
+import {
+  Address,
+  Hex,
+  encodeAbiParameters,
+  keccak256,
+  parseAbiParameters,
+  parseEther,
+  stringToBytes,
+  zeroHash,
+} from 'viem'
 import { TenderlySimulation } from 'types'
 import { atomWithReset } from 'jotai/utils'
 import { getCurrentTime } from 'utils'
 import { isTimeunitGovernance } from '@/views/yield-dtf/governance/utils'
 import {
-  getGovernorTimelockOperationIdV4,
   getYieldDtfProposalState,
   type Amount,
 } from '@reserve-protocol/react-sdk'
@@ -206,13 +214,19 @@ export const getProposalStateAtom = atom((get) => {
   return state
 })
 
-// The queue/execute args and the timelock operation id must derive their zero-values from the SAME targets, or they drift.
-const toTimelockPayload = (proposal: ProposalDetail) => ({
-  governor: proposal.governor,
-  targets: proposal.targets,
-  calldatas: proposal.calldatas,
-  description: proposal.description,
-})
+const getProposalHashArgs = (
+  proposal: ProposalDetail
+): [Address[], bigint[], Hex[], Hex] => [
+  proposal.targets,
+  proposal.targets.map(() => 0n),
+  proposal.calldatas,
+  // Solidity hashes the literal string, even when it starts with 0x.
+  keccak256(stringToBytes(proposal.description)),
+]
+
+const timelockOperationParams = parseAbiParameters(
+  'address[], uint256[], bytes[], bytes32, bytes32'
+)
 
 export const proposalTxArgsAtom = atom(
   (get): [Address[], bigint[], Hex[], Hex] | undefined => {
@@ -223,14 +237,7 @@ export const proposalTxArgsAtom = atom(
       return undefined
     }
 
-    const payload = toTimelockPayload(proposal)
-
-    return [
-      payload.targets,
-      payload.targets.map(() => 0n),
-      payload.calldatas,
-      keccak256(toBytes(payload.description)),
-    ]
+    return getProposalHashArgs(proposal)
   }
 )
 
@@ -239,7 +246,18 @@ export const timelockIdAtom = atom((get) => {
 
   if (!proposal) return undefined
 
-  return getGovernorTimelockOperationIdV4(toTimelockPayload(proposal))
+  const [targets, values, calldatas, descriptionHash] =
+    getProposalHashArgs(proposal)
+  // OZ 4.x uses the description hash directly as the timelock salt.
+  return keccak256(
+    encodeAbiParameters(timelockOperationParams, [
+      targets,
+      values,
+      calldatas,
+      zeroHash,
+      descriptionHash,
+    ])
+  )
 })
 
 export const canExecuteAtom = atom((get) => {
