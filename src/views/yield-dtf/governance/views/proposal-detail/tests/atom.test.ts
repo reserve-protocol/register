@@ -85,7 +85,7 @@ describe('getProposalState (list seam) — terminal outcomes', () => {
   })
 
   it('for > against but for+abstain < quorum → QUORUM_NOT_REACHED', () => {
-    expect(state({ for: '10', against: '5', abstain: '0', quorum: '1000' })).toBe(
+    expect(state({ for: '10', against: '5', abstain: '1', quorum: '1000' })).toBe(
       PROPOSAL_STATES.QUORUM_NOT_REACHED
     )
   })
